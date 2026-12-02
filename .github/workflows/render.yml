@@ -20,9 +20,9 @@ on:
         required: false
         default: '3'
       procesos:
-        description: 'Procesos de captura (2 en repo privado de 2 núcleos, 4 en público)'
+        description: 'Procesos de captura (4 en repo público de 4 núcleos, 2 en privado)'
         required: false
-        default: '2'
+        default: '4'
 
 # Un solo render a la vez: dos en paralelo gastarían el doble y podrían pisarse.
 concurrency:
