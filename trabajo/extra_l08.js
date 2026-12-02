@@ -9,7 +9,7 @@ const lerp = (a, b, t) => a + (b - a) * t;
 const ss = (a, b, x) => { const t = clamp((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
 
 let W = 1920, H = 1080, ACC = '#46e0c0';
-const FONDO = '#06141a', CREMA = '#f2f0e6', GRIS = '#8fa9b8', ROSA = '#ff5fa2', AZUL = '#63b7ff', LIMON = '#c9e878';
+const FONDO = '#081c24', CREMA = '#f2f0e6', GRIS = '#8fa9b8', ROSA = '#ff5fa2', AZUL = '#63b7ff', LIMON = '#c9e878';
 const ZONA = 900;
 let CV = null, LISTO = null;
 
@@ -165,7 +165,7 @@ export async function t03(A, toma, ctx) {
     ver: 'el ciclo normal de una medusa: polipo, medusa y muerte',
     dibujar(g, lt, dur) {
       fondo(g); burbujas(g, .04);
-      const cx = W / 2, cy = 470, r = 250, k = ss(.2, 2.2, lt);
+      const cx = W / 2, cy = 470, r = 250, k = 1;
       const p = ciclo(g, cx, cy, r, k);
       polipo(g, p.polipo[0], p.polipo[1], 1.1, LIMON, ss(.4, 1, lt));
       medusa(g, p.medusa[0], p.medusa[1], 1.1, ACC, ss(1.1, 1.7, lt), lt);
@@ -185,7 +185,7 @@ export async function t04(A, toma, ctx) {
     dibujar(g, lt, dur) {
       fondo(g); burbujas(g, .04);
       const cx = W / 2, cy = 470, r = 260;
-      const k1 = ss(.1, 1.4, lt);
+      const k1 = 1;
       ciclo(g, cx, cy, r, k1);
       const k2 = ss(1.2, dur, lt);
       const fin = arco(g, cx, cy, r + 60, 2.4, 3.85, k2, { col: ROSA, w: 7 });
@@ -398,8 +398,8 @@ export async function t00b(A, toma, ctx) {
       const s = lerp(1.9, .9, q);
       if (q < .55) medusa(g, cx, cy, s, ACC, 1 - q * .3, lt);
       else {
-        medusa(g, cx, cy + q * 40, s, ACC, Math.max(0, 1 - (q - .55) * 3), lt);
-        polipo(g, cx, cy + 60, 1.2 + q * .5, LIMON, ss(.55, .85, q));
+        medusa(g, cx, cy + q * 40, s, ACC, Math.max(.12, 1 - (q - .55) * 2), lt);
+        polipo(g, cx, cy + 40, 1.4 + q * 1.4, LIMON, ss(.5, .8, q));
       }
       txt(g, 'vuelve a su etapa de bebé', W / 2, 830, { font: '600 42px "Fira Sans"', col: ROSA, align: 'center', alpha: ss(dur - 3, dur - 2, lt) });
       vineta(g, .5);
@@ -419,7 +419,7 @@ export async function t08b(A, toma, ctx) {
         g.save(); g.strokeStyle = `rgba(201,232,120,${.1 + .45 * a})`; g.lineWidth = i % 4 === 0 ? 3 : 1.5;
         g.beginPath(); g.ellipse(cx - 380, cy, 30 + i * 16, 22 + i * 12, i * .07, 0, 7); g.stroke(); g.restore();
       }
-      const a = ss(.4, 1.4, lt);
+      const a = ss(.15, 1, lt);
       txt(g, '507', cx + 380, 470, { font: '400 230px Anton', col: CREMA, align: 'center', alpha: a, sombra: 1 });
       txt(g, 'años', cx + 380, 520, { font: '600 38px "Fira Sans"', col: GRIS, align: 'center', alpha: a });
       txt(g, 'capturada en 2006', cx + 380, 600, { font: '400 32px "Fira Sans"', col: GRIS, align: 'center', alpha: ss(1.2, 2, lt) });
