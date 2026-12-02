@@ -1,0 +1,194 @@
+{
+    "codigo":  "l08",
+    "titulo":  "Nunca muere, pero no es inmortal",
+    "materia":  "Biología",
+    "acento":  "#46e0c0",
+    "material":  "../../Material/L08_medusa",
+    "guion":  "guion_l08.txt",
+    "extra":  "extra_l08.js",
+    "fondo":  "#06141a",
+    "titulo_estilo":  "left",
+    "titulo_segundos":  2.4,
+    "min_seg":  0.36,
+    "tramos":  [
+                   {
+                       "desde":  "En 1996",
+                       "tipo":  "propio",
+                       "fn":  "t00"
+                   },
+                   {
+                       "desde":  "Habían visto a una medusa",
+                       "tipo":  "propio",
+                       "fn":  "t00b"
+                   },
+                   {
+                       "desde":  "La llamaron Turritopsis",
+                       "tipo":  "foto",
+                       "archivo":  "imagenes/01_pixabay_2883.jpg",
+                       "mov":  "acercar",
+                       "foco":  [
+                                    0.5,
+                                    0.42
+                                ]
+                   },
+                   {
+                       "desde":  "Hoy la pregunta es esa",
+                       "tipo":  "propio",
+                       "fn":  "t01"
+                   },
+                   {
+                       "desde":  "Y si un animal de cuatro milímetros",
+                       "tipo":  "foto",
+                       "archivo":  "imagenes/08_wikimedia_80379563.jpg",
+                       "mov":  "alejar",
+                       "foco":  [
+                                    0.5,
+                                    0.45
+                                ]
+                   },
+                   {
+                       "desde":  "Te adelanto lo que viene",
+                       "tipo":  "propio",
+                       "fn":  "t02"
+                   },
+                   {
+                       "desde":  "Para entender el truco",
+                       "tipo":  "propio",
+                       "fn":  "t03"
+                   },
+                   {
+                       "desde":  "Turritopsis hace lo mismo",
+                       "tipo":  "propio",
+                       "fn":  "t04"
+                   },
+                   {
+                       "desde":  "No es una metáfora",
+                       "tipo":  "clip",
+                       "archivo":  "clips/03_wikimedia_42649898.webm",
+                       "inicio":  0,
+                       "largo":  6,
+                       "velocidad":  0.7
+                   },
+                   {
+                       "desde":  "Y puede repetirlo",
+                       "tipo":  "propio",
+                       "fn":  "t05"
+                   },
+                   {
+                       "desde":  "Pero aquí viene lo primero",
+                       "tipo":  "foto",
+                       "archivo":  "imagenes/15_openverse_8d2d36f4-a2db-4531-b70a-78f1b5e0d399.jpg",
+                       "mov":  "derecha",
+                       "foco":  [
+                                    0.5,
+                                    0.5
+                                ]
+                   },
+                   {
+                       "desde":  "En el mar, la medusa",
+                       "tipo":  "foto",
+                       "archivo":  "imagenes/07_openverse_5da10b3e-7b43-47ec-8f0e-2842df822836.jpg",
+                       "mov":  "acercar",
+                       "foco":  [
+                                    0.5,
+                                    0.45
+                                ]
+                   },
+                   {
+                       "desde":  "Y su etapa de pólipo",
+                       "tipo":  "propio",
+                       "fn":  "t06"
+                   },
+                   {
+                       "desde":  "O sea: la medusa no le ganó",
+                       "tipo":  "propio",
+                       "fn":  "t07"
+                   },
+                   {
+                       "desde":  "Por eso el récord real",
+                       "tipo":  "foto",
+                       "archivo":  "imagenes/16_pixabay_4419108.jpg",
+                       "mov":  "alejar",
+                       "foco":  [
+                                    0.5,
+                                    0.5
+                                ]
+                   },
+                   {
+                       "desde":  "Se llama Arctica islandica",
+                       "tipo":  "propio",
+                       "fn":  "t08"
+                   },
+                   {
+                       "desde":  "Una de ellas, capturada en 2006",
+                       "tipo":  "propio",
+                       "fn":  "t08b"
+                   },
+                   {
+                       "desde":  "La llamaron Ming",
+                       "tipo":  "propio",
+                       "fn":  "t09"
+                   },
+                   {
+                       "desde":  "Esa almeja no se reprograma",
+                       "tipo":  "clip",
+                       "archivo":  "clips/06_pixabay_95605.mp4",
+                       "inicio":  0,
+                       "largo":  5,
+                       "velocidad":  0.75
+                   },
+                   {
+                       "desde":  "La hidra, un pólipo de agua dulce",
+                       "tipo":  "propio",
+                       "fn":  "t09b"
+                   },
+                   {
+                       "desde":  "Entonces, ¿para qué sirve la medusa",
+                       "tipo":  "propio",
+                       "fn":  "t10"
+                   },
+                   {
+                       "desde":  "Si sus células adultas",
+                       "tipo":  "foto",
+                       "archivo":  "imagenes/12_pixabay_2815641.jpg",
+                       "mov":  "acercar",
+                       "foco":  [
+                                    0.5,
+                                    0.4
+                                ]
+                   },
+                   {
+                       "desde":  "Hoy se estudia justamente eso",
+                       "tipo":  "foto",
+                       "archivo":  "imagenes/13_smithsonian_ld1-1643411832772-1643411843001-0.jpg",
+                       "mov":  "alejar",
+                       "foco":  [
+                                    0.5,
+                                    0.5
+                                ]
+                   },
+                   {
+                       "desde":  "Porque ese es el problema",
+                       "tipo":  "propio",
+                       "fn":  "t11"
+                   },
+                   {
+                       "desde":  "La medusa no descubrió",
+                       "tipo":  "propio",
+                       "fn":  "t12"
+                   },
+                   {
+                       "desde":  "La próxima vez que veas",
+                       "tipo":  "clip",
+                       "archivo":  "clips/01_pixabay_213616.mp4",
+                       "inicio":  0,
+                       "largo":  6,
+                       "velocidad":  0.7
+                   },
+                   {
+                       "desde":  "No le ganó a la muerte",
+                       "tipo":  "propio",
+                       "fn":  "t13"
+                   }
+               ]
+}

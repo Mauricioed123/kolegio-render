@@ -1,0 +1,898 @@
+{
+ "code": "l08",
+ "scenes": [
+  {
+   "i": 0,
+   "t0": 2.0,
+   "t1": 8.492
+  },
+  {
+   "i": 1,
+   "t0": 8.492,
+   "t1": 19.015
+  },
+  {
+   "i": 2,
+   "t0": 19.015,
+   "t1": 27.54
+  },
+  {
+   "i": 3,
+   "t0": 27.54,
+   "t1": 31.894
+  },
+  {
+   "i": 4,
+   "t0": 31.894,
+   "t1": 37.228
+  },
+  {
+   "i": 5,
+   "t0": 37.228,
+   "t1": 47.702
+  },
+  {
+   "i": 6,
+   "t0": 47.702,
+   "t1": 59.954
+  },
+  {
+   "i": 7,
+   "t0": 59.954,
+   "t1": 71.104
+  },
+  {
+   "i": 8,
+   "t0": 71.104,
+   "t1": 82.16
+  },
+  {
+   "i": 9,
+   "t0": 82.16,
+   "t1": 87.73
+  },
+  {
+   "i": 10,
+   "t0": 87.73,
+   "t1": 95.985
+  },
+  {
+   "i": 11,
+   "t0": 95.985,
+   "t1": 101.968
+  },
+  {
+   "i": 12,
+   "t0": 101.968,
+   "t1": 109.274
+  },
+  {
+   "i": 13,
+   "t0": 109.274,
+   "t1": 117.293
+  },
+  {
+   "i": 14,
+   "t0": 117.293,
+   "t1": 121.797
+  },
+  {
+   "i": 15,
+   "t0": 121.797,
+   "t1": 129.196
+  },
+  {
+   "i": 16,
+   "t0": 129.196,
+   "t1": 139.013
+  },
+  {
+   "i": 17,
+   "t0": 139.013,
+   "t1": 150.731
+  },
+  {
+   "i": 18,
+   "t0": 150.731,
+   "t1": 158.662
+  },
+  {
+   "i": 19,
+   "t0": 158.662,
+   "t1": 165.499
+  },
+  {
+   "i": 20,
+   "t0": 165.499,
+   "t1": 171.057
+  },
+  {
+   "i": 21,
+   "t0": 171.057,
+   "t1": 177.593
+  },
+  {
+   "i": 22,
+   "t0": 177.593,
+   "t1": 184.354
+  },
+  {
+   "i": 23,
+   "t0": 184.354,
+   "t1": 191.803
+  },
+  {
+   "i": 24,
+   "t0": 191.803,
+   "t1": 202.6
+  },
+  {
+   "i": 25,
+   "t0": 202.6,
+   "t1": 212.825
+  },
+  {
+   "i": 26,
+   "t0": 212.825,
+   "t1": 217.895
+  }
+ ],
+ "subs": [
+  {
+   "p": 0,
+   "s": 2.4,
+   "e": 4.262,
+   "text": "En 1996,"
+  },
+  {
+   "p": 0,
+   "s": 4.564,
+   "e": 6.841,
+   "text": "un grupo de biólogos marinos publicó un artículo"
+  },
+  {
+   "p": 0,
+   "s": 6.841,
+   "e": 7.913,
+   "text": "que parecía un error."
+  },
+  {
+   "p": 1,
+   "s": 8.742,
+   "e": 10.465,
+   "text": "Habían visto a una medusa adulta,"
+  },
+  {
+   "p": 1,
+   "s": 10.901,
+   "e": 12.182,
+   "text": "del tamaño de una lenteja,"
+  },
+  {
+   "p": 1,
+   "s": 12.76,
+   "e": 14.044,
+   "text": "volver a su etapa de bebé."
+  },
+  {
+   "p": 1,
+   "s": 15.097,
+   "e": 15.541,
+   "text": "No morir:"
+  },
+  {
+   "p": 1,
+   "s": 16.372,
+   "e": 17.007,
+   "text": "deshacerse"
+  },
+  {
+   "p": 1,
+   "s": 17.392,
+   "e": 18.288,
+   "text": "y empezar de nuevo."
+  },
+  {
+   "p": 2,
+   "s": 19.265,
+   "e": 21.433,
+   "text": "La llamaron Turritopsis dohrnii."
+  },
+  {
+   "p": 2,
+   "s": 21.986,
+   "e": 24.091,
+   "text": "Y desde entonces la prensa le puso un nombre"
+  },
+  {
+   "p": 2,
+   "s": 24.091,
+   "e": 25.211,
+   "text": "que no le corresponde:"
+  },
+  {
+   "p": 2,
+   "s": 25.785,
+   "e": 26.984,
+   "text": "la medusa inmortal."
+  },
+  {
+   "p": 3,
+   "s": 27.79,
+   "e": 28.159,
+   "text": "Hoy"
+  },
+  {
+   "p": 3,
+   "s": 28.53,
+   "e": 29.468,
+   "text": "la pregunta es esa:"
+  },
+  {
+   "p": 3,
+   "s": 30.34,
+   "e": 31.374,
+   "text": "¿se puede no morir?"
+  },
+  {
+   "p": 4,
+   "s": 32.144,
+   "e": 35.029,
+   "text": "Y si un animal de cuatro milímetros encontró la manera,"
+  },
+  {
+   "p": 4,
+   "s": 35.517,
+   "e": 36.404,
+   "text": "¿por qué nosotros no?"
+  },
+  {
+   "p": 5,
+   "s": 37.478,
+   "e": 37.923,
+   "text": "Te adelanto"
+  },
+  {
+   "p": 5,
+   "s": 38.223,
+   "e": 39.044,
+   "text": "lo que viene:"
+  },
+  {
+   "p": 5,
+   "s": 39.64,
+   "e": 40.436,
+   "text": "cómo lo hace,"
+  },
+  {
+   "p": 5,
+   "s": 41.226,
+   "e": 42.373,
+   "text": "por qué eso no la salva,"
+  },
+  {
+   "p": 5,
+   "s": 43.114,
+   "e": 44.592,
+   "text": "y qué otro animal se llevó el"
+  },
+  {
+   "p": 5,
+   "s": 44.592,
+   "e": 46.209,
+   "text": "récord de edad sin ningún truco."
+  },
+  {
+   "p": 6,
+   "s": 47.952,
+   "e": 50.197,
+   "text": "Para entender el truco hay que ver su vida normal."
+  },
+  {
+   "p": 6,
+   "s": 50.834,
+   "e": 52.605,
+   "text": "Una medusa común nace pólipo:"
+  },
+  {
+   "p": 6,
+   "s": 52.922,
+   "e": 54.187,
+   "text": "un tubito pegado a la roca."
+  },
+  {
+   "p": 6,
+   "s": 54.965,
+   "e": 57.011,
+   "text": "De ahí se desprende una medusa que nada,"
+  },
+  {
+   "p": 6,
+   "s": 57.317,
+   "e": 58.633,
+   "text": "se reproduce y muere."
+  },
+  {
+   "p": 6,
+   "s": 59.248,
+   "e": 59.645,
+   "text": "Fin."
+  },
+  {
+   "p": 7,
+   "s": 60.204,
+   "e": 60.585,
+   "text": "Turritopsis"
+  },
+  {
+   "p": 7,
+   "s": 61.003,
+   "e": 62.124,
+   "text": "hace lo mismo,"
+  },
+  {
+   "p": 7,
+   "s": 62.79,
+   "e": 65.262,
+   "text": "pero cuando la hieren, la estresan o envejece,"
+  },
+  {
+   "p": 7,
+   "s": 65.573,
+   "e": 66.458,
+   "text": "hace algo distinto:"
+  },
+  {
+   "p": 7,
+   "s": 67.239,
+   "e": 68.706,
+   "text": "su tejido se reprograma"
+  },
+  {
+   "p": 7,
+   "s": 69.137,
+   "e": 70.416,
+   "text": "y vuelve a ser pólipo."
+  },
+  {
+   "p": 8,
+   "s": 71.354,
+   "e": 72.124,
+   "text": "No es una metáfora."
+  },
+  {
+   "p": 8,
+   "s": 72.608,
+   "e": 74.736,
+   "text": "Sus células adultas cambian de oficio."
+  },
+  {
+   "p": 8,
+   "s": 75.257,
+   "e": 77.14,
+   "text": "Se llama transdiferenciación,"
+  },
+  {
+   "p": 8,
+   "s": 77.518,
+   "e": 79.823,
+   "text": "y es como si tu piel pudiera convertirse otra vez"
+  },
+  {
+   "p": 8,
+   "s": 79.823,
+   "e": 81.197,
+   "text": "en el embrión del que salió."
+  },
+  {
+   "p": 9,
+   "s": 82.41,
+   "e": 83.298,
+   "text": "Y puede repetirlo."
+  },
+  {
+   "p": 9,
+   "s": 83.944,
+   "e": 84.665,
+   "text": "Varias veces."
+  },
+  {
+   "p": 9,
+   "s": 85.534,
+   "e": 85.97,
+   "text": "En teoría,"
+  },
+  {
+   "p": 9,
+   "s": 86.585,
+   "e": 87.079,
+   "text": "sin límite."
+  },
+  {
+   "p": 10,
+   "s": 87.98,
+   "e": 88.368,
+   "text": "Pero"
+  },
+  {
+   "p": 10,
+   "s": 88.684,
+   "e": 90.433,
+   "text": "aquí viene lo primero que la prensa omite."
+  },
+  {
+   "p": 10,
+   "s": 91.318,
+   "e": 93.64,
+   "text": "Ese truco se ha visto cuando la medusa está estresada,"
+  },
+  {
+   "p": 10,
+   "s": 93.98,
+   "e": 95.263,
+   "text": "y sobre todo en el laboratorio."
+  },
+  {
+   "p": 11,
+   "s": 96.235,
+   "e": 98.134,
+   "text": "En el mar, la medusa sigue siendo alimento:"
+  },
+  {
+   "p": 11,
+   "s": 98.701,
+   "e": 99.215,
+   "text": "peces,"
+  },
+  {
+   "p": 11,
+   "s": 99.468,
+   "e": 100.16,
+   "text": "tortugas,"
+  },
+  {
+   "p": 11,
+   "s": 100.516,
+   "e": 101.204,
+   "text": "otras medusas."
+  },
+  {
+   "p": 12,
+   "s": 102.218,
+   "e": 103.164,
+   "text": "Y su etapa de pólipo,"
+  },
+  {
+   "p": 12,
+   "s": 103.546,
+   "e": 104.906,
+   "text": "la que debería ser su refugio,"
+  },
+  {
+   "p": 12,
+   "s": 105.388,
+   "e": 106.225,
+   "text": "es la más indefensa:"
+  },
+  {
+   "p": 12,
+   "s": 107.018,
+   "e": 108.762,
+   "text": "la comen babosas y crustáceos."
+  },
+  {
+   "p": 13,
+   "s": 109.524,
+   "e": 110.329,
+   "text": "O sea:"
+  },
+  {
+   "p": 13,
+   "s": 110.6,
+   "e": 112.395,
+   "text": "la medusa no le ganó a la muerte."
+  },
+  {
+   "p": 13,
+   "s": 113.205,
+   "e": 114.1,
+   "text": "Le ganó a la vejez."
+  },
+  {
+   "p": 13,
+   "s": 114.692,
+   "e": 116.068,
+   "text": "Y solo dentro de su cuerpo."
+  },
+  {
+   "p": 14,
+   "s": 117.543,
+   "e": 119.674,
+   "text": "Por eso el récord real de edad no lo tiene ella."
+  },
+  {
+   "p": 14,
+   "s": 120.242,
+   "e": 121.224,
+   "text": "Lo tiene una almeja."
+  },
+  {
+   "p": 15,
+   "s": 122.047,
+   "e": 124.237,
+   "text": "Se llama Arctica islandica,"
+  },
+  {
+   "p": 15,
+   "s": 124.759,
+   "e": 127.685,
+   "text": "vive enterrada en el Atlántico norte y crece tan lento"
+  },
+  {
+   "p": 15,
+   "s": 127.939,
+   "e": 128.879,
+   "text": "que parece detenida."
+  },
+  {
+   "p": 16,
+   "s": 129.446,
+   "e": 130.191,
+   "text": "Una de ellas,"
+  },
+  {
+   "p": 16,
+   "s": 130.476,
+   "e": 131.691,
+   "text": "capturada en 2006,"
+  },
+  {
+   "p": 16,
+   "s": 132.075,
+   "e": 133.824,
+   "text": "tenía 507 años."
+  },
+  {
+   "p": 16,
+   "s": 134.426,
+   "e": 136.989,
+   "text": "Tenía veintiuno cuando Magallanes cruzó el estrecho"
+  },
+  {
+   "p": 16,
+   "s": 136.989,
+   "e": 138.082,
+   "text": "que lleva su nombre."
+  },
+  {
+   "p": 17,
+   "s": 139.263,
+   "e": 140.091,
+   "text": "La llamaron Ming."
+  },
+  {
+   "p": 17,
+   "s": 140.499,
+   "e": 142.257,
+   "text": "Y cuando los científicos la abrieron"
+  },
+  {
+   "p": 17,
+   "s": 142.257,
+   "e": 143.474,
+   "text": "para contar sus anillos,"
+  },
+  {
+   "p": 17,
+   "s": 143.991,
+   "e": 144.541,
+   "text": "la mataron."
+  },
+  {
+   "p": 17,
+   "s": 145.516,
+   "e": 147.723,
+   "text": "El animal más viejo que conocemos"
+  },
+  {
+   "p": 17,
+   "s": 148.135,
+   "e": 149.784,
+   "text": "murió por el estudio que lo hizo famoso."
+  },
+  {
+   "p": 18,
+   "s": 150.981,
+   "e": 152.233,
+   "text": "Esa almeja no se reprograma."
+  },
+  {
+   "p": 18,
+   "s": 152.672,
+   "e": 153.407,
+   "text": "Solo gasta poco:"
+  },
+  {
+   "p": 18,
+   "s": 154.079,
+   "e": 155.752,
+   "text": "poco oxígeno, poca energía,"
+  },
+  {
+   "p": 18,
+   "s": 156.538,
+   "e": 158.065,
+   "text": "estrés oxidativo casi nulo."
+  },
+  {
+   "p": 19,
+   "s": 158.912,
+   "e": 160.915,
+   "text": "La hidra, un pólipo de agua dulce,"
+  },
+  {
+   "p": 19,
+   "s": 161.19,
+   "e": 162.015,
+   "text": "hace algo parecido:"
+  },
+  {
+   "p": 19,
+   "s": 162.753,
+   "e": 164.812,
+   "text": "sus células se renuevan sin perder el ritmo."
+  },
+  {
+   "p": 20,
+   "s": 165.749,
+   "e": 166.229,
+   "text": "Entonces,"
+  },
+  {
+   "p": 20,
+   "s": 166.831,
+   "e": 167.893,
+   "text": "¿para qué sirve la medusa?"
+  },
+  {
+   "p": 20,
+   "s": 169.138,
+   "e": 170.005,
+   "text": "Sirve como plano."
+  },
+  {
+   "p": 21,
+   "s": 171.307,
+   "e": 173.566,
+   "text": "Si sus células adultas pueden volver a ser jóvenes,"
+  },
+  {
+   "p": 21,
+   "s": 173.566,
+   "e": 175.699,
+   "text": "quizá haya una forma de hacerlo en las nuestras,"
+  },
+  {
+   "p": 21,
+   "s": 176.272,
+   "e": 176.958,
+   "text": "pero controlada."
+  },
+  {
+   "p": 22,
+   "s": 177.843,
+   "e": 179.131,
+   "text": "Hoy se estudia justamente eso:"
+  },
+  {
+   "p": 22,
+   "s": 179.726,
+   "e": 180.862,
+   "text": "qué señales permiten"
+  },
+  {
+   "p": 22,
+   "s": 180.862,
+   "e": 183.677,
+   "text": "que una célula cambie de oficio sin volverse un tumor."
+  },
+  {
+   "p": 23,
+   "s": 184.604,
+   "e": 186.279,
+   "text": "Porque ese es el problema de la inmortalidad:"
+  },
+  {
+   "p": 23,
+   "s": 186.697,
+   "e": 187.782,
+   "text": "no es solo vivir más."
+  },
+  {
+   "p": 23,
+   "s": 188.456,
+   "e": 190.864,
+   "text": "Es vivir más sin que las células se desordenen."
+  },
+  {
+   "p": 24,
+   "s": 192.053,
+   "e": 194.166,
+   "text": "La medusa no descubrió cómo no morir."
+  },
+  {
+   "p": 24,
+   "s": 194.958,
+   "e": 196.34,
+   "text": "Descubrió cómo volver atrás."
+  },
+  {
+   "p": 24,
+   "s": 197.409,
+   "e": 198.964,
+   "text": "La almeja descubrió cómo durar."
+  },
+  {
+   "p": 24,
+   "s": 199.838,
+   "e": 201.658,
+   "text": "Y ninguna de las dos lo hizo para nosotros."
+  },
+  {
+   "p": 25,
+   "s": 202.85,
+   "e": 204.766,
+   "text": "La próxima vez que veas una medusa en la playa,"
+  },
+  {
+   "p": 25,
+   "s": 205.219,
+   "e": 205.76,
+   "text": "piensa en esto:"
+  },
+  {
+   "p": 25,
+   "s": 206.369,
+   "e": 208.986,
+   "text": "en el agua hay un animal que puede empezar de nuevo,"
+  },
+  {
+   "p": 25,
+   "s": 209.663,
+   "e": 210.254,
+   "text": "y aun así"
+  },
+  {
+   "p": 25,
+   "s": 210.496,
+   "e": 212.166,
+   "text": "el mar se lo come todos los días."
+  },
+  {
+   "p": 26,
+   "s": 213.075,
+   "e": 213.965,
+   "text": "No le ganó a la muerte."
+  },
+  {
+   "p": 26,
+   "s": 214.803,
+   "e": 215.695,
+   "text": "Le ganó al calendario."
+  }
+ ],
+ "para": [
+  [
+   2.4,
+   7.913
+  ],
+  [
+   8.742,
+   18.288
+  ],
+  [
+   19.265,
+   26.984
+  ],
+  [
+   27.79,
+   31.374
+  ],
+  [
+   32.144,
+   36.404
+  ],
+  [
+   37.478,
+   46.209
+  ],
+  [
+   47.952,
+   59.645
+  ],
+  [
+   60.204,
+   70.416
+  ],
+  [
+   71.354,
+   81.197
+  ],
+  [
+   82.41,
+   87.079
+  ],
+  [
+   87.98,
+   95.263
+  ],
+  [
+   96.235,
+   101.204
+  ],
+  [
+   102.218,
+   108.762
+  ],
+  [
+   109.524,
+   116.068
+  ],
+  [
+   117.543,
+   121.224
+  ],
+  [
+   122.047,
+   128.879
+  ],
+  [
+   129.446,
+   138.082
+  ],
+  [
+   139.263,
+   149.784
+  ],
+  [
+   150.981,
+   158.065
+  ],
+  [
+   158.912,
+   164.812
+  ],
+  [
+   165.749,
+   170.005
+  ],
+  [
+   171.307,
+   176.958
+  ],
+  [
+   177.843,
+   183.677
+  ],
+  [
+   184.604,
+   190.864
+  ],
+  [
+   192.053,
+   201.658
+  ],
+  [
+   202.85,
+   212.166
+  ],
+  [
+   213.075,
+   215.695
+  ]
+ ],
+ "outro": 217.895,
+ "total": 222.895,
+ "voiceOffset": 2.4,
+ "audio": "voice_l08.wav"
+}

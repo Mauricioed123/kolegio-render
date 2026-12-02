@@ -1,0 +1,88 @@
+{
+ "codigo": "l08",
+ "material": "../../Material/L08_medusa",
+ "archivos": {
+  "imagenes/01_pixabay_2883.jpg": {
+   "url": "mat_l08/01_pixabay_2883.jpg",
+   "ancho": 1280,
+   "alto": 854,
+   "etiqueta": "Foto: PublicDomainPictures · Pixabay",
+   "tipo": "foto"
+  },
+  "imagenes/08_wikimedia_80379563.jpg": {
+   "url": "mat_l08/08_wikimedia_80379563.jpg",
+   "ancho": 1920,
+   "alto": 1272,
+   "etiqueta": "Foto: W.carter · Wikimedia Commons",
+   "tipo": "foto"
+  },
+  "clips/03_wikimedia_42649898.webm": {
+   "carpeta": "mat_l08/03_wikimedia_42649898_0",
+   "n": 180,
+   "fps": 30,
+   "ancho": 500,
+   "alto": 334,
+   "etiqueta": "Video: TANAKA Juuyoh (田中十洋) · Wikimedia Commons",
+   "tipo": "clip",
+   "clave": "0.0|6.0|1796239397.6559734",
+   "segundos": 6.0
+  },
+  "imagenes/15_openverse_8d2d36f4-a2db-4531-b70a-78f1b5e0d399.jpg": {
+   "url": "mat_l08/15_openverse_8d2d36f4-a2db-4531-b70a-78f1b5e0d399.jpg",
+   "ancho": 2560,
+   "alto": 1920,
+   "etiqueta": "Foto: Totti · Wikimedia",
+   "tipo": "foto"
+  },
+  "imagenes/07_openverse_5da10b3e-7b43-47ec-8f0e-2842df822836.jpg": {
+   "url": "mat_l08/07_openverse_5da10b3e-7b43-47ec-8f0e-2842df822836.jpg",
+   "ancho": 1024,
+   "alto": 600,
+   "etiqueta": "Foto: szeke · Flickr",
+   "tipo": "foto"
+  },
+  "imagenes/16_pixabay_4419108.jpg": {
+   "url": "mat_l08/16_pixabay_4419108.jpg",
+   "ancho": 1280,
+   "alto": 854,
+   "etiqueta": "Foto: garten-gg · Pixabay",
+   "tipo": "foto"
+  },
+  "clips/06_pixabay_95605.mp4": {
+   "carpeta": "mat_l08/06_pixabay_95605_0",
+   "n": 150,
+   "fps": 30,
+   "ancho": 1920,
+   "alto": 1080,
+   "etiqueta": "Video: Kmeel_com · Pixabay",
+   "tipo": "clip",
+   "clave": "0.0|5.0|1796239400.1382647",
+   "segundos": 5.0
+  },
+  "imagenes/12_pixabay_2815641.jpg": {
+   "url": "mat_l08/12_pixabay_2815641.jpg",
+   "ancho": 1280,
+   "alto": 854,
+   "etiqueta": "Foto: jarmoluk · Pixabay",
+   "tipo": "foto"
+  },
+  "imagenes/13_smithsonian_ld1-1643411832772-1643411843001-0.jpg": {
+   "url": "mat_l08/13_smithsonian_ld1-1643411832772-1643411843001-0.jpg",
+   "ancho": 2560,
+   "alto": 1706,
+   "etiqueta": "Foto: Dr. Karen J. Osborn / NMNH - Inverte… · Smithsonian",
+   "tipo": "foto"
+  },
+  "clips/01_pixabay_213616.mp4": {
+   "carpeta": "mat_l08/01_pixabay_213616_0",
+   "n": 180,
+   "fps": 30,
+   "ancho": 1920,
+   "alto": 1080,
+   "etiqueta": "Video: ChristianBodhi · Pixabay",
+   "tipo": "clip",
+   "clave": "0.0|6.0|1796239395.8216424",
+   "segundos": 6.0
+  }
+ }
+}
