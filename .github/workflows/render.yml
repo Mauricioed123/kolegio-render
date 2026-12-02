@@ -60,7 +60,16 @@ jobs:
         run: cp trabajo/* motor/
 
       - name: Render
-        run: cd motor && python renderizar.py "${{ inputs.codigo }}" "${{ inputs.modo }}" ${{ inputs.tiempos }} --procesos ${{ inputs.procesos }}
+        run: |
+          cd motor
+          python renderizar.py "${{ inputs.codigo }}" "${{ inputs.modo }}" ${{ inputs.tiempos }} --procesos ${{ inputs.procesos }} > render_stdout.log 2>&1 &
+          PID=$!
+          while kill -0 $PID 2>/dev/null; do
+            sleep 30
+            echo "piezas terminadas: $(ls *_p*.mp4 2>/dev/null | wc -l) | $(date +%H:%M:%S)"
+          done
+          wait $PID
+          tail -15 render_stdout.log
 
       - name: Diagnostico si falla
         if: failure()
