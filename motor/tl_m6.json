@@ -1,0 +1,487 @@
+{
+ "code": "m6",
+ "scenes": [
+  {
+   "i": 0,
+   "t0": 2.0,
+   "t1": 16.781
+  },
+  {
+   "i": 1,
+   "t0": 16.781,
+   "t1": 36.678
+  },
+  {
+   "i": 2,
+   "t0": 36.678,
+   "t1": 47.188
+  },
+  {
+   "i": 3,
+   "t0": 47.188,
+   "t1": 63.523
+  },
+  {
+   "i": 4,
+   "t0": 63.523,
+   "t1": 87.317
+  },
+  {
+   "i": 5,
+   "t0": 87.317,
+   "t1": 109.656
+  },
+  {
+   "i": 6,
+   "t0": 109.656,
+   "t1": 132.193
+  },
+  {
+   "i": 7,
+   "t0": 132.193,
+   "t1": 140.903
+  },
+  {
+   "i": 8,
+   "t0": 140.903,
+   "t1": 148.553
+  },
+  {
+   "i": 9,
+   "t0": 148.553,
+   "t1": 157.826
+  }
+ ],
+ "subs": [
+  {
+   "p": 0,
+   "s": 2.712,
+   "e": 6.364,
+   "text": "Una noche de 2016, en un acuario de Nueva Zelanda,"
+  },
+  {
+   "p": 0,
+   "s": 6.672,
+   "e": 7.765,
+   "text": "todos se fueron a casa."
+  },
+  {
+   "p": 0,
+   "s": 8.157,
+   "e": 9.582,
+   "text": "A la mañana siguiente,"
+  },
+  {
+   "p": 0,
+   "s": 9.837,
+   "e": 12.393,
+   "text": "uno de los estanques estaba vacío."
+  },
+  {
+   "p": 0,
+   "s": 12.393,
+   "e": 16.47,
+   "text": "Su habitante, un pulpo llamado Inky, había desaparecido."
+  },
+  {
+   "p": 1,
+   "s": 17.031,
+   "e": 19.139,
+   "text": "Los cuidadores siguieron la única pista:"
+  },
+  {
+   "p": 1,
+   "s": 19.398,
+   "e": 21.344,
+   "text": "un rastro húmedo en el suelo."
+  },
+  {
+   "p": 1,
+   "s": 21.58,
+   "e": 23.216,
+   "text": "Inky había aprovechado"
+  },
+  {
+   "p": 1,
+   "s": 23.216,
+   "e": 27.012,
+   "text": "que la tapa de su estanque quedó apenas abierta. Salió,"
+  },
+  {
+   "p": 1,
+   "s": 27.253,
+   "e": 28.932,
+   "text": "cruzó el piso a oscuras,"
+  },
+  {
+   "p": 1,
+   "s": 28.932,
+   "e": 30.3,
+   "text": "encontró un desagüe"
+  },
+  {
+   "p": 1,
+   "s": 30.3,
+   "e": 32.413,
+   "text": "y se deslizó por una tubería de"
+  },
+  {
+   "p": 1,
+   "s": 32.413,
+   "e": 34.651,
+   "text": "cincuenta metros… directo al mar."
+  },
+  {
+   "p": 1,
+   "s": 35.087,
+   "e": 35.877,
+   "text": "Nunca más lo vieron."
+  },
+  {
+   "p": 2,
+   "s": 36.928,
+   "e": 38.927,
+   "text": "¿Cómo un animal sin huesos,"
+  },
+  {
+   "p": 2,
+   "s": 38.927,
+   "e": 42.192,
+   "text": "pariente de los caracoles, logra una fuga así?"
+  },
+  {
+   "p": 2,
+   "s": 42.524,
+   "e": 43.498,
+   "text": "La respuesta es"
+  },
+  {
+   "p": 2,
+   "s": 43.498,
+   "e": 45.23,
+   "text": "que el pulpo tiene una de las"
+  },
+  {
+   "p": 2,
+   "s": 45.23,
+   "e": 47.125,
+   "text": "mentes más extrañas del planeta."
+  },
+  {
+   "p": 3,
+   "s": 47.438,
+   "e": 48.919,
+   "text": "Empecemos por el cuerpo."
+  },
+  {
+   "p": 3,
+   "s": 49.271,
+   "e": 51.325,
+   "text": "Su única parte dura es el pico,"
+  },
+  {
+   "p": 3,
+   "s": 51.325,
+   "e": 53.499,
+   "text": "por eso puede pasar por cualquier"
+  },
+  {
+   "p": 3,
+   "s": 53.499,
+   "e": 56.097,
+   "text": "agujero un poco más grande que ese pico."
+  },
+  {
+   "p": 3,
+   "s": 56.097,
+   "e": 57.547,
+   "text": "Tiene tres corazones,"
+  },
+  {
+   "p": 3,
+   "s": 57.82,
+   "e": 59.964,
+   "text": "sangre azul, y puede cambiar de color"
+  },
+  {
+   "p": 3,
+   "s": 59.964,
+   "e": 62.966,
+   "text": "en menos de un segundo para confundirse con una roca."
+  },
+  {
+   "p": 4,
+   "s": 63.773,
+   "e": 65.571,
+   "text": "Pero lo más raro es su cerebro."
+  },
+  {
+   "p": 4,
+   "s": 65.983,
+   "e": 69.057,
+   "text": "Un pulpo tiene unos quinientos millones de neuronas,"
+  },
+  {
+   "p": 4,
+   "s": 69.057,
+   "e": 70.679,
+   "text": "casi tantas como un perro."
+  },
+  {
+   "p": 4,
+   "s": 70.938,
+   "e": 73.49,
+   "text": "Y dos de cada tres no están en la cabeza:"
+  },
+  {
+   "p": 4,
+   "s": 73.831,
+   "e": 76.154,
+   "text": "están repartidas en sus ocho brazos."
+  },
+  {
+   "p": 4,
+   "s": 76.154,
+   "e": 77.703,
+   "text": "Cada brazo puede tocar,"
+  },
+  {
+   "p": 4,
+   "s": 77.703,
+   "e": 80.92,
+   "text": "saborear y decidir pequeñas acciones por su cuenta,"
+  },
+  {
+   "p": 4,
+   "s": 80.92,
+   "e": 84.256,
+   "text": "mientras el cerebro central da las órdenes generales."
+  },
+  {
+   "p": 4,
+   "s": 84.676,
+   "e": 87.282,
+   "text": "Es como un equipo de ocho jugadores con un capitán."
+  },
+  {
+   "p": 5,
+   "s": 87.567,
+   "e": 89.067,
+   "text": "Y vaya que lo usa."
+  },
+  {
+   "p": 5,
+   "s": 89.438,
+   "e": 90.642,
+   "text": "En los laboratorios,"
+  },
+  {
+   "p": 5,
+   "s": 90.642,
+   "e": 93.469,
+   "text": "los pulpos aprenden a abrir frascos con tapa rosca,"
+  },
+  {
+   "p": 5,
+   "s": 93.469,
+   "e": 94.778,
+   "text": "incluso desde adentro."
+  },
+  {
+   "p": 5,
+   "s": 94.778,
+   "e": 96.61,
+   "text": "En un acuario de Estados Unidos,"
+  },
+  {
+   "p": 5,
+   "s": 96.61,
+   "e": 98.809,
+   "text": "los pulpos distinguían a cada cuidador,"
+  },
+  {
+   "p": 5,
+   "s": 98.809,
+   "e": 100.956,
+   "text": "aunque todos usaran el mismo uniforme,"
+  },
+  {
+   "p": 5,
+   "s": 100.956,
+   "e": 103.783,
+   "text": "y al que los molestaba le lanzaban chorros de agua."
+  },
+  {
+   "p": 5,
+   "s": 104.206,
+   "e": 106.865,
+   "text": "Y en Alemania, un pulpo llamado Otto se hizo famoso"
+  },
+  {
+   "p": 5,
+   "s": 106.865,
+   "e": 109.623,
+   "text": "por apagar una lámpara del acuario a chorros de agua."
+  },
+  {
+   "p": 6,
+   "s": 109.906,
+   "e": 111.498,
+   "text": "Ahora, el giro:"
+  },
+  {
+   "p": 6,
+   "s": 111.978,
+   "e": 114.523,
+   "text": "nuestro último antepasado común con el pulpo"
+  },
+  {
+   "p": 6,
+   "s": 114.523,
+   "e": 117.123,
+   "text": "vivió hace unos seiscientos millones de años,"
+  },
+  {
+   "p": 6,
+   "s": 117.123,
+   "e": 119.452,
+   "text": "y era un animalito parecido a un gusano,"
+  },
+  {
+   "p": 6,
+   "s": 119.728,
+   "e": 121.362,
+   "text": "con un cerebro diminuto."
+  },
+  {
+   "p": 6,
+   "s": 121.362,
+   "e": 124.69,
+   "text": "Eso significa que la inteligencia apareció dos veces"
+  },
+  {
+   "p": 6,
+   "s": 124.69,
+   "e": 126.445,
+   "text": "en la historia de la vida,"
+  },
+  {
+   "p": 6,
+   "s": 126.445,
+   "e": 128.805,
+   "text": "por caminos completamente distintos:"
+  },
+  {
+   "p": 6,
+   "s": 129.144,
+   "e": 131.808,
+   "text": "una en nuestra rama y otra en la del pulpo."
+  },
+  {
+   "p": 7,
+   "s": 132.443,
+   "e": 134.497,
+   "text": "Por eso, algunos científicos dicen"
+  },
+  {
+   "p": 7,
+   "s": 134.497,
+   "e": 136.885,
+   "text": "que estudiar al pulpo es lo más parecido"
+  },
+  {
+   "p": 7,
+   "s": 136.885,
+   "e": 138.994,
+   "text": "a conocer una mente extraterrestre,"
+  },
+  {
+   "p": 7,
+   "s": 138.994,
+   "e": 140.438,
+   "text": "sin salir de la Tierra."
+  },
+  {
+   "p": 8,
+   "s": 141.153,
+   "e": 142.194,
+   "text": "Te dejo una pregunta:"
+  },
+  {
+   "p": 8,
+   "s": 142.616,
+   "e": 146.003,
+   "text": "si un brazo de pulpo puede decidir por su cuenta,"
+  },
+  {
+   "p": 8,
+   "s": 146.003,
+   "e": 148.217,
+   "text": "¿dónde está realmente su mente?"
+  },
+  {
+   "p": 9,
+   "s": 148.803,
+   "e": 151.28,
+   "text": "Inky sigue en algún lugar del océano."
+  },
+  {
+   "p": 9,
+   "s": 151.549,
+   "e": 154.514,
+   "text": "Y nos recuerda que la inteligencia puede tener formas"
+  },
+  {
+   "p": 9,
+   "s": 154.514,
+   "e": 155.626,
+   "text": "que ni imaginamos."
+  }
+ ],
+ "para": [
+  [
+   2.712,
+   16.47
+  ],
+  [
+   17.031,
+   35.877
+  ],
+  [
+   36.928,
+   47.125
+  ],
+  [
+   47.438,
+   62.966
+  ],
+  [
+   63.773,
+   87.282
+  ],
+  [
+   87.567,
+   109.623
+  ],
+  [
+   109.906,
+   131.808
+  ],
+  [
+   132.443,
+   140.438
+  ],
+  [
+   141.153,
+   148.217
+  ],
+  [
+   148.803,
+   155.626
+  ]
+ ],
+ "outro": 157.826,
+ "total": 162.826,
+ "voiceOffset": 2.4,
+ "audio": "m6.wav"
+}

@@ -1,0 +1,710 @@
+{
+ "code": "m10",
+ "scenes": [
+  {
+   "i": 0,
+   "t0": 2.0,
+   "t1": 25.301
+  },
+  {
+   "i": 1,
+   "t0": 25.301,
+   "t1": 28.971
+  },
+  {
+   "i": 2,
+   "t0": 28.971,
+   "t1": 42.448
+  },
+  {
+   "i": 3,
+   "t0": 42.448,
+   "t1": 59.794
+  },
+  {
+   "i": 4,
+   "t0": 59.794,
+   "t1": 71.765
+  },
+  {
+   "i": 5,
+   "t0": 71.765,
+   "t1": 84.518
+  },
+  {
+   "i": 6,
+   "t0": 84.518,
+   "t1": 99.009
+  },
+  {
+   "i": 7,
+   "t0": 99.009,
+   "t1": 115.597
+  },
+  {
+   "i": 8,
+   "t0": 115.597,
+   "t1": 122.504
+  },
+  {
+   "i": 9,
+   "t0": 122.504,
+   "t1": 141.106
+  },
+  {
+   "t0": 141.106,
+   "t1": 159.5,
+   "i": 10
+  },
+  {
+   "t0": 159.5,
+   "t1": 172.65,
+   "i": 11
+  },
+  {
+   "t0": 172.65,
+   "t1": 184.406,
+   "i": 12
+  },
+  {
+   "i": 13,
+   "t0": 184.406,
+   "t1": 199.525
+  },
+  {
+   "i": 14,
+   "t0": 199.525,
+   "t1": 209.083
+  },
+  {
+   "i": 15,
+   "t0": 209.083,
+   "t1": 220.611
+  },
+  {
+   "i": 16,
+   "t0": 220.611,
+   "t1": 227.481
+  }
+ ],
+ "subs": [
+  {
+   "p": 0,
+   "s": 2.4,
+   "e": 5.527,
+   "text": "Madrugada del 24 de mayo de 1960."
+  },
+  {
+   "p": 0,
+   "s": 6.063,
+   "e": 9.023,
+   "text": "En los pueblos de pescadores de la costa noreste de Japón,"
+  },
+  {
+   "p": 0,
+   "s": 9.023,
+   "e": 10.091,
+   "text": "todo está en calma."
+  },
+  {
+   "p": 0,
+   "s": 10.547,
+   "e": 11.316,
+   "text": "No hubo temblor."
+  },
+  {
+   "p": 0,
+   "s": 11.714,
+   "e": 13.028,
+   "text": "Nadie sintió nada."
+  },
+  {
+   "p": 0,
+   "s": 13.32,
+   "e": 15.34,
+   "text": "Pero el mar empieza a hacer algo extraño."
+  },
+  {
+   "p": 0,
+   "s": 15.836,
+   "e": 16.497,
+   "text": "Se retira,"
+  },
+  {
+   "p": 0,
+   "s": 16.806,
+   "e": 18.765,
+   "text": "deja a la vista el fondo de los puertos,"
+  },
+  {
+   "p": 0,
+   "s": 19.023,
+   "e": 19.839,
+   "text": "y luego vuelve."
+  },
+  {
+   "p": 0,
+   "s": 20.382,
+   "e": 21.398,
+   "text": "Y vuelve más alto."
+  },
+  {
+   "p": 0,
+   "s": 21.848,
+   "e": 24.787,
+   "text": "Olas de tres a seis metros entran a los pueblos."
+  },
+  {
+   "p": 1,
+   "s": 25.551,
+   "e": 26.768,
+   "text": "¿De dónde salió esa ola,"
+  },
+  {
+   "p": 1,
+   "s": 26.768,
+   "e": 28.571,
+   "text": "si en Japón la tierra nunca se movió?"
+  },
+  {
+   "p": 2,
+   "s": 29.221,
+   "e": 31.555,
+   "text": "La respuesta estaba al otro lado del planeta."
+  },
+  {
+   "p": 2,
+   "s": 31.865,
+   "e": 34.558,
+   "text": "Casi un día antes, el domingo 22 de mayo,"
+  },
+  {
+   "p": 2,
+   "s": 34.558,
+   "e": 36.149,
+   "text": "a las tres de la tarde,"
+  },
+  {
+   "p": 2,
+   "s": 36.149,
+   "e": 39.576,
+   "text": "Chile vivió el terremoto más fuerte jamás registrado:"
+  },
+  {
+   "p": 2,
+   "s": 39.982,
+   "e": 42.38,
+   "text": "magnitud 9,5, en Valdivia."
+  },
+  {
+   "p": 3,
+   "s": 42.698,
+   "e": 45.163,
+   "text": "Ese terremoto no solo sacudió la tierra."
+  },
+  {
+   "p": 3,
+   "s": 45.656,
+   "e": 48.621,
+   "text": "Bajo el mar, el borde entre dos placas se soltó de golpe,"
+  },
+  {
+   "p": 3,
+   "s": 48.883,
+   "e": 50.78,
+   "text": "a lo largo de casi mil kilómetros."
+  },
+  {
+   "p": 3,
+   "s": 50.78,
+   "e": 52.625,
+   "text": "Una parte del fondo marino subió,"
+  },
+  {
+   "p": 3,
+   "s": 52.873,
+   "e": 55.874,
+   "text": "otra bajó, y movió toda el agua que tenía encima."
+  },
+  {
+   "p": 3,
+   "s": 56.327,
+   "e": 57.468,
+   "text": "Kilómetros de agua,"
+  },
+  {
+   "p": 3,
+   "s": 57.812,
+   "e": 59.598,
+   "text": "desde el fondo hasta la superficie."
+  },
+  {
+   "p": 4,
+   "s": 60.044,
+   "e": 61.767,
+   "text": "Imagina una tina llena."
+  },
+  {
+   "p": 4,
+   "s": 62.291,
+   "e": 65.402,
+   "text": "Si tocas la superficie con un dedo, haces una onda pequeña."
+  },
+  {
+   "p": 4,
+   "s": 65.948,
+   "e": 68.051,
+   "text": "Pero si empujas el fondo con toda la mano,"
+  },
+  {
+   "p": 4,
+   "s": 68.366,
+   "e": 69.687,
+   "text": "se mueve el agua completa."
+  },
+  {
+   "p": 4,
+   "s": 70.144,
+   "e": 71.202,
+   "text": "Eso es un tsunami."
+  },
+  {
+   "p": 5,
+   "s": 72.015,
+   "e": 74.32,
+   "text": "En Chiloé, el mar se recogió entre diez"
+  },
+  {
+   "p": 5,
+   "s": 74.32,
+   "e": 76.626,
+   "text": "y quince minutos después del terremoto."
+  },
+  {
+   "p": 5,
+   "s": 76.848,
+   "e": 78.066,
+   "text": "Luego volvió con fuerza."
+  },
+  {
+   "p": 5,
+   "s": 78.502,
+   "e": 80.191,
+   "text": "Pero la ola no se quedó aquí."
+  },
+  {
+   "p": 5,
+   "s": 80.698,
+   "e": 82.698,
+   "text": "Siguió viajando por el océano Pacífico,"
+  },
+  {
+   "p": 5,
+   "s": 82.98,
+   "e": 84.331,
+   "text": "en todas direcciones."
+  },
+  {
+   "p": 6,
+   "s": 84.768,
+   "e": 87.902,
+   "text": "Unas quince horas después, llegó a Hilo, en Hawái,"
+  },
+  {
+   "p": 6,
+   "s": 88.179,
+   "e": 89.646,
+   "text": "a diez mil kilómetros de Chile."
+  },
+  {
+   "p": 6,
+   "s": 90.219,
+   "e": 91.166,
+   "text": "Hagamos la cuenta:"
+  },
+  {
+   "p": 6,
+   "s": 91.489,
+   "e": 93.815,
+   "text": "diez mil kilómetros en quince horas."
+  },
+  {
+   "p": 6,
+   "s": 94.223,
+   "e": 96.565,
+   "text": "Son más de seiscientos cincuenta kilómetros por hora."
+  },
+  {
+   "p": 6,
+   "s": 97.03,
+   "e": 98.807,
+   "text": "La velocidad de un avión de pasajeros."
+  },
+  {
+   "p": 7,
+   "s": 99.259,
+   "e": 102.115,
+   "text": "En Hilo, las sirenas sonaron horas antes."
+  },
+  {
+   "p": 7,
+   "s": 102.639,
+   "e": 106.282,
+   "text": "Esa noche llegaron ocho olas, separadas por varios minutos."
+  },
+  {
+   "p": 7,
+   "s": 106.56,
+   "e": 107.835,
+   "text": "Y aquí hay una sorpresa:"
+  },
+  {
+   "p": 7,
+   "s": 108.374,
+   "e": 110.079,
+   "text": "la primera no fue la más grande."
+  },
+  {
+   "p": 7,
+   "s": 110.579,
+   "e": 113.1,
+   "text": "Las que vinieron después superaron los diez metros"
+  },
+  {
+   "p": 7,
+   "s": 113.1,
+   "e": 115.05,
+   "text": "y arrasaron la costanera de la ciudad."
+  },
+  {
+   "p": 8,
+   "s": 115.847,
+   "e": 116.619,
+   "text": "Entonces,"
+  },
+  {
+   "p": 8,
+   "s": 116.978,
+   "e": 119.501,
+   "text": "¿cómo cruzó tan rápido un océano entero?"
+  },
+  {
+   "p": 8,
+   "s": 120.041,
+   "e": 122.106,
+   "text": "¿Y por qué ningún barco en alta mar la vio pasar?"
+  },
+  {
+   "p": 9,
+   "s": 122.754,
+   "e": 124.079,
+   "text": "En medio del océano,"
+  },
+  {
+   "p": 9,
+   "s": 124.079,
+   "e": 126.67,
+   "text": "un tsunami mide menos de un metro de alto."
+  },
+  {
+   "p": 9,
+   "s": 127.314,
+   "e": 128.653,
+   "text": "Pero es larguísimo:"
+  },
+  {
+   "p": 9,
+   "s": 128.653,
+   "e": 130.541,
+   "text": "de una cresta a la siguiente"
+  },
+  {
+   "p": 9,
+   "s": 130.541,
+   "e": 132.793,
+   "text": "puede haber cientos de kilómetros."
+  },
+  {
+   "p": 9,
+   "s": 132.793,
+   "e": 136.629,
+   "text": "Un barco sube y baja tan despacio que nadie a bordo lo nota."
+  },
+  {
+   "p": 9,
+   "s": 136.629,
+   "e": 138.821,
+   "text": "Y como el océano es tan profundo,"
+  },
+  {
+   "p": 9,
+   "s": 138.821,
+   "e": 140.769,
+   "text": "la onda viaja casi sin freno."
+  },
+  {
+   "p": 10,
+   "s": 141.356,
+   "e": 142.464,
+   "text": "Ahora, el giro:"
+  },
+  {
+   "p": 10,
+   "s": 142.687,
+   "e": 145.651,
+   "text": "un tsunami no es una ola gigante que cruza el mar."
+  },
+  {
+   "p": 10,
+   "s": 145.651,
+   "e": 148.392,
+   "text": "Se vuelve gigante recién al llegar a la costa."
+  },
+  {
+   "p": 10,
+   "s": 148.617,
+   "e": 151.985,
+   "text": "Cuando el fondo se hace menos profundo, la onda frena:"
+  },
+  {
+   "p": 10,
+   "s": 151.985,
+   "e": 155.707,
+   "text": "de cerca de ochocientos a unos cuarenta kilómetros por hora."
+  },
+  {
+   "p": 10,
+   "s": 155.95,
+   "e": 158.467,
+   "text": "Pero el agua que viene atrás sigue rápida"
+  },
+  {
+   "p": 10,
+   "s": 158.467,
+   "e": 159.783,
+   "text": "y se le sube encima."
+  },
+  {
+   "p": 10,
+   "s": 159.783,
+   "e": 162.929,
+   "text": "Es como una fila de corredores que entra a la arena."
+  },
+  {
+   "p": 10,
+   "s": 162.929,
+   "e": 166.19,
+   "text": "Los de adelante frenan, los de atrás chocan con ellos,"
+  },
+  {
+   "p": 10,
+   "s": 166.19,
+   "e": 168.363,
+   "text": "y la fila se amontona hacia arriba."
+  },
+  {
+   "p": 10,
+   "s": 168.363,
+   "e": 171.224,
+   "text": "Así, una onda de menos de un metro se convierte"
+  },
+  {
+   "p": 10,
+   "s": 171.224,
+   "e": 172.482,
+   "text": "en un muro de agua."
+  },
+  {
+   "p": 10,
+   "s": 172.482,
+   "e": 175.114,
+   "text": "Y por eso a veces el mar se recoge primero."
+  },
+  {
+   "p": 10,
+   "s": 175.114,
+   "e": 178.317,
+   "text": "Lo que llega antes a la playa es el valle de la onda,"
+  },
+  {
+   "p": 10,
+   "s": 178.542,
+   "e": 181.962,
+   "text": "no la cresta. Ver el fondo del mar no es una curiosidad."
+  },
+  {
+   "p": 10,
+   "s": 182.293,
+   "e": 184.43,
+   "text": "Es la última advertencia."
+  },
+  {
+   "p": 11,
+   "s": 184.656,
+   "e": 188.299,
+   "text": "Después de 1960, los países del Pacífico entendieron"
+  },
+  {
+   "p": 11,
+   "s": 188.299,
+   "e": 191.876,
+   "text": "que una ola nacida en un país podía llegar a todos."
+  },
+  {
+   "p": 11,
+   "s": 191.876,
+   "e": 194.923,
+   "text": "En 1965 crearon un sistema de alerta común,"
+  },
+  {
+   "p": 11,
+   "s": 194.923,
+   "e": 197.838,
+   "text": "que mide el mar y avisa de costa a costa."
+  },
+  {
+   "p": 11,
+   "s": 198.247,
+   "e": 199.509,
+   "text": "Chile es parte de él."
+  },
+  {
+   "p": 12,
+   "s": 199.775,
+   "e": 202.145,
+   "text": "Y en Chile aprendimos una regla simple:"
+  },
+  {
+   "p": 12,
+   "s": 202.145,
+   "e": 203.951,
+   "text": "si un terremoto es tan fuerte"
+  },
+  {
+   "p": 12,
+   "s": 203.951,
+   "e": 205.926,
+   "text": "que no puedes mantenerte en pie,"
+  },
+  {
+   "p": 12,
+   "s": 205.926,
+   "e": 207.45,
+   "text": "no esperes ningún aviso."
+  },
+  {
+   "p": 12,
+   "s": 207.69,
+   "e": 208.976,
+   "text": "Sube a un lugar alto."
+  },
+  {
+   "p": 13,
+   "s": 209.333,
+   "e": 210.671,
+   "text": "Te dejo una pregunta:"
+  },
+  {
+   "p": 13,
+   "s": 210.671,
+   "e": 212.789,
+   "text": "Isla de Pascua está a unos tres mil"
+  },
+  {
+   "p": 13,
+   "s": 212.789,
+   "e": 215.409,
+   "text": "setecientos kilómetros de la costa de Chile."
+  },
+  {
+   "p": 13,
+   "s": 215.409,
+   "e": 217.471,
+   "text": "Si un tsunami viaja como un avión,"
+  },
+  {
+   "p": 13,
+   "s": 217.767,
+   "e": 220.198,
+   "text": "¿cuánto tiempo tendrían sus habitantes para prepararse?"
+  },
+  {
+   "p": 14,
+   "s": 220.861,
+   "e": 222.634,
+   "text": "El mar no olvida un terremoto."
+  },
+  {
+   "p": 14,
+   "s": 222.938,
+   "e": 225.281,
+   "text": "Pero nosotros podemos llegar antes que la ola."
+  }
+ ],
+ "para": [
+  [
+   2.4,
+   24.787
+  ],
+  [
+   25.551,
+   28.571
+  ],
+  [
+   29.221,
+   42.38
+  ],
+  [
+   42.698,
+   59.598
+  ],
+  [
+   60.044,
+   71.202
+  ],
+  [
+   72.015,
+   84.331
+  ],
+  [
+   84.768,
+   98.807
+  ],
+  [
+   99.259,
+   115.05
+  ],
+  [
+   115.847,
+   122.106
+  ],
+  [
+   122.754,
+   140.769
+  ],
+  [
+   141.356,
+   184.43
+  ],
+  [
+   184.656,
+   199.509
+  ],
+  [
+   199.775,
+   208.976
+  ],
+  [
+   209.333,
+   220.198
+  ],
+  [
+   220.861,
+   225.281
+  ]
+ ],
+ "outro": 227.481,
+ "total": 232.481,
+ "voiceOffset": 2.4,
+ "audio": "m10.wav"
+}

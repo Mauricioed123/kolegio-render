@@ -1,0 +1,424 @@
+{
+ "code": "p7",
+ "scenes": [
+  {
+   "i": 0,
+   "t0": 2.0,
+   "t1": 24.15
+  },
+  {
+   "i": 1,
+   "t0": 24.15,
+   "t1": 33.372
+  },
+  {
+   "i": 2,
+   "t0": 33.372,
+   "t1": 39.733
+  },
+  {
+   "i": 3,
+   "t0": 39.733,
+   "t1": 53.018
+  },
+  {
+   "i": 4,
+   "t0": 53.018,
+   "t1": 65.216
+  },
+  {
+   "i": 5,
+   "t0": 65.216,
+   "t1": 81.294
+  },
+  {
+   "i": 6,
+   "t0": 81.294,
+   "t1": 96.181
+  },
+  {
+   "i": 7,
+   "t0": 96.181,
+   "t1": 109.915
+  },
+  {
+   "i": 8,
+   "t0": 109.915,
+   "t1": 122.504
+  },
+  {
+   "i": 9,
+   "t0": 122.504,
+   "t1": 129.214
+  },
+  {
+   "i": 10,
+   "t0": 129.214,
+   "t1": 135.786
+  }
+ ],
+ "subs": [
+  {
+   "p": 0,
+   "s": 2.4,
+   "e": 3.146,
+   "text": "Alemania,"
+  },
+  {
+   "p": 0,
+   "s": 3.498,
+   "e": 5.491,
+   "text": "década de 1880."
+  },
+  {
+   "p": 0,
+   "s": 5.819,
+   "e": 8.801,
+   "text": "Un psicólogo llamado Hermann Ebbinghaus"
+  },
+  {
+   "p": 0,
+   "s": 8.801,
+   "e": 11.996,
+   "text": "hace un experimento extraño consigo mismo."
+  },
+  {
+   "p": 0,
+   "s": 11.996,
+   "e": 14.836,
+   "text": "Inventa miles de sílabas sin sentido,"
+  },
+  {
+   "p": 0,
+   "s": 14.836,
+   "e": 19.096,
+   "text": "como \"wid\" o \"zof\", y se dedica a memorizarlas en listas."
+  },
+  {
+   "p": 0,
+   "s": 19.373,
+   "e": 21.044,
+   "text": "Quería medir la memoria pura,"
+  },
+  {
+   "p": 0,
+   "s": 21.044,
+   "e": 23.237,
+   "text": "sin palabras conocidas que lo ayudaran."
+  },
+  {
+   "p": 1,
+   "s": 24.4,
+   "e": 27.919,
+   "text": "Después anotó cuánto recordaba a los veinte minutos,"
+  },
+  {
+   "p": 1,
+   "s": 27.919,
+   "e": 30.479,
+   "text": "a la hora, al día siguiente y al mes."
+  },
+  {
+   "p": 1,
+   "s": 30.479,
+   "e": 33.231,
+   "text": "Lo que descubrió te va a sonar conocido."
+  },
+  {
+   "p": 2,
+   "s": 33.622,
+   "e": 35.368,
+   "text": "¿Por qué olvidamos tan rápido lo"
+  },
+  {
+   "p": 2,
+   "s": 35.368,
+   "e": 37.213,
+   "text": "que estudiamos con tanto esfuerzo?"
+  },
+  {
+   "p": 2,
+   "s": 37.728,
+   "e": 39.153,
+   "text": "¿Y hay una forma de evitarlo?"
+  },
+  {
+   "p": 3,
+   "s": 39.983,
+   "e": 42.506,
+   "text": "Ebbinghaus vio que el olvido no es parejo."
+  },
+  {
+   "p": 3,
+   "s": 42.941,
+   "e": 44.491,
+   "text": "La mayor parte se pierde"
+  },
+  {
+   "p": 3,
+   "s": 44.491,
+   "e": 46.843,
+   "text": "en las primeras horas y el primer día."
+  },
+  {
+   "p": 3,
+   "s": 46.843,
+   "e": 49.884,
+   "text": "Después, lo que queda se va borrando más despacio."
+  },
+  {
+   "p": 3,
+   "s": 49.884,
+   "e": 52.409,
+   "text": "A esa forma la llamó la curva del olvido."
+  },
+  {
+   "p": 4,
+   "s": 53.268,
+   "e": 55.524,
+   "text": "Pero descubrió algo más importante:"
+  },
+  {
+   "p": 4,
+   "s": 55.744,
+   "e": 57.985,
+   "text": "volver a aprender algo es más rápido"
+  },
+  {
+   "p": 4,
+   "s": 57.985,
+   "e": 59.882,
+   "text": "que aprenderlo la primera vez."
+  },
+  {
+   "p": 4,
+   "s": 60.12,
+   "e": 63.105,
+   "text": "Y cada vez que repasas, la curva cae más lento."
+  },
+  {
+   "p": 4,
+   "s": 63.48,
+   "e": 64.618,
+   "text": "El recuerdo dura más."
+  },
+  {
+   "p": 5,
+   "s": 65.466,
+   "e": 67.989,
+   "text": "De ahí nace la repetición espaciada."
+  },
+  {
+   "p": 5,
+   "s": 68.222,
+   "e": 71.119,
+   "text": "En vez de estudiar un tema muchas horas seguidas,"
+  },
+  {
+   "p": 5,
+   "s": 71.119,
+   "e": 74.296,
+   "text": "lo repasas varias veces, dejando cada vez más espacio."
+  },
+  {
+   "p": 5,
+   "s": 74.716,
+   "e": 75.337,
+   "text": "Por ejemplo:"
+  },
+  {
+   "p": 5,
+   "s": 75.577,
+   "e": 77.934,
+   "text": "al día siguiente, a los tres días,"
+  },
+  {
+   "p": 5,
+   "s": 77.934,
+   "e": 80.674,
+   "text": "a la semana, a las dos semanas y al mes."
+  },
+  {
+   "p": 6,
+   "s": 81.544,
+   "e": 83.889,
+   "text": "Y la forma de repasar también importa."
+  },
+  {
+   "p": 6,
+   "s": 83.889,
+   "e": 86.177,
+   "text": "Releer el cuaderno da la sensación de"
+  },
+  {
+   "p": 6,
+   "s": 86.177,
+   "e": 87.664,
+   "text": "que sabes, pero engaña."
+  },
+  {
+   "p": 6,
+   "s": 88.091,
+   "e": 91.346,
+   "text": "Funciona mejor cerrar el cuaderno e intentar recordar:"
+  },
+  {
+   "p": 6,
+   "s": 91.346,
+   "e": 92.659,
+   "text": "responder preguntas,"
+  },
+  {
+   "p": 6,
+   "s": 92.659,
+   "e": 95.57,
+   "text": "explicar en voz alta o usar tarjetas de memoria."
+  },
+  {
+   "p": 7,
+   "s": 96.431,
+   "e": 97.643,
+   "text": "Ahora, el giro:"
+  },
+  {
+   "p": 7,
+   "s": 97.932,
+   "e": 100.721,
+   "text": "conviene repasar justo cuando ya empezaste a olvidar,"
+  },
+  {
+   "p": 7,
+   "s": 101.034,
+   "e": 103.036,
+   "text": "no cuando todavía lo tienes fresco."
+  },
+  {
+   "p": 7,
+   "s": 103.258,
+   "e": 105.396,
+   "text": "Ese pequeño esfuerzo por recordar es lo"
+  },
+  {
+   "p": 7,
+   "s": 105.396,
+   "e": 106.821,
+   "text": "que fortalece la memoria."
+  },
+  {
+   "p": 7,
+   "s": 107.414,
+   "e": 109.28,
+   "text": "Si cuesta un poco, está funcionando."
+  },
+  {
+   "p": 8,
+   "s": 110.165,
+   "e": 112.859,
+   "text": "Para la PAES, esto significa algo concreto:"
+  },
+  {
+   "p": 8,
+   "s": 112.859,
+   "e": 115.729,
+   "text": "anota en un calendario qué estudiaste cada día"
+  },
+  {
+   "p": 8,
+   "s": 115.729,
+   "e": 118.013,
+   "text": "y cuándo te toca volver a cada tema."
+  },
+  {
+   "p": 8,
+   "s": 118.234,
+   "e": 120.532,
+   "text": "Así, el día de la prueba no dependerás de lo"
+  },
+  {
+   "p": 8,
+   "s": 120.532,
+   "e": 122.292,
+   "text": "que estudiaste la noche anterior."
+  },
+  {
+   "p": 9,
+   "s": 122.754,
+   "e": 123.835,
+   "text": "Te dejo una pregunta:"
+  },
+  {
+   "p": 9,
+   "s": 124.426,
+   "e": 127.483,
+   "text": "¿qué tema que estudiaste hace un mes podrías repasar hoy,"
+  },
+  {
+   "p": 9,
+   "s": 127.858,
+   "e": 129.148,
+   "text": "antes de que se borre?"
+  },
+  {
+   "p": 10,
+   "s": 129.464,
+   "e": 131.148,
+   "text": "No se trata de estudiar más horas."
+  },
+  {
+   "p": 10,
+   "s": 131.455,
+   "e": 133.586,
+   "text": "Se trata de volver en el momento justo."
+  }
+ ],
+ "para": [
+  [
+   2.4,
+   23.237
+  ],
+  [
+   24.4,
+   33.231
+  ],
+  [
+   33.622,
+   39.153
+  ],
+  [
+   39.983,
+   52.409
+  ],
+  [
+   53.268,
+   64.618
+  ],
+  [
+   65.466,
+   80.674
+  ],
+  [
+   81.544,
+   95.57
+  ],
+  [
+   96.431,
+   109.28
+  ],
+  [
+   110.165,
+   122.292
+  ],
+  [
+   122.754,
+   129.148
+  ],
+  [
+   129.464,
+   133.586
+  ]
+ ],
+ "outro": 135.786,
+ "total": 140.786,
+ "voiceOffset": 2.4,
+ "audio": "p7.wav"
+}

@@ -1,0 +1,520 @@
+{
+ "code": "m9",
+ "scenes": [
+  {
+   "i": 0,
+   "t0": 2.0,
+   "t1": 22.386
+  },
+  {
+   "i": 1,
+   "t0": 22.386,
+   "t1": 34.169
+  },
+  {
+   "i": 2,
+   "t0": 34.169,
+   "t1": 46.617
+  },
+  {
+   "i": 3,
+   "t0": 46.617,
+   "t1": 52.135
+  },
+  {
+   "i": 4,
+   "t0": 52.135,
+   "t1": 65.678
+  },
+  {
+   "i": 5,
+   "t0": 65.678,
+   "t1": 89.648
+  },
+  {
+   "i": 6,
+   "t0": 89.648,
+   "t1": 106.569
+  },
+  {
+   "i": 7,
+   "t0": 106.569,
+   "t1": 123.515
+  },
+  {
+   "i": 8,
+   "t0": 123.515,
+   "t1": 145.259
+  },
+  {
+   "i": 9,
+   "t0": 145.259,
+   "t1": 154.016
+  },
+  {
+   "i": 10,
+   "t0": 154.016,
+   "t1": 162.559
+  }
+ ],
+ "subs": [
+  {
+   "p": 0,
+   "s": 2.686,
+   "e": 5.13,
+   "text": "16 de julio de 1962."
+  },
+  {
+   "p": 0,
+   "s": 5.35,
+   "e": 8.447,
+   "text": "En los Alpes, en la frontera entre Francia e Italia,"
+  },
+  {
+   "p": 0,
+   "s": 8.447,
+   "e": 10.755,
+   "text": "un geólogo francés de veintitrés años,"
+  },
+  {
+   "p": 0,
+   "s": 10.979,
+   "e": 13.238,
+   "text": "Michel Siffre, baja ciento treinta metros"
+  },
+  {
+   "p": 0,
+   "s": 13.238,
+   "e": 15.292,
+   "text": "hasta el fondo de una cueva de hielo."
+  },
+  {
+   "p": 0,
+   "s": 15.765,
+   "e": 16.854,
+   "text": "Vivirá allí solo"
+  },
+  {
+   "p": 0,
+   "s": 17.238,
+   "e": 17.806,
+   "text": "dos meses."
+  },
+  {
+   "p": 0,
+   "s": 18.351,
+   "e": 18.874,
+   "text": "Sin reloj,"
+  },
+  {
+   "p": 0,
+   "s": 19.274,
+   "e": 20.116,
+   "text": "sin calendario"
+  },
+  {
+   "p": 0,
+   "s": 20.394,
+   "e": 22.089,
+   "text": "y sin ver la luz del sol."
+  },
+  {
+   "p": 1,
+   "s": 22.636,
+   "e": 24.915,
+   "text": "Tiene un teléfono para llamar a su equipo en la superficie."
+  },
+  {
+   "p": 1,
+   "s": 25.394,
+   "e": 27.893,
+   "text": "Les avisa cada vez que despierta, que come"
+  },
+  {
+   "p": 1,
+   "s": 28.184,
+   "e": 29.414,
+   "text": "y que se va a dormir."
+  },
+  {
+   "p": 1,
+   "s": 29.701,
+   "e": 30.909,
+   "text": "Ellos anotan la hora real,"
+  },
+  {
+   "p": 1,
+   "s": 31.255,
+   "e": 33.876,
+   "text": "pero tienen prohibido decirle qué día es."
+  },
+  {
+   "p": 2,
+   "s": 34.419,
+   "e": 36.331,
+   "text": "El 14 de septiembre, el equipo lo llama:"
+  },
+  {
+   "p": 2,
+   "s": 36.754,
+   "e": 37.928,
+   "text": "el experimento terminó."
+  },
+  {
+   "p": 2,
+   "s": 38.761,
+   "e": 39.962,
+   "text": "Siffre no lo puede creer."
+  },
+  {
+   "p": 2,
+   "s": 40.325,
+   "e": 43.1,
+   "text": "Según sus cuentas, todavía es 20 de agosto."
+  },
+  {
+   "p": 2,
+   "s": 43.1,
+   "e": 46.176,
+   "text": "Había perdido veinticinco días sin darse cuenta."
+  },
+  {
+   "p": 3,
+   "s": 46.867,
+   "e": 48.991,
+   "text": "¿Cómo puede alguien perder casi un mes?"
+  },
+  {
+   "p": 3,
+   "s": 49.614,
+   "e": 51.343,
+   "text": "¿Y qué marcaba su tiempo allá abajo?"
+  },
+  {
+   "p": 4,
+   "s": 52.385,
+   "e": 54.577,
+   "text": "Los registros mostraron algo notable:"
+  },
+  {
+   "p": 4,
+   "s": 54.577,
+   "e": 57.863,
+   "text": "aun sin luz, el cuerpo de Siffre siguió un ciclo de sueño"
+  },
+  {
+   "p": 4,
+   "s": 57.863,
+   "e": 60.493,
+   "text": "y vigilia de unas veinticuatro horas y media."
+  },
+  {
+   "p": 4,
+   "s": 60.996,
+   "e": 62.16,
+   "text": "Muy parecido a un día normal."
+  },
+  {
+   "p": 4,
+   "s": 62.707,
+   "e": 63.129,
+   "text": "Es decir,"
+  },
+  {
+   "p": 4,
+   "s": 63.406,
+   "e": 65.325,
+   "text": "su cuerpo tenía un reloj propio."
+  },
+  {
+   "p": 5,
+   "s": 65.928,
+   "e": 68.505,
+   "text": "A ese reloj se le llama ritmo circadiano,"
+  },
+  {
+   "p": 5,
+   "s": 68.505,
+   "e": 70.555,
+   "text": "que significa \"cerca de un día\"."
+  },
+  {
+   "p": 5,
+   "s": 70.813,
+   "e": 71.95,
+   "text": "Su centro está en el cerebro,"
+  },
+  {
+   "p": 5,
+   "s": 72.255,
+   "e": 74.695,
+   "text": "en un pequeño grupo de neuronas ubicado justo"
+  },
+  {
+   "p": 5,
+   "s": 74.695,
+   "e": 77.084,
+   "text": "encima del cruce de los nervios de los ojos."
+  },
+  {
+   "p": 5,
+   "s": 77.333,
+   "e": 80.254,
+   "text": "Cada mañana, la luz que entra por los ojos lo pone a la hora."
+  },
+  {
+   "p": 5,
+   "s": 80.776,
+   "e": 83.031,
+   "text": "Y ese reloj decide cuándo te da sueño,"
+  },
+  {
+   "p": 5,
+   "s": 83.031,
+   "e": 85.232,
+   "text": "cuándo sube la temperatura del cuerpo"
+  },
+  {
+   "p": 5,
+   "s": 85.232,
+   "e": 87.213,
+   "text": "y cuándo se libera la melatonina,"
+  },
+  {
+   "p": 5,
+   "s": 87.552,
+   "e": 89.455,
+   "text": "la hormona que aparece con la oscuridad."
+  },
+  {
+   "p": 6,
+   "s": 89.898,
+   "e": 90.378,
+   "text": "Entonces,"
+  },
+  {
+   "p": 6,
+   "s": 90.686,
+   "e": 92.787,
+   "text": "¿por qué Siffre perdió tantos días?"
+  },
+  {
+   "p": 6,
+   "s": 93.22,
+   "e": 94.836,
+   "text": "Porque su sentido del tiempo,"
+  },
+  {
+   "p": 6,
+   "s": 94.836,
+   "e": 97.11,
+   "text": "el que usaba para contar, se volvió lento."
+  },
+  {
+   "p": 6,
+   "s": 97.544,
+   "e": 99.52,
+   "text": "Cuando contaba hasta ciento veinte,"
+  },
+  {
+   "p": 6,
+   "s": 99.52,
+   "e": 101.392,
+   "text": "creyendo que pasaban dos minutos,"
+  },
+  {
+   "p": 6,
+   "s": 101.392,
+   "e": 103.16,
+   "text": "en realidad pasaban casi cinco."
+  },
+  {
+   "p": 6,
+   "s": 103.479,
+   "e": 105.885,
+   "text": "Su cuerpo seguía el ritmo, pero su mente se perdió."
+  },
+  {
+   "p": 7,
+   "s": 106.819,
+   "e": 108.325,
+   "text": "Décadas después, en 2017,"
+  },
+  {
+   "p": 7,
+   "s": 108.325,
+   "e": 111.015,
+   "text": "tres científicos recibieron el Premio Nobel por"
+  },
+  {
+   "p": 7,
+   "s": 111.015,
+   "e": 113.651,
+   "text": "descubrir cómo funciona este reloj por dentro."
+  },
+  {
+   "p": 7,
+   "s": 113.651,
+   "e": 114.781,
+   "text": "Estudiando moscas,"
+  },
+  {
+   "p": 7,
+   "s": 114.781,
+   "e": 117.256,
+   "text": "encontraron genes que fabrican una proteína"
+  },
+  {
+   "p": 7,
+   "s": 117.256,
+   "e": 119.784,
+   "text": "que se acumula de noche y se desarma de día."
+  },
+  {
+   "p": 7,
+   "s": 120.182,
+   "e": 121.078,
+   "text": "Un reloj químico,"
+  },
+  {
+   "p": 7,
+   "s": 121.391,
+   "e": 123.195,
+   "text": "presente en casi todas las células."
+  },
+  {
+   "p": 8,
+   "s": 123.765,
+   "e": 125.154,
+   "text": "Ahora, el giro:"
+  },
+  {
+   "p": 8,
+   "s": 125.464,
+   "e": 127.661,
+   "text": "tu reloj interno cambia con la edad."
+  },
+  {
+   "p": 8,
+   "s": 128.114,
+   "e": 130.587,
+   "text": "En la adolescencia, se corre más tarde:"
+  },
+  {
+   "p": 8,
+   "s": 130.587,
+   "e": 133.355,
+   "text": "la melatonina aparece más tarde en la noche."
+  },
+  {
+   "p": 8,
+   "s": 133.766,
+   "e": 137.06,
+   "text": "Por eso a muchos adolescentes les cuesta dormirse temprano"
+  },
+  {
+   "p": 8,
+   "s": 137.06,
+   "e": 138.518,
+   "text": "y despertar a las siete."
+  },
+  {
+   "p": 8,
+   "s": 138.518,
+   "e": 139.436,
+   "text": "No es flojera:"
+  },
+  {
+   "p": 8,
+   "s": 139.707,
+   "e": 140.99,
+   "text": "es biología."
+  },
+  {
+   "p": 8,
+   "s": 141.253,
+   "e": 144.953,
+   "text": "Y la luz de las pantallas en la noche lo atrasa todavía más."
+  },
+  {
+   "p": 9,
+   "s": 145.509,
+   "e": 146.952,
+   "text": "Te dejo una pregunta:"
+  },
+  {
+   "p": 9,
+   "s": 146.952,
+   "e": 150.44,
+   "text": "si la luz de la mañana pone a la hora tu reloj interno,"
+  },
+  {
+   "p": 9,
+   "s": 150.693,
+   "e": 153.318,
+   "text": "¿qué podrías cambiar en tu rutina para dormir mejor?"
+  },
+  {
+   "p": 10,
+   "s": 154.266,
+   "e": 157.087,
+   "text": "Siffre bajó a una cueva para estudiar el hielo."
+  },
+  {
+   "p": 10,
+   "s": 157.087,
+   "e": 160.359,
+   "text": "Y terminó revelando el reloj que todos llevamos dentro."
+  }
+ ],
+ "para": [
+  [
+   2.686,
+   22.089
+  ],
+  [
+   22.636,
+   33.876
+  ],
+  [
+   34.419,
+   46.176
+  ],
+  [
+   46.867,
+   51.343
+  ],
+  [
+   52.385,
+   65.325
+  ],
+  [
+   65.928,
+   89.455
+  ],
+  [
+   89.898,
+   105.885
+  ],
+  [
+   106.819,
+   123.195
+  ],
+  [
+   123.765,
+   144.953
+  ],
+  [
+   145.509,
+   153.318
+  ],
+  [
+   154.266,
+   160.359
+  ]
+ ],
+ "outro": 162.559,
+ "total": 167.559,
+ "voiceOffset": 2.4,
+ "audio": "m9.wav"
+}

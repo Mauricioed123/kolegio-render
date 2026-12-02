@@ -1,0 +1,72 @@
+name: render
+
+# Solo se ejecuta a pedido. No hay disparadores automáticos (ni push, ni horario),
+# así que no puede gastar minutos sin que alguien lo mande.
+on:
+  workflow_dispatch:
+    inputs:
+      codigo:
+        description: 'Código del video (ej. m10, l07)'
+        required: true
+        default: 'm10'
+      modo:
+        description: 'Qué hacer'
+        required: true
+        type: choice
+        options: [fotos, qc, video]
+        default: fotos
+      tiempos:
+        description: 'Segundos para el modo fotos (ej. "3" o "5 20 40")'
+        required: false
+        default: '3'
+
+# Un solo render a la vez: dos en paralelo gastarían el doble y podrían pisarse.
+concurrency:
+  group: render
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    # TOPE DURO: ninguna ejecución puede pasar de 45 minutos, aunque se cuelgue.
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Dependencias del motor
+        run: cd motor && npm install --no-audit --no-fund
+
+      - name: Navegador
+        run: cd motor && npx playwright install --with-deps chromium
+
+      - name: Python para audio
+        run: pip install --quiet numpy scipy soundfile pillow imageio-ffmpeg
+
+      - name: Archivos del video
+        run: cp trabajo/* motor/
+
+      - name: Render
+        run: cd motor && python renderizar.py "${{ inputs.codigo }}" "${{ inputs.modo }}" ${{ inputs.tiempos }}
+
+      - name: Guardar video
+        if: inputs.modo == 'video'
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ inputs.codigo }}
+          path: motor/${{ inputs.codigo }}_final.mp4
+          retention-days: 1
+
+      - name: Guardar fotos de prueba
+        if: inputs.modo == 'fotos'
+        uses: actions/upload-artifact@v4
+        with:
+          name: fotos-${{ inputs.codigo }}
+          path: motor/st_*.jpg
+          retention-days: 1

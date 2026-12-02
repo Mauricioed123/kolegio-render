@@ -1,0 +1,430 @@
+{
+ "code": "p9",
+ "scenes": [
+  {
+   "i": 0,
+   "t0": 2.0,
+   "t1": 21.334
+  },
+  {
+   "i": 1,
+   "t0": 21.334,
+   "t1": 37.746
+  },
+  {
+   "i": 2,
+   "t0": 37.746,
+   "t1": 52.046
+  },
+  {
+   "i": 3,
+   "t0": 52.046,
+   "t1": 69.829
+  },
+  {
+   "i": 4,
+   "t0": 69.829,
+   "t1": 85.487
+  },
+  {
+   "i": 5,
+   "t0": 85.487,
+   "t1": 93.186
+  },
+  {
+   "i": 6,
+   "t0": 93.186,
+   "t1": 101.428
+  },
+  {
+   "i": 7,
+   "t0": 101.428,
+   "t1": 119.365
+  },
+  {
+   "i": 8,
+   "t0": 119.365,
+   "t1": 125.805
+  },
+  {
+   "i": 9,
+   "t0": 125.805,
+   "t1": 134.377
+  },
+  {
+   "i": 10,
+   "t0": 134.377,
+   "t1": 140.778
+  }
+ ],
+ "subs": [
+  {
+   "p": 0,
+   "s": 2.706,
+   "e": 4.822,
+   "text": "Londres, 1786."
+  },
+  {
+   "p": 0,
+   "s": 5.418,
+   "e": 8.267,
+   "text": "Un ingeniero escocés llamado William Playfair"
+  },
+  {
+   "p": 0,
+   "s": 8.267,
+   "e": 10.701,
+   "text": "quiere mostrar el comercio de su país:"
+  },
+  {
+   "p": 0,
+   "s": 10.701,
+   "e": 13.431,
+   "text": "cuánto vende y cuánto compra a cada nación."
+  },
+  {
+   "p": 0,
+   "s": 13.719,
+   "e": 17.414,
+   "text": "Hasta entonces, esos datos se publicaban en tablas largas,"
+  },
+  {
+   "p": 0,
+   "s": 17.414,
+   "e": 20.685,
+   "text": "llenas de números, que casi nadie lograba entender."
+  },
+  {
+   "p": 1,
+   "s": 21.584,
+   "e": 22.916,
+   "text": "Playfair tuvo una idea."
+  },
+  {
+   "p": 1,
+   "s": 23.362,
+   "e": 25.72,
+   "text": "Para cada país dibujó una barra:"
+  },
+  {
+   "p": 1,
+   "s": 25.72,
+   "e": 29.895,
+   "text": "más larga si el comercio era mayor, más corta si era menor."
+  },
+  {
+   "p": 1,
+   "s": 30.23,
+   "e": 32.673,
+   "text": "Así nació el primer gráfico de barras."
+  },
+  {
+   "p": 1,
+   "s": 33.123,
+   "e": 33.81,
+   "text": "De un vistazo,"
+  },
+  {
+   "p": 1,
+   "s": 34.034,
+   "e": 37.646,
+   "text": "cualquiera podía ver lo que antes tomaba horas descifrar."
+  },
+  {
+   "p": 2,
+   "s": 37.996,
+   "e": 41.412,
+   "text": "Desde entonces, los gráficos están en todas partes:"
+  },
+  {
+   "p": 2,
+   "s": 41.412,
+   "e": 45.397,
+   "text": "en las noticias, en las redes sociales y también en la PAES,"
+  },
+  {
+   "p": 2,
+   "s": 45.655,
+   "e": 47.698,
+   "text": "donde saber leerlos bien vale puntos."
+  },
+  {
+   "p": 2,
+   "s": 48.512,
+   "e": 51.426,
+   "text": "Pero, ¿cómo se lee un gráfico sin dejarse engañar?"
+  },
+  {
+   "p": 3,
+   "s": 52.296,
+   "e": 54.484,
+   "text": "Antes de mirar las barras o las líneas,"
+  },
+  {
+   "p": 3,
+   "s": 54.484,
+   "e": 55.786,
+   "text": "mira lo que las rodea."
+  },
+  {
+   "p": 3,
+   "s": 56.273,
+   "e": 57.19,
+   "text": "Lee el título:"
+  },
+  {
+   "p": 3,
+   "s": 57.544,
+   "e": 59.509,
+   "text": "te dice qué se está midiendo."
+  },
+  {
+   "p": 3,
+   "s": 59.509,
+   "e": 60.921,
+   "text": "Luego mira los ejes:"
+  },
+  {
+   "p": 3,
+   "s": 61.255,
+   "e": 63.77,
+   "text": "qué representa cada uno y en qué unidad."
+  },
+  {
+   "p": 3,
+   "s": 64.216,
+   "e": 67.322,
+   "text": "No es lo mismo hablar de personas que de miles de personas,"
+  },
+  {
+   "p": 3,
+   "s": 67.322,
+   "e": 69.275,
+   "text": "ni de cantidades que de porcentajes."
+  },
+  {
+   "p": 4,
+   "s": 70.079,
+   "e": 72.753,
+   "text": "Después, revisa dónde empieza el eje vertical."
+  },
+  {
+   "p": 4,
+   "s": 72.753,
+   "e": 73.954,
+   "text": "Si empieza en cero,"
+  },
+  {
+   "p": 4,
+   "s": 73.954,
+   "e": 76.574,
+   "text": "las barras se pueden comparar a simple vista."
+  },
+  {
+   "p": 4,
+   "s": 76.574,
+   "e": 78.212,
+   "text": "Pero si empieza en noventa,"
+  },
+  {
+   "p": 4,
+   "s": 78.47,
+   "e": 81.054,
+   "text": "una barra de noventa y cinco y otra de noventa"
+  },
+  {
+   "p": 4,
+   "s": 81.054,
+   "e": 82.847,
+   "text": "y ocho parecerán muy distintas,"
+  },
+  {
+   "p": 4,
+   "s": 82.847,
+   "e": 84.746,
+   "text": "aunque la diferencia sea pequeña."
+  },
+  {
+   "p": 5,
+   "s": 85.737,
+   "e": 86.825,
+   "text": "Fíjate también en"
+  },
+  {
+   "p": 5,
+   "s": 86.825,
+   "e": 89.707,
+   "text": "que las marcas del eje estén a la misma distancia."
+  },
+  {
+   "p": 5,
+   "s": 89.707,
+   "e": 92.643,
+   "text": "Si los saltos cambian, la forma de la línea engaña."
+  },
+  {
+   "p": 6,
+   "s": 93.436,
+   "e": 95.179,
+   "text": "Y cuidado con los porcentajes."
+  },
+  {
+   "p": 6,
+   "s": 95.473,
+   "e": 99.137,
+   "text": "Pasar de dos a tres es un aumento del cincuenta por ciento,"
+  },
+  {
+   "p": 6,
+   "s": 99.137,
+   "e": 100.733,
+   "text": "aunque sea solo uno más."
+  },
+  {
+   "p": 7,
+   "s": 101.678,
+   "e": 102.609,
+   "text": "Ahora, el giro:"
+  },
+  {
+   "p": 7,
+   "s": 103.022,
+   "e": 106.209,
+   "text": "los gráficos más engañosos no mienten en los números."
+  },
+  {
+   "p": 7,
+   "s": 106.209,
+   "e": 108.543,
+   "text": "Todos los datos pueden ser verdaderos."
+  },
+  {
+   "p": 7,
+   "s": 108.766,
+   "e": 110.607,
+   "text": "La trampa está en cómo se dibujan."
+  },
+  {
+   "p": 7,
+   "s": 111.176,
+   "e": 114.298,
+   "text": "Por eso, en la PAES, responde con lo que el gráfico muestra,"
+  },
+  {
+   "p": 7,
+   "s": 114.611,
+   "e": 117.15,
+   "text": "no con lo que parece a primera vista ni con lo"
+  },
+  {
+   "p": 7,
+   "s": 117.15,
+   "e": 118.912,
+   "text": "que tú crees que debería decir."
+  },
+  {
+   "p": 8,
+   "s": 119.615,
+   "e": 120.871,
+   "text": "Una buena costumbre:"
+  },
+  {
+   "p": 8,
+   "s": 121.125,
+   "e": 123.9,
+   "text": "antes de leer las alternativas, di en una frase"
+  },
+  {
+   "p": 8,
+   "s": 124.346,
+   "e": 125.392,
+   "text": "qué muestra el gráfico."
+  },
+  {
+   "p": 9,
+   "s": 126.055,
+   "e": 127.397,
+   "text": "Te dejo una pregunta:"
+  },
+  {
+   "p": 9,
+   "s": 127.397,
+   "e": 129.467,
+   "text": "la próxima vez que veas un gráfico"
+  },
+  {
+   "p": 9,
+   "s": 129.467,
+   "e": 131.648,
+   "text": "en las noticias o en redes sociales,"
+  },
+  {
+   "p": 9,
+   "s": 131.881,
+   "e": 134.005,
+   "text": "¿te fijarás dónde empieza su eje?"
+  },
+  {
+   "p": 10,
+   "s": 134.627,
+   "e": 136.432,
+   "text": "Un gráfico se mira en segundos."
+  },
+  {
+   "p": 10,
+   "s": 136.711,
+   "e": 138.578,
+   "text": "Pero se entiende leyendo con calma."
+  }
+ ],
+ "para": [
+  [
+   2.706,
+   20.685
+  ],
+  [
+   21.584,
+   37.646
+  ],
+  [
+   37.996,
+   51.426
+  ],
+  [
+   52.296,
+   69.275
+  ],
+  [
+   70.079,
+   84.746
+  ],
+  [
+   85.737,
+   92.643
+  ],
+  [
+   93.436,
+   100.733
+  ],
+  [
+   101.678,
+   118.912
+  ],
+  [
+   119.615,
+   125.392
+  ],
+  [
+   126.055,
+   134.005
+  ],
+  [
+   134.627,
+   138.578
+  ]
+ ],
+ "outro": 140.778,
+ "total": 145.778,
+ "voiceOffset": 2.4,
+ "audio": "p9.wav"
+}

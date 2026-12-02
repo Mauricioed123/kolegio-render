@@ -1,0 +1,445 @@
+{
+ "code": "p8",
+ "scenes": [
+  {
+   "i": 0,
+   "t0": 2.0,
+   "t1": 16.624
+  },
+  {
+   "i": 1,
+   "t0": 16.624,
+   "t1": 21.994
+  },
+  {
+   "i": 2,
+   "t0": 21.994,
+   "t1": 42.759
+  },
+  {
+   "i": 3,
+   "t0": 42.759,
+   "t1": 61.656
+  },
+  {
+   "i": 4,
+   "t0": 61.656,
+   "t1": 70.18
+  },
+  {
+   "i": 5,
+   "t0": 70.18,
+   "t1": 80.405
+  },
+  {
+   "i": 6,
+   "t0": 80.405,
+   "t1": 98.154
+  },
+  {
+   "i": 7,
+   "t0": 98.154,
+   "t1": 112.667
+  },
+  {
+   "i": 8,
+   "t0": 112.667,
+   "t1": 122.76
+  },
+  {
+   "i": 9,
+   "t0": 122.76,
+   "t1": 129.84
+  }
+ ],
+ "subs": [
+  {
+   "p": 0,
+   "s": 2.625,
+   "e": 4.172,
+   "text": "Enero de 2026."
+  },
+  {
+   "p": 0,
+   "s": 4.491,
+   "e": 6.018,
+   "text": "Más de doscientas treinta"
+  },
+  {
+   "p": 0,
+   "s": 6.018,
+   "e": 8.253,
+   "text": "y un mil personas quedaron habilitadas"
+  },
+  {
+   "p": 0,
+   "s": 8.253,
+   "e": 10.271,
+   "text": "para postular a las universidades."
+  },
+  {
+   "p": 0,
+   "s": 10.526,
+   "e": 12.769,
+   "text": "Todas tuvieron que tomar la misma decisión:"
+  },
+  {
+   "p": 0,
+   "s": 13.157,
+   "e": 14.222,
+   "text": "qué carreras elegir,"
+  },
+  {
+   "p": 0,
+   "s": 14.554,
+   "e": 16.075,
+   "text": "y en qué orden ponerlas."
+  },
+  {
+   "p": 1,
+   "s": 16.874,
+   "e": 19.304,
+   "text": "¿Cómo se decide quién queda en cada carrera?"
+  },
+  {
+   "p": 1,
+   "s": 19.532,
+   "e": 21.425,
+   "text": "¿Y cómo se arma una buena postulación?"
+  },
+  {
+   "p": 2,
+   "s": 22.244,
+   "e": 24.137,
+   "text": "No postulas con un solo puntaje."
+  },
+  {
+   "p": 2,
+   "s": 24.554,
+   "e": 26.635,
+   "text": "Cada carrera combina varios factores:"
+  },
+  {
+   "p": 2,
+   "s": 26.635,
+   "e": 28.299,
+   "text": "tus notas de enseñanza media,"
+  },
+  {
+   "p": 2,
+   "s": 28.299,
+   "e": 30.379,
+   "text": "que se transforman en el puntaje NEM;"
+  },
+  {
+   "p": 2,
+   "s": 30.71,
+   "e": 31.872,
+   "text": "el puntaje Ranking,"
+  },
+  {
+   "p": 2,
+   "s": 31.872,
+   "e": 34.831,
+   "text": "que mide cómo te fue comparado con tu propio colegio;"
+  },
+  {
+   "p": 2,
+   "s": 34.831,
+   "e": 36.046,
+   "text": "y tus puntajes PAES,"
+  },
+  {
+   "p": 2,
+   "s": 36.373,
+   "e": 38.641,
+   "text": "como Competencia Lectora y Matemática."
+  },
+  {
+   "p": 2,
+   "s": 39.273,
+   "e": 42.521,
+   "text": "Todos van en la misma escala, de cien a mil puntos."
+  },
+  {
+   "p": 3,
+   "s": 43.009,
+   "e": 45.483,
+   "text": "Cada carrera decide cuánto pesa cada factor."
+  },
+  {
+   "p": 3,
+   "s": 45.841,
+   "e": 47.636,
+   "text": "A eso se le llama ponderación."
+  },
+  {
+   "p": 3,
+   "s": 48.16,
+   "e": 48.548,
+   "text": "Por ejemplo,"
+  },
+  {
+   "p": 3,
+   "s": 48.84,
+   "e": 51.242,
+   "text": "una carrera puede pedir diez por ciento de NEM,"
+  },
+  {
+   "p": 3,
+   "s": 51.508,
+   "e": 52.375,
+   "text": "veinte de Ranking,"
+  },
+  {
+   "p": 3,
+   "s": 52.641,
+   "e": 55.162,
+   "text": "treinta de Lectora y cuarenta de Matemática."
+  },
+  {
+   "p": 3,
+   "s": 55.427,
+   "e": 58.885,
+   "text": "Tú multiplicas cada puntaje por su porcentaje y sumas todo."
+  },
+  {
+   "p": 3,
+   "s": 59.315,
+   "e": 61.327,
+   "text": "Ese resultado es tu puntaje ponderado."
+  },
+  {
+   "p": 4,
+   "s": 61.906,
+   "e": 64.158,
+   "text": "Lo interesante es que con los mismos puntajes,"
+  },
+  {
+   "p": 4,
+   "s": 64.158,
+   "e": 65.997,
+   "text": "tu ponderado cambia según la carrera."
+  },
+  {
+   "p": 4,
+   "s": 66.317,
+   "e": 67.877,
+   "text": "Si tu fuerte es Matemática,"
+  },
+  {
+   "p": 4,
+   "s": 67.877,
+   "e": 70.01,
+   "text": "te conviene donde Matemática pesa más."
+  },
+  {
+   "p": 5,
+   "s": 70.43,
+   "e": 71.793,
+   "text": "Después viene la postulación."
+  },
+  {
+   "p": 5,
+   "s": 72.204,
+   "e": 74.052,
+   "text": "Puedes elegir hasta veinte carreras,"
+  },
+  {
+   "p": 5,
+   "s": 74.052,
+   "e": 75.758,
+   "text": "en estricto orden de preferencia."
+  },
+  {
+   "p": 5,
+   "s": 75.758,
+   "e": 78.128,
+   "text": "El sistema te asigna en la preferencia más alta"
+  },
+  {
+   "p": 5,
+   "s": 78.128,
+   "e": 79.408,
+   "text": "en la que alcanzas cupo."
+  },
+  {
+   "p": 6,
+   "s": 80.655,
+   "e": 81.426,
+   "text": "Ahora, el giro:"
+  },
+  {
+   "p": 6,
+   "s": 81.647,
+   "e": 83.634,
+   "text": "poner primero una carrera difícil no"
+  },
+  {
+   "p": 6,
+   "s": 83.634,
+   "e": 85.621,
+   "text": "te quita oportunidades en las demás."
+  },
+  {
+   "p": 6,
+   "s": 85.621,
+   "e": 87.456,
+   "text": "Si no alcanzas tu primera opción,"
+  },
+  {
+   "p": 6,
+   "s": 87.456,
+   "e": 89.086,
+   "text": "el sistema revisa la segunda,"
+  },
+  {
+   "p": 6,
+   "s": 89.407,
+   "e": 90.548,
+   "text": "y así sucesivamente."
+  },
+  {
+   "p": 6,
+   "s": 90.979,
+   "e": 93.984,
+   "text": "Por eso, el error más común es ordenar por miedo,"
+  },
+  {
+   "p": 6,
+   "s": 94.232,
+   "e": 95.777,
+   "text": "poniendo primero lo que crees"
+  },
+  {
+   "p": 6,
+   "s": 95.777,
+   "e": 97.998,
+   "text": "que alcanzas y no lo que de verdad quieres."
+  },
+  {
+   "p": 7,
+   "s": 98.404,
+   "e": 99.425,
+   "text": "Antes de postular,"
+  },
+  {
+   "p": 7,
+   "s": 99.425,
+   "e": 101.905,
+   "text": "revisa los puntajes de corte de años anteriores,"
+  },
+  {
+   "p": 7,
+   "s": 101.905,
+   "e": 103.947,
+   "text": "los requisitos mínimos de cada carrera,"
+  },
+  {
+   "p": 7,
+   "s": 103.947,
+   "e": 105.357,
+   "text": "e incluye también opciones"
+  },
+  {
+   "p": 7,
+   "s": 105.357,
+   "e": 107.155,
+   "text": "donde tengas buenas posibilidades."
+  },
+  {
+   "p": 7,
+   "s": 107.155,
+   "e": 109.829,
+   "text": "Y consulta siempre la información oficial del DEMRE,"
+  },
+  {
+   "p": 7,
+   "s": 109.829,
+   "e": 112.406,
+   "text": "porque las reglas pueden cambiar de un año a otro."
+  },
+  {
+   "p": 8,
+   "s": 112.917,
+   "e": 113.983,
+   "text": "Te dejo una pregunta:"
+  },
+  {
+   "p": 8,
+   "s": 114.443,
+   "e": 117.904,
+   "text": "si hoy tuvieras que elegir tus tres primeras opciones,"
+  },
+  {
+   "p": 8,
+   "s": 117.904,
+   "e": 120.151,
+   "text": "¿las ordenarías por lo que quieres"
+  },
+  {
+   "p": 8,
+   "s": 120.151,
+   "e": 122.276,
+   "text": "o por lo que crees que alcanzas?"
+  },
+  {
+   "p": 9,
+   "s": 123.01,
+   "e": 124.891,
+   "text": "Tu puntaje abre puertas."
+  },
+  {
+   "p": 9,
+   "s": 125.12,
+   "e": 127.64,
+   "text": "Tu postulación decide cuál cruzas."
+  }
+ ],
+ "para": [
+  [
+   2.625,
+   16.075
+  ],
+  [
+   16.874,
+   21.425
+  ],
+  [
+   22.244,
+   42.521
+  ],
+  [
+   43.009,
+   61.327
+  ],
+  [
+   61.906,
+   70.01
+  ],
+  [
+   70.43,
+   79.408
+  ],
+  [
+   80.655,
+   97.998
+  ],
+  [
+   98.404,
+   112.406
+  ],
+  [
+   112.917,
+   122.276
+  ],
+  [
+   123.01,
+   127.64
+  ]
+ ],
+ "outro": 129.84,
+ "total": 134.84,
+ "voiceOffset": 2.4,
+ "audio": "p8.wav"
+}

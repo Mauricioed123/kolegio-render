@@ -1,0 +1,499 @@
+{
+ "code": "m7",
+ "scenes": [
+  {
+   "i": 0,
+   "t0": 2.0,
+   "t1": 28.248
+  },
+  {
+   "i": 1,
+   "t0": 28.248,
+   "t1": 41.329
+  },
+  {
+   "i": 2,
+   "t0": 41.329,
+   "t1": 55.774
+  },
+  {
+   "i": 3,
+   "t0": 55.774,
+   "t1": 78.585
+  },
+  {
+   "i": 4,
+   "t0": 78.585,
+   "t1": 105.459
+  },
+  {
+   "i": 5,
+   "t0": 105.459,
+   "t1": 118.827
+  },
+  {
+   "i": 6,
+   "t0": 118.827,
+   "t1": 126.257
+  },
+  {
+   "i": 7,
+   "t0": 126.257,
+   "t1": 152.232
+  },
+  {
+   "i": 8,
+   "t0": 152.232,
+   "t1": 162.218
+  },
+  {
+   "i": 9,
+   "t0": 162.218,
+   "t1": 171.502
+  }
+ ],
+ "subs": [
+  {
+   "p": 0,
+   "s": 2.66,
+   "e": 6.803,
+   "text": "Noche del 14 de abril de 1912, Atlántico Norte."
+  },
+  {
+   "p": 0,
+   "s": 7.294,
+   "e": 10.233,
+   "text": "El Titanic, el barco más grande de su época,"
+  },
+  {
+   "p": 0,
+   "s": 10.233,
+   "e": 12.046,
+   "text": "avanza en su primer viaje."
+  },
+  {
+   "p": 0,
+   "s": 12.589,
+   "e": 16.019,
+   "text": "Muchos decían que era prácticamente imposible de hundir."
+  },
+  {
+   "p": 0,
+   "s": 16.343,
+   "e": 19.642,
+   "text": "Cerca de medianoche, un vigía ve un iceberg justo enfrente."
+  },
+  {
+   "p": 0,
+   "s": 20.07,
+   "e": 23.229,
+   "text": "El barco alcanza a girar, pero lo roza por un costado."
+  },
+  {
+   "p": 0,
+   "s": 23.893,
+   "e": 25.659,
+   "text": "Menos de tres horas después,"
+  },
+  {
+   "p": 0,
+   "s": 25.659,
+   "e": 27.879,
+   "text": "el Titanic está en el fondo del mar."
+  },
+  {
+   "p": 1,
+   "s": 28.498,
+   "e": 31.06,
+   "text": "Durante décadas, la explicación fue simple:"
+  },
+  {
+   "p": 1,
+   "s": 31.06,
+   "e": 32.397,
+   "text": "chocó con un iceberg."
+  },
+  {
+   "p": 1,
+   "s": 32.619,
+   "e": 33.515,
+   "text": "Pero hay algo raro."
+  },
+  {
+   "p": 1,
+   "s": 33.87,
+   "e": 36.335,
+   "text": "Un barco de acero, al recibir un golpe,"
+  },
+  {
+   "p": 1,
+   "s": 36.335,
+   "e": 38.449,
+   "text": "debería abollarse, como una lata."
+  },
+  {
+   "p": 1,
+   "s": 39.007,
+   "e": 41.001,
+   "text": "¿Por qué el casco del Titanic se abrió?"
+  },
+  {
+   "p": 2,
+   "s": 41.579,
+   "e": 44.17,
+   "text": "La respuesta tardó más de ochenta años."
+  },
+  {
+   "p": 2,
+   "s": 44.17,
+   "e": 46.452,
+   "text": "En 1985 se encontraron los restos,"
+  },
+  {
+   "p": 2,
+   "s": 46.452,
+   "e": 49.105,
+   "text": "a casi cuatro kilómetros de profundidad,"
+  },
+  {
+   "p": 2,
+   "s": 49.105,
+   "e": 51.388,
+   "text": "y años después unos investigadores"
+  },
+  {
+   "p": 2,
+   "s": 51.388,
+   "e": 53.3,
+   "text": "recuperaron trozos del casco"
+  },
+  {
+   "p": 2,
+   "s": 53.3,
+   "e": 55.336,
+   "text": "y los llevaron al laboratorio."
+  },
+  {
+   "p": 3,
+   "s": 56.024,
+   "e": 58.811,
+   "text": "Allí hicieron una prueba clásica de los metales."
+  },
+  {
+   "p": 3,
+   "s": 58.811,
+   "e": 60.779,
+   "text": "Se toma una barrita del material,"
+  },
+  {
+   "p": 3,
+   "s": 60.779,
+   "e": 62.528,
+   "text": "se le hace una pequeña muesca"
+  },
+  {
+   "p": 3,
+   "s": 62.528,
+   "e": 65.534,
+   "text": "y se golpea con un martillo que cae como un péndulo."
+  },
+  {
+   "p": 3,
+   "s": 65.898,
+   "e": 67.269,
+   "text": "Un buen acero se dobla."
+  },
+  {
+   "p": 3,
+   "s": 68.094,
+   "e": 69.348,
+   "text": "A temperatura ambiente,"
+  },
+  {
+   "p": 3,
+   "s": 69.348,
+   "e": 71.762,
+   "text": "el acero del Titanic se comportó bastante bien."
+  },
+  {
+   "p": 3,
+   "s": 72.086,
+   "e": 73.586,
+   "text": "Pero a menos dos grados,"
+  },
+  {
+   "p": 3,
+   "s": 73.586,
+   "e": 76.866,
+   "text": "la temperatura del mar esa noche, se partió de un golpe."
+  },
+  {
+   "p": 3,
+   "s": 77.332,
+   "e": 78.173,
+   "text": "Como una galleta."
+  },
+  {
+   "p": 4,
+   "s": 78.835,
+   "e": 79.309,
+   "text": "¿Por qué?"
+  },
+  {
+   "p": 4,
+   "s": 80.085,
+   "e": 83.073,
+   "text": "Muchos metales tienen una temperatura de cambio."
+  },
+  {
+   "p": 4,
+   "s": 83.073,
+   "e": 85.182,
+   "text": "Por encima de ella, son dúctiles:"
+  },
+  {
+   "p": 4,
+   "s": 85.182,
+   "e": 87.115,
+   "text": "se doblan y absorben el golpe."
+  },
+  {
+   "p": 4,
+   "s": 87.115,
+   "e": 89.986,
+   "text": "Por debajo, se vuelven frágiles y se quiebran."
+  },
+  {
+   "p": 4,
+   "s": 90.434,
+   "e": 93.854,
+   "text": "En el acero del Titanic, esa temperatura era demasiado alta."
+  },
+  {
+   "p": 4,
+   "s": 93.854,
+   "e": 95.646,
+   "text": "La razón estaba en su química:"
+  },
+  {
+   "p": 4,
+   "s": 96.028,
+   "e": 98.045,
+   "text": "tenía bastante azufre y fósforo."
+  },
+  {
+   "p": 4,
+   "s": 98.045,
+   "e": 101.387,
+   "text": "El azufre formaba pequeñas partículas dentro del metal,"
+  },
+  {
+   "p": 4,
+   "s": 101.669,
+   "e": 102.726,
+   "text": "puntos débiles por"
+  },
+  {
+   "p": 4,
+   "s": 102.726,
+   "e": 104.989,
+   "text": "donde una grieta podía avanzar muy rápido."
+  },
+  {
+   "p": 5,
+   "s": 105.709,
+   "e": 108.538,
+   "text": "Y había más: los remaches que unían las planchas"
+  },
+  {
+   "p": 5,
+   "s": 108.538,
+   "e": 110.645,
+   "text": "de hierro tenían restos de escoria,"
+  },
+  {
+   "p": 5,
+   "s": 110.645,
+   "e": 112.808,
+   "text": "un residuo vidrioso de la fundición."
+  },
+  {
+   "p": 5,
+   "s": 113.114,
+   "e": 115.97,
+   "text": "Con el golpe, muchas cabezas de remache se cortaron,"
+  },
+  {
+   "p": 5,
+   "s": 115.97,
+   "e": 118.306,
+   "text": "las planchas se separaron y el agua entró."
+  },
+  {
+   "p": 6,
+   "s": 119.077,
+   "e": 121.675,
+   "text": "Era uno de los mejores aceros de su tiempo."
+  },
+  {
+   "p": 6,
+   "s": 121.675,
+   "e": 123.709,
+   "text": "Pero nadie sabía aún cuánto podía"
+  },
+  {
+   "p": 6,
+   "s": 123.709,
+   "e": 125.516,
+   "text": "cambiar un metal con el frío."
+  },
+  {
+   "p": 7,
+   "s": 126.507,
+   "e": 126.992,
+   "text": "Ahora, el giro:"
+  },
+  {
+   "p": 7,
+   "s": 127.482,
+   "e": 129.584,
+   "text": "el Titanic no fue el último aviso."
+  },
+  {
+   "p": 7,
+   "s": 130.058,
+   "e": 132.163,
+   "text": "Durante la Segunda Guerra Mundial,"
+  },
+  {
+   "p": 7,
+   "s": 132.163,
+   "e": 135.633,
+   "text": "varios barcos de acero se partieron en dos en aguas frías,"
+  },
+  {
+   "p": 7,
+   "s": 135.633,
+   "e": 138.023,
+   "text": "algunos incluso amarrados en el puerto."
+  },
+  {
+   "p": 7,
+   "s": 138.023,
+   "e": 140.81,
+   "text": "Una investigadora británica, Constance Tipper,"
+  },
+  {
+   "p": 7,
+   "s": 140.81,
+   "e": 143.143,
+   "text": "demostró que el problema era el mismo:"
+  },
+  {
+   "p": 7,
+   "s": 143.507,
+   "e": 146.071,
+   "text": "acero que se volvía frágil con el frío."
+  },
+  {
+   "p": 7,
+   "s": 146.071,
+   "e": 148.635,
+   "text": "Desde entonces, los aceros para barcos,"
+  },
+  {
+   "p": 7,
+   "s": 148.635,
+   "e": 152.175,
+   "text": "puentes y estanques se prueban en frío antes de usarse."
+  },
+  {
+   "p": 8,
+   "s": 152.482,
+   "e": 153.448,
+   "text": "Te dejo una pregunta:"
+  },
+  {
+   "p": 8,
+   "s": 153.87,
+   "e": 157.011,
+   "text": "si un material puede cambiar tanto con la temperatura,"
+  },
+  {
+   "p": 8,
+   "s": 157.011,
+   "e": 160.427,
+   "text": "¿qué objetos de tu vida diaria podrían comportarse distinto"
+  },
+  {
+   "p": 8,
+   "s": 160.427,
+   "e": 161.915,
+   "text": "en un día de mucho frío?"
+  },
+  {
+   "p": 9,
+   "s": 162.468,
+   "e": 164.97,
+   "text": "El Titanic no se hundió solo por un iceberg."
+  },
+  {
+   "p": 9,
+   "s": 164.97,
+   "e": 167.419,
+   "text": "También lo hundió algo que nadie podía ver:"
+  },
+  {
+   "p": 9,
+   "s": 167.793,
+   "e": 169.302,
+   "text": "lo que había dentro de su acero."
+  }
+ ],
+ "para": [
+  [
+   2.66,
+   27.879
+  ],
+  [
+   28.498,
+   41.001
+  ],
+  [
+   41.579,
+   55.336
+  ],
+  [
+   56.024,
+   78.173
+  ],
+  [
+   78.835,
+   104.989
+  ],
+  [
+   105.709,
+   118.306
+  ],
+  [
+   119.077,
+   125.516
+  ],
+  [
+   126.507,
+   152.175
+  ],
+  [
+   152.482,
+   161.915
+  ],
+  [
+   162.468,
+   169.302
+  ]
+ ],
+ "outro": 171.502,
+ "total": 176.502,
+ "voiceOffset": 2.4,
+ "audio": "m7.wav"
+}

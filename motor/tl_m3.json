@@ -1,0 +1,550 @@
+{
+ "code": "m3",
+ "scenes": [
+  {
+   "i": 0,
+   "t0": 2.0,
+   "t1": 19.157
+  },
+  {
+   "i": 1,
+   "t0": 19.157,
+   "t1": 30.558
+  },
+  {
+   "i": 2,
+   "t0": 30.558,
+   "t1": 48.705
+  },
+  {
+   "i": 3,
+   "t0": 48.705,
+   "t1": 64.101
+  },
+  {
+   "i": 4,
+   "t0": 64.101,
+   "t1": 86.702
+  },
+  {
+   "i": 5,
+   "t0": 86.702,
+   "t1": 102.511
+  },
+  {
+   "i": 6,
+   "t0": 102.511,
+   "t1": 121.945
+  },
+  {
+   "i": 7,
+   "t0": 121.945,
+   "t1": 138.003
+  },
+  {
+   "i": 8,
+   "t0": 138.003,
+   "t1": 147.329
+  },
+  {
+   "i": 9,
+   "t0": 147.329,
+   "t1": 154.462
+  },
+  {
+   "i": 10,
+   "t0": 154.462,
+   "t1": 162.69
+  }
+ ],
+ "subs": [
+  {
+   "p": 0,
+   "s": 2.4,
+   "e": 4.439,
+   "text": "Septiembre de 1990."
+  },
+  {
+   "p": 0,
+   "s": 4.771,
+   "e": 8.073,
+   "text": "Una mujer responde un acertijo en su columna de una revista."
+  },
+  {
+   "p": 0,
+   "s": 8.506,
+   "e": 10.915,
+   "text": "En los meses siguientes le llegan cerca de"
+  },
+  {
+   "p": 0,
+   "s": 10.915,
+   "e": 13.378,
+   "text": "diez mil cartas diciéndole que se equivocó."
+  },
+  {
+   "p": 0,
+   "s": 13.636,
+   "e": 16.046,
+   "text": "Casi mil vienen de personas con doctorado."
+  },
+  {
+   "p": 0,
+   "s": 16.046,
+   "e": 17.01,
+   "text": "Uno le escribe:"
+  },
+  {
+   "p": 0,
+   "s": 17.352,
+   "e": 18.658,
+   "text": "usted es la cabra."
+  },
+  {
+   "p": 1,
+   "s": 19.407,
+   "e": 21.532,
+   "text": "La mujer era Marilyn vos Savant,"
+  },
+  {
+   "p": 1,
+   "s": 21.532,
+   "e": 24.265,
+   "text": "conocida por tener uno de los coeficientes"
+  },
+  {
+   "p": 1,
+   "s": 24.265,
+   "e": 26.633,
+   "text": "intelectuales más altos registrados."
+  },
+  {
+   "p": 1,
+   "s": 26.633,
+   "e": 28.819,
+   "text": "Y el acertijo parecía facilísimo."
+  },
+  {
+   "p": 1,
+   "s": 29.37,
+   "e": 29.842,
+   "text": "Juzga tú."
+  },
+  {
+   "p": 2,
+   "s": 30.808,
+   "e": 32.386,
+   "text": "Estás en un concurso de televisión."
+  },
+  {
+   "p": 2,
+   "s": 32.778,
+   "e": 33.859,
+   "text": "Hay tres puertas."
+  },
+  {
+   "p": 2,
+   "s": 34.195,
+   "e": 35.581,
+   "text": "Detrás de una hay un auto."
+  },
+  {
+   "p": 2,
+   "s": 35.925,
+   "e": 37.031,
+   "text": "Detrás de las otras dos,"
+  },
+  {
+   "p": 2,
+   "s": 37.394,
+   "e": 39.75,
+   "text": "una cabra. Eliges la puerta uno."
+  },
+  {
+   "p": 2,
+   "s": 40.272,
+   "e": 42.554,
+   "text": "El animador, que sabe dónde está el auto,"
+  },
+  {
+   "p": 2,
+   "s": 42.554,
+   "e": 43.746,
+   "text": "abre la puerta tres."
+  },
+  {
+   "p": 2,
+   "s": 44.128,
+   "e": 44.543,
+   "text": "Cabra."
+  },
+  {
+   "p": 2,
+   "s": 44.926,
+   "e": 45.726,
+   "text": "Y te pregunta:"
+  },
+  {
+   "p": 2,
+   "s": 45.973,
+   "e": 46.964,
+   "text": "¿te quedas con la uno"
+  },
+  {
+   "p": 2,
+   "s": 47.191,
+   "e": 48.175,
+   "text": "o te cambias a la dos?"
+  },
+  {
+   "p": 3,
+   "s": 48.955,
+   "e": 50.354,
+   "text": "Si pensaste que da igual,"
+  },
+  {
+   "p": 3,
+   "s": 50.354,
+   "e": 52.852,
+   "text": "cincuenta y cincuenta, estás en buena compañía:"
+  },
+  {
+   "p": 3,
+   "s": 53.19,
+   "e": 55.428,
+   "text": "eso pensaron casi todos los que le escribieron."
+  },
+  {
+   "p": 3,
+   "s": 55.88,
+   "e": 58.176,
+   "text": "Ella respondió que convenía cambiarse."
+  },
+  {
+   "p": 3,
+   "s": 58.176,
+   "e": 60.528,
+   "text": "Que así se gana dos de cada tres veces."
+  },
+  {
+   "p": 3,
+   "s": 61.194,
+   "e": 62.106,
+   "text": "¿Quién tenía razón?"
+  },
+  {
+   "p": 3,
+   "s": 62.796,
+   "e": 63.602,
+   "text": "Pensemos con calma."
+  },
+  {
+   "p": 4,
+   "s": 64.351,
+   "e": 65.344,
+   "text": "Cuando elegiste,"
+  },
+  {
+   "p": 4,
+   "s": 65.344,
+   "e": 67.854,
+   "text": "tenías una posibilidad entre tres de acertar."
+  },
+  {
+   "p": 4,
+   "s": 68.219,
+   "e": 71.671,
+   "text": "O sea, dos de cada tres veces el auto estaba en otra puerta."
+  },
+  {
+   "p": 4,
+   "s": 72.006,
+   "e": 72.918,
+   "text": "Y aquí está la clave:"
+  },
+  {
+   "p": 4,
+   "s": 73.194,
+   "e": 75.164,
+   "text": "el animador no abre al azar."
+  },
+  {
+   "p": 4,
+   "s": 75.164,
+   "e": 78.087,
+   "text": "Sabe dónde está el auto y nunca lo muestra."
+  },
+  {
+   "p": 4,
+   "s": 78.413,
+   "e": 79.577,
+   "text": "Siempre abre una cabra."
+  },
+  {
+   "p": 4,
+   "s": 80.223,
+   "e": 83.156,
+   "text": "Por eso, esas dos posibilidades no desaparecen:"
+  },
+  {
+   "p": 4,
+   "s": 83.156,
+   "e": 86.205,
+   "text": "se juntan en la única puerta que él dejó cerrada."
+  },
+  {
+   "p": 5,
+   "s": 86.952,
+   "e": 87.82,
+   "text": "¿Todavía no te convence?"
+  },
+  {
+   "p": 5,
+   "s": 88.272,
+   "e": 90.822,
+   "text": "Imagina cien puertas. Eliges una."
+  },
+  {
+   "p": 5,
+   "s": 91.172,
+   "e": 93.04,
+   "text": "El animador abre noventa y ocho,"
+  },
+  {
+   "p": 5,
+   "s": 93.327,
+   "e": 94.203,
+   "text": "todas con cabras,"
+  },
+  {
+   "p": 5,
+   "s": 94.467,
+   "e": 94.832,
+   "text": "y deja"
+  },
+  {
+   "p": 5,
+   "s": 95.056,
+   "e": 96.127,
+   "text": "una sola cerrada."
+  },
+  {
+   "p": 5,
+   "s": 96.745,
+   "e": 99.444,
+   "text": "¿De verdad acertaste a la primera entre cien?"
+  },
+  {
+   "p": 5,
+   "s": 99.444,
+   "e": 102.199,
+   "text": "¿O esa puerta que él evitó abrir esconde algo?"
+  },
+  {
+   "p": 6,
+   "s": 102.761,
+   "e": 104.136,
+   "text": "Marilyn tenía razón."
+  },
+  {
+   "p": 6,
+   "s": 104.615,
+   "e": 106.395,
+   "text": "Y la historia no terminó ahí."
+  },
+  {
+   "p": 6,
+   "s": 106.696,
+   "e": 108.505,
+   "text": "Paul Erdős, uno de los matemáticos"
+  },
+  {
+   "p": 6,
+   "s": 108.505,
+   "e": 110.216,
+   "text": "más brillantes del siglo veinte,"
+  },
+  {
+   "p": 6,
+   "s": 110.216,
+   "e": 111.829,
+   "text": "tampoco lo creyó al principio."
+  },
+  {
+   "p": 6,
+   "s": 112.338,
+   "e": 113.595,
+   "text": "Solo aceptó la respuesta"
+  },
+  {
+   "p": 6,
+   "s": 113.595,
+   "e": 115.644,
+   "text": "cuando vio una simulación por computador."
+  },
+  {
+   "p": 6,
+   "s": 115.938,
+   "e": 118.798,
+   "text": "Cursos enteros hicieron el experimento en clases,"
+  },
+  {
+   "p": 6,
+   "s": 118.798,
+   "e": 121.767,
+   "text": "y los resultados le dieron la razón una y otra vez."
+  },
+  {
+   "p": 7,
+   "s": 122.195,
+   "e": 123.358,
+   "text": "¿Por qué nos engaña tanto?"
+  },
+  {
+   "p": 7,
+   "s": 123.776,
+   "e": 127.27,
+   "text": "Porque nuestro cerebro ve dos puertas y piensa en mitades."
+  },
+  {
+   "p": 7,
+   "s": 127.511,
+   "e": 128.546,
+   "text": "Olvida algo importante:"
+  },
+  {
+   "p": 7,
+   "s": 128.987,
+   "e": 130.358,
+   "text": "lo que sabe el animador."
+  },
+  {
+   "p": 7,
+   "s": 130.893,
+   "e": 131.703,
+   "text": "En matemática,"
+  },
+  {
+   "p": 7,
+   "s": 131.985,
+   "e": 134.325,
+   "text": "eso se llama probabilidad condicional:"
+  },
+  {
+   "p": 7,
+   "s": 134.837,
+   "e": 137.731,
+   "text": "la información nueva cambia las probabilidades."
+  },
+  {
+   "p": 8,
+   "s": 138.253,
+   "e": 138.919,
+   "text": "Compruébalo tú:"
+  },
+  {
+   "p": 8,
+   "s": 139.339,
+   "e": 141.053,
+   "text": "tres vasos, una moneda"
+  },
+  {
+   "p": 8,
+   "s": 141.312,
+   "e": 143.041,
+   "text": "y un amigo que haga de animador."
+  },
+  {
+   "p": 8,
+   "s": 143.492,
+   "e": 146.729,
+   "text": "Juega veinte veces quedándote y veinte cambiándote."
+  },
+  {
+   "p": 9,
+   "s": 147.579,
+   "e": 148.924,
+   "text": "Te dejo una pregunta:"
+  },
+  {
+   "p": 9,
+   "s": 149.243,
+   "e": 151.131,
+   "text": "¿en qué momentos de tu vida lo"
+  },
+  {
+   "p": 9,
+   "s": 151.131,
+   "e": 154.049,
+   "text": "que sabe otra persona cambia tus probabilidades?"
+  },
+  {
+   "p": 10,
+   "s": 154.712,
+   "e": 157.195,
+   "text": "A veces la respuesta más obvia es la equivocada."
+  },
+  {
+   "p": 10,
+   "s": 157.771,
+   "e": 159.092,
+   "text": "Y la única forma de saberlo"
+  },
+  {
+   "p": 10,
+   "s": 159.434,
+   "e": 160.49,
+   "text": "es hacer el cálculo."
+  }
+ ],
+ "para": [
+  [
+   2.4,
+   18.658
+  ],
+  [
+   19.407,
+   29.842
+  ],
+  [
+   30.808,
+   48.175
+  ],
+  [
+   48.955,
+   63.602
+  ],
+  [
+   64.351,
+   86.205
+  ],
+  [
+   86.952,
+   102.199
+  ],
+  [
+   102.761,
+   121.767
+  ],
+  [
+   122.195,
+   137.731
+  ],
+  [
+   138.253,
+   146.729
+  ],
+  [
+   147.579,
+   154.049
+  ],
+  [
+   154.712,
+   160.49
+  ]
+ ],
+ "outro": 162.69,
+ "total": 167.69,
+ "voiceOffset": 2.4,
+ "audio": "m3.wav"
+}

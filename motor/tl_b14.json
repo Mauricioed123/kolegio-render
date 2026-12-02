@@ -1,0 +1,451 @@
+{
+ "code": "b14",
+ "scenes": [
+  {
+   "i": 0,
+   "t0": 2.0,
+   "t1": 26.398
+  },
+  {
+   "i": 1,
+   "t0": 26.398,
+   "t1": 35.614
+  },
+  {
+   "i": 2,
+   "t0": 35.614,
+   "t1": 48.142
+  },
+  {
+   "i": 3,
+   "t0": 48.142,
+   "t1": 58.132
+  },
+  {
+   "i": 4,
+   "t0": 58.132,
+   "t1": 72.589
+  },
+  {
+   "i": 5,
+   "t0": 72.589,
+   "t1": 92.606
+  },
+  {
+   "i": 6,
+   "t0": 92.606,
+   "t1": 101.15
+  },
+  {
+   "i": 7,
+   "t0": 101.15,
+   "t1": 122.008
+  },
+  {
+   "i": 8,
+   "t0": 122.008,
+   "t1": 129.407
+  },
+  {
+   "i": 9,
+   "t0": 129.407,
+   "t1": 134.989
+  }
+ ],
+ "subs": [
+  {
+   "p": 0,
+   "s": 2.733,
+   "e": 3.186,
+   "text": "Egipto,"
+  },
+  {
+   "p": 0,
+   "s": 3.747,
+   "e": 6.343,
+   "text": "hace más de dos mil doscientos años."
+  },
+  {
+   "p": 0,
+   "s": 6.564,
+   "e": 9.629,
+   "text": "En la ciudad de Alejandría trabaja Eratóstenes,"
+  },
+  {
+   "p": 0,
+   "s": 9.629,
+   "e": 13.43,
+   "text": "el encargado de la biblioteca más famosa del mundo antiguo."
+  },
+  {
+   "p": 0,
+   "s": 13.75,
+   "e": 15.456,
+   "text": "Un día lee un dato curioso:"
+  },
+  {
+   "p": 0,
+   "s": 15.907,
+   "e": 18.113,
+   "text": "en Siena, una ciudad más al sur,"
+  },
+  {
+   "p": 0,
+   "s": 18.354,
+   "e": 20.011,
+   "text": "hay un pozo muy profundo."
+  },
+  {
+   "p": 0,
+   "s": 20.624,
+   "e": 23.089,
+   "text": "Y un día al año, justo al mediodía,"
+  },
+  {
+   "p": 0,
+   "s": 23.39,
+   "e": 26.108,
+   "text": "la luz del sol llega hasta el fondo del agua."
+  },
+  {
+   "p": 1,
+   "s": 26.648,
+   "e": 28.91,
+   "text": "Eso quiere decir que, ese día,"
+  },
+  {
+   "p": 1,
+   "s": 28.91,
+   "e": 31.858,
+   "text": "el sol está exactamente encima de Siena."
+  },
+  {
+   "p": 1,
+   "s": 32.11,
+   "e": 35.093,
+   "text": "Un palo clavado derecho no hace ninguna sombra."
+  },
+  {
+   "p": 2,
+   "s": 35.864,
+   "e": 38.504,
+   "text": "Eratóstenes tiene una idea enorme:"
+  },
+  {
+   "p": 2,
+   "s": 38.504,
+   "e": 42.712,
+   "text": "con ese dato podría medir el tamaño de la Tierra entera."
+  },
+  {
+   "p": 2,
+   "s": 42.712,
+   "e": 44.781,
+   "text": "Sin satélites, sin aviones"
+  },
+  {
+   "p": 2,
+   "s": 45.036,
+   "e": 46.438,
+   "text": "y sin salir de Egipto."
+  },
+  {
+   "p": 2,
+   "s": 47.034,
+   "e": 47.83,
+   "text": "¿Cómo es posible?"
+  },
+  {
+   "p": 3,
+   "s": 48.392,
+   "e": 50.394,
+   "text": "El mismo día, al mediodía,"
+  },
+  {
+   "p": 3,
+   "s": 50.394,
+   "e": 53.088,
+   "text": "clava un palo derecho en Alejandría."
+  },
+  {
+   "p": 3,
+   "s": 53.621,
+   "e": 55.554,
+   "text": "Y el palo sí hace sombra."
+  },
+  {
+   "p": 3,
+   "s": 56.209,
+   "e": 56.673,
+   "text": "Pequeña,"
+  },
+  {
+   "p": 3,
+   "s": 56.961,
+   "e": 57.471,
+   "text": "pero sombra."
+  },
+  {
+   "p": 4,
+   "s": 58.382,
+   "e": 61.02,
+   "text": "¿Por qué en una ciudad hay sombra y en la otra no?"
+  },
+  {
+   "p": 4,
+   "s": 61.412,
+   "e": 62.95,
+   "text": "Porque la Tierra es redonda."
+  },
+  {
+   "p": 4,
+   "s": 63.471,
+   "e": 65.791,
+   "text": "Los rayos del sol llegan paralelos,"
+  },
+  {
+   "p": 4,
+   "s": 65.791,
+   "e": 67.745,
+   "text": "pero el suelo se va curvando."
+  },
+  {
+   "p": 4,
+   "s": 68.137,
+   "e": 70.107,
+   "text": "Por eso el palo de Alejandría queda"
+  },
+  {
+   "p": 4,
+   "s": 70.107,
+   "e": 72.077,
+   "text": "un poco inclinado respecto del sol."
+  },
+  {
+   "p": 5,
+   "s": 72.839,
+   "e": 74.993,
+   "text": "Eratóstenes mide esa inclinación:"
+  },
+  {
+   "p": 5,
+   "s": 74.993,
+   "e": 76.668,
+   "text": "algo más de siete grados."
+  },
+  {
+   "p": 5,
+   "s": 77.005,
+   "e": 78.508,
+   "text": "Y aquí entra la matemática."
+  },
+  {
+   "p": 5,
+   "s": 78.94,
+   "e": 82.11,
+   "text": "Una vuelta completa tiene trescientos sesenta grados."
+  },
+  {
+   "p": 5,
+   "s": 82.375,
+   "e": 84.528,
+   "text": "Ese ángulo pequeño cabe cincuenta veces"
+  },
+  {
+   "p": 5,
+   "s": 84.528,
+   "e": 85.809,
+   "text": "en la vuelta completa."
+  },
+  {
+   "p": 5,
+   "s": 86.416,
+   "e": 88.749,
+   "text": "Entonces, la distancia entre Alejandría"
+  },
+  {
+   "p": 5,
+   "s": 88.749,
+   "e": 92.138,
+   "text": "y Siena es la cincuentava parte del contorno de la Tierra."
+  },
+  {
+   "p": 6,
+   "s": 92.856,
+   "e": 94.356,
+   "text": "Solo faltaba esa distancia."
+  },
+  {
+   "p": 6,
+   "s": 94.356,
+   "e": 97.056,
+   "text": "Se calculaba en unos ochocientos kilómetros de hoy."
+  },
+  {
+   "p": 6,
+   "s": 97.554,
+   "e": 99.074,
+   "text": "Cincuenta veces ochocientos:"
+  },
+  {
+   "p": 6,
+   "s": 99.396,
+   "e": 100.96,
+   "text": "cuarenta mil kilómetros."
+  },
+  {
+   "p": 7,
+   "s": 101.4,
+   "e": 101.775,
+   "text": "Ahora,"
+  },
+  {
+   "p": 7,
+   "s": 102.015,
+   "e": 102.534,
+   "text": "el giro:"
+  },
+  {
+   "p": 7,
+   "s": 103.183,
+   "e": 104.366,
+   "text": "hoy, con satélites,"
+  },
+  {
+   "p": 7,
+   "s": 104.366,
+   "e": 106.303,
+   "text": "sabemos que la vuelta a la Tierra"
+  },
+  {
+   "p": 7,
+   "s": 106.303,
+   "e": 108.293,
+   "text": "mide unos cuarenta mil kilómetros."
+  },
+  {
+   "p": 7,
+   "s": 108.293,
+   "e": 110.014,
+   "text": "Eratóstenes estuvo muy cerca."
+  },
+  {
+   "p": 7,
+   "s": 110.709,
+   "e": 112.542,
+   "text": "No sabemos con exactitud cuánto"
+  },
+  {
+   "p": 7,
+   "s": 112.542,
+   "e": 114.267,
+   "text": "medía su unidad de distancia,"
+  },
+  {
+   "p": 7,
+   "s": 114.267,
+   "e": 116.8,
+   "text": "pero en cualquier caso su error fue pequeño."
+  },
+  {
+   "p": 7,
+   "s": 117.472,
+   "e": 118.027,
+   "text": "Y lo logró"
+  },
+  {
+   "p": 7,
+   "s": 118.414,
+   "e": 119.139,
+   "text": "con un palo,"
+  },
+  {
+   "p": 7,
+   "s": 119.416,
+   "e": 120.067,
+   "text": "una sombra"
+  },
+  {
+   "p": 7,
+   "s": 120.424,
+   "e": 121.456,
+   "text": "y una buena pregunta."
+  },
+  {
+   "p": 8,
+   "s": 122.258,
+   "e": 123.473,
+   "text": "Te dejo una pregunta:"
+  },
+  {
+   "p": 8,
+   "s": 123.869,
+   "e": 125.654,
+   "text": "¿qué otra cosa enorme podrías"
+  },
+  {
+   "p": 8,
+   "s": 125.654,
+   "e": 127.551,
+   "text": "medir sin moverte de tu ciudad,"
+  },
+  {
+   "p": 8,
+   "s": 127.551,
+   "e": 129.336,
+   "text": "solo observando con atención?"
+  },
+  {
+   "p": 9,
+   "s": 129.657,
+   "e": 132.789,
+   "text": "Para medir el mundo, a veces basta con mirar una sombra."
+  }
+ ],
+ "para": [
+  [
+   2.733,
+   26.108
+  ],
+  [
+   26.648,
+   35.093
+  ],
+  [
+   35.864,
+   47.83
+  ],
+  [
+   48.392,
+   57.471
+  ],
+  [
+   58.382,
+   72.077
+  ],
+  [
+   72.839,
+   92.138
+  ],
+  [
+   92.856,
+   100.96
+  ],
+  [
+   101.4,
+   121.456
+  ],
+  [
+   122.258,
+   129.336
+  ],
+  [
+   129.657,
+   132.789
+  ]
+ ],
+ "outro": 134.989,
+ "total": 139.989,
+ "voiceOffset": 2.4,
+ "audio": "b14.wav"
+}

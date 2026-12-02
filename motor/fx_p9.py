@@ -1,0 +1,20 @@
+def scratch(t0, d=.8, g=.035):
+    x = tt(d); n = rng.standard_normal(len(x)); n = n - onepole(n, .45); env = (np.sin(2 * np.pi * 6 * x) > -.4) * np.minimum(1, x / .05) * np.clip((d - x) / .1, 0, 1); add(fx, t0, n * env, g)
+def rustle(t0, g=.05):
+    x = tt(.5); n = rng.standard_normal(len(x)); n = n - onepole(n, .2); add(fx, t0, n * np.sin(np.pi * x / .5) ** 2, g)
+def crackle(t0, d, g=.012):
+    x = tt(d); n = (rng.random(len(x)) > .9993).astype(float) * rng.standard_normal(len(x)); add(fx, t0, onepole(n, .5) * 8, g)
+s = sc[0]['t0']; crackle(s, 19, .02); chime(s + .7, 74, .06); rustle(s + 11.7, .05)
+for k in range(8): scratch(s + 12 + k * .8, .5, .025)
+s = sc[1]['t0']; crackle(s, 16, .015)
+for k in range(9): scratch(s + 2.0 + k * .35, .4, .03)
+chime(s + 8.9, 79, .08); chime(s + 11.8, 84, .07)
+s = sc[2]['t0']; rustle(s + 3.6, .05); rustle(s + 4.9, .04); rustle(s + 6.5, .05); chime(s + 10.8, 76, .09)
+s = sc[3]['t0']; rustle(s + .2, .04); chime(s + 4.2, 79, .05); chime(s + 7.5, 81, .05); chime(s + 12.2, 84, .05); chime(s + 15.3, 86, .05)
+s = sc[4]['t0']; scratch(s + 2.9, 1.0, .035); scratch(s + 8.6, 1.8, .035); chime(s + 11.2, 67, .08)
+s = sc[5]['t0']; scratch(s + .3, 1.0, .03); chime(s + 4.2, 64, .07)
+s = sc[6]['t0']; popfx(s + .3, 500, .05); popfx(s + .5, 500, .05); popfx(s + 2.3, 600, .05); popfx(s + 2.6, 650, .05); popfx(s + 2.9, 700, .05); chime(s + 3.4, 84, .08)
+s = sc[7]['t0']; chime(s + .2, 72, .1); rustle(s + 9.5, .05); chime(s + 13.2, 84, .07); scratch(s + 15.7, .8, .04)
+s = sc[8]['t0']; scratch(s + 1.8, 2.8, .035)
+s = sc[9]['t0']; chime(s + 1.6, 79, .12); crackle(s, 8, .015)
+s = sc[10]['t0']; crackle(s, 6, .02)

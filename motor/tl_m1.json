@@ -1,0 +1,538 @@
+{
+ "code": "m1",
+ "scenes": [
+  {
+   "i": 0,
+   "t0": 2.0,
+   "t1": 18.142
+  },
+  {
+   "i": 1,
+   "t0": 18.142,
+   "t1": 26.943
+  },
+  {
+   "i": 2,
+   "t0": 26.943,
+   "t1": 46.568
+  },
+  {
+   "i": 3,
+   "t0": 46.568,
+   "t1": 75.948
+  },
+  {
+   "i": 4,
+   "t0": 75.948,
+   "t1": 100.032
+  },
+  {
+   "i": 5,
+   "t0": 100.032,
+   "t1": 113.723
+  },
+  {
+   "i": 6,
+   "t0": 113.723,
+   "t1": 129.551
+  },
+  {
+   "i": 7,
+   "t0": 129.551,
+   "t1": 142.284
+  },
+  {
+   "i": 8,
+   "t0": 142.284,
+   "t1": 151.877
+  },
+  {
+   "i": 9,
+   "t0": 151.877,
+   "t1": 160.402
+  },
+  {
+   "i": 10,
+   "t0": 160.402,
+   "t1": 169.547
+  }
+ ],
+ "subs": [
+  {
+   "p": 0,
+   "s": 2.624,
+   "e": 4.459,
+   "text": "Octubre de 2016."
+  },
+  {
+   "p": 0,
+   "s": 4.715,
+   "e": 7.958,
+   "text": "Un avión está a punto de despegar en Estados Unidos."
+  },
+  {
+   "p": 0,
+   "s": 8.394,
+   "e": 11.773,
+   "text": "De pronto, el celular de un pasajero empieza a crujir"
+  },
+  {
+   "p": 0,
+   "s": 11.773,
+   "e": 12.859,
+   "text": "y a echar humo."
+  },
+  {
+   "p": 0,
+   "s": 13.104,
+   "e": 13.739,
+   "text": "Lo suelta,"
+  },
+  {
+   "p": 0,
+   "s": 14.121,
+   "e": 16.456,
+   "text": "cae al suelo y quema la alfombra."
+  },
+  {
+   "p": 0,
+   "s": 16.714,
+   "e": 17.694,
+   "text": "Hay que evacuar a todos."
+  },
+  {
+   "p": 1,
+   "s": 18.392,
+   "e": 19.675,
+   "text": "Lo más extraño:"
+  },
+  {
+   "p": 1,
+   "s": 19.675,
+   "e": 21.883,
+   "text": "ese teléfono estaba apagado."
+  },
+  {
+   "p": 1,
+   "s": 22.354,
+   "e": 23.502,
+   "text": "Y era un reemplazo,"
+  },
+  {
+   "p": 1,
+   "s": 23.502,
+   "e": 26.529,
+   "text": "entregado porque el modelo original ya tenía problemas."
+  },
+  {
+   "p": 2,
+   "s": 27.193,
+   "e": 29.916,
+   "text": "Era un Galaxy Note 7."
+  },
+  {
+   "p": 2,
+   "s": 30.154,
+   "e": 32.617,
+   "text": "Ese año, tantos se calentaron hasta incendiarse"
+  },
+  {
+   "p": 2,
+   "s": 32.617,
+   "e": 34.834,
+   "text": "que las aerolíneas los prohibieron a bordo"
+  },
+  {
+   "p": 2,
+   "s": 34.834,
+   "e": 37.199,
+   "text": "y la empresa terminó retirándolo del mercado."
+  },
+  {
+   "p": 2,
+   "s": 37.962,
+   "e": 39.864,
+   "text": "¿Qué puede tener un celular adentro"
+  },
+  {
+   "p": 2,
+   "s": 39.864,
+   "e": 41.565,
+   "text": "para convertirse en un peligro?"
+  },
+  {
+   "p": 2,
+   "s": 41.565,
+   "e": 43.816,
+   "text": "La respuesta empieza con algo que conoces:"
+  },
+  {
+   "p": 2,
+   "s": 44.099,
+   "e": 46.008,
+   "text": "el calor que sientes cuando juegas."
+  },
+  {
+   "p": 3,
+   "s": 46.818,
+   "e": 49.247,
+   "text": "Todo celular produce calor, y es normal."
+  },
+  {
+   "p": 3,
+   "s": 49.247,
+   "e": 51.506,
+   "text": "La energía no se crea ni se destruye:"
+  },
+  {
+   "p": 3,
+   "s": 51.506,
+   "e": 52.467,
+   "text": "se transforma."
+  },
+  {
+   "p": 3,
+   "s": 52.467,
+   "e": 54.5,
+   "text": "La batería guarda energía química"
+  },
+  {
+   "p": 3,
+   "s": 54.5,
+   "e": 56.421,
+   "text": "y la entrega como electricidad."
+  },
+  {
+   "p": 3,
+   "s": 56.938,
+   "e": 59.325,
+   "text": "Esa electricidad enciende la pantalla,"
+  },
+  {
+   "p": 3,
+   "s": 59.325,
+   "e": 61.48,
+   "text": "busca señal y mueve el procesador,"
+  },
+  {
+   "p": 3,
+   "s": 61.48,
+   "e": 64.683,
+   "text": "donde miles de millones de transistores se encienden"
+  },
+  {
+   "p": 3,
+   "s": 64.683,
+   "e": 66.139,
+   "text": "y se apagan sin parar."
+  },
+  {
+   "p": 3,
+   "s": 66.139,
+   "e": 68.119,
+   "text": "Cada vez que la corriente pasa,"
+  },
+  {
+   "p": 3,
+   "s": 68.419,
+   "e": 71.287,
+   "text": "choca con una resistencia y se convierte en calor."
+  },
+  {
+   "p": 3,
+   "s": 71.287,
+   "e": 73.289,
+   "text": "Al final, casi toda la carga de tu"
+  },
+  {
+   "p": 3,
+   "s": 73.289,
+   "e": 75.454,
+   "text": "batería termina calentándote la mano."
+  },
+  {
+   "p": 4,
+   "s": 76.198,
+   "e": 78.592,
+   "text": "Pero el Note 7 no se calentaba por jugar."
+  },
+  {
+   "p": 4,
+   "s": 78.592,
+   "e": 80.878,
+   "text": "El problema estaba en la batería misma."
+  },
+  {
+   "p": 4,
+   "s": 81.637,
+   "e": 83.908,
+   "text": "Por dentro, una batería de litio es"
+  },
+  {
+   "p": 4,
+   "s": 83.908,
+   "e": 85.82,
+   "text": "como un sándwich muy delgado:"
+  },
+  {
+   "p": 4,
+   "s": 85.82,
+   "e": 88.808,
+   "text": "una capa positiva, una negativa y, entre ellas,"
+  },
+  {
+   "p": 4,
+   "s": 88.808,
+   "e": 91.796,
+   "text": "una lámina finísima que las mantiene separadas."
+  },
+  {
+   "p": 4,
+   "s": 92.088,
+   "e": 93.649,
+   "text": "Si esa lámina se rompe,"
+  },
+  {
+   "p": 4,
+   "s": 93.649,
+   "e": 97.011,
+   "text": "las capas se tocan y la energía se descarga de golpe,"
+  },
+  {
+   "p": 4,
+   "s": 97.011,
+   "e": 98.212,
+   "text": "en un solo punto."
+  },
+  {
+   "p": 4,
+   "s": 98.212,
+   "e": 99.592,
+   "text": "Es un cortocircuito."
+  },
+  {
+   "p": 5,
+   "s": 100.282,
+   "e": 101.656,
+   "text": "Y ahí viene lo peor:"
+  },
+  {
+   "p": 5,
+   "s": 101.656,
+   "e": 103.329,
+   "text": "el calor daña la batería,"
+  },
+  {
+   "p": 5,
+   "s": 103.614,
+   "e": 107.616,
+   "text": "la batería dañada genera más calor, y así sigue, en cadena."
+  },
+  {
+   "p": 5,
+   "s": 107.915,
+   "e": 111.374,
+   "text": "En segundos puede pasar de tibia a cientos de grados."
+  },
+  {
+   "p": 5,
+   "s": 111.672,
+   "e": 113.32,
+   "text": "Por eso no importaba que estuviera apagado."
+  },
+  {
+   "p": 6,
+   "s": 113.973,
+   "e": 116.79,
+   "text": "La investigación encontró dos fallas distintas."
+  },
+  {
+   "p": 6,
+   "s": 116.79,
+   "e": 118.367,
+   "text": "En las primeras baterías,"
+  },
+  {
+   "p": 6,
+   "s": 118.367,
+   "e": 121.634,
+   "text": "la carcasa era demasiado estrecha y apretaba las capas."
+  },
+  {
+   "p": 6,
+   "s": 121.909,
+   "e": 123.064,
+   "text": "En las de reemplazo,"
+  },
+  {
+   "p": 6,
+   "s": 123.064,
+   "e": 125.325,
+   "text": "había pequeñas imperfecciones de soldadura"
+  },
+  {
+   "p": 6,
+   "s": 125.325,
+   "e": 127.284,
+   "text": "que perforaban la lámina separadora."
+  },
+  {
+   "p": 6,
+   "s": 127.683,
+   "e": 129.209,
+   "text": "Un error de milímetros."
+  },
+  {
+   "p": 7,
+   "s": 129.801,
+   "e": 130.79,
+   "text": "La buena noticia:"
+  },
+  {
+   "p": 7,
+   "s": 131.105,
+   "e": 132.937,
+   "text": "tu celular tiene defensas."
+  },
+  {
+   "p": 7,
+   "s": 132.937,
+   "e": 135.905,
+   "text": "Si se calienta demasiado, baja la velocidad,"
+  },
+  {
+   "p": 7,
+   "s": 135.905,
+   "e": 138.242,
+   "text": "reduce el brillo o deja de cargar."
+  },
+  {
+   "p": 7,
+   "s": 138.554,
+   "e": 140.569,
+   "text": "Por eso a veces el juego se pone lento:"
+  },
+  {
+   "p": 7,
+   "s": 140.894,
+   "e": 141.694,
+   "text": "se está cuidando."
+  },
+  {
+   "p": 8,
+   "s": 142.534,
+   "e": 144.166,
+   "text": "Tú también puedes ayudarlo:"
+  },
+  {
+   "p": 8,
+   "s": 144.166,
+   "e": 146.016,
+   "text": "no lo cargues bajo la almohada,"
+  },
+  {
+   "p": 8,
+   "s": 146.016,
+   "e": 148.193,
+   "text": "no lo dejes al sol dentro del auto y,"
+  },
+  {
+   "p": 8,
+   "s": 148.193,
+   "e": 151.512,
+   "text": "si se hincha o se calienta sin usarlo, llévalo a revisión."
+  },
+  {
+   "p": 9,
+   "s": 152.127,
+   "e": 153.513,
+   "text": "Te dejo una pregunta:"
+  },
+  {
+   "p": 9,
+   "s": 153.513,
+   "e": 155.129,
+   "text": "si una lámina más delgada"
+  },
+  {
+   "p": 9,
+   "s": 155.129,
+   "e": 157.9,
+   "text": "que un pelo separa tu batería de un incendio,"
+  },
+  {
+   "p": 9,
+   "s": 158.144,
+   "e": 160.081,
+   "text": "¿por qué crees que casi nunca pasa?"
+  },
+  {
+   "p": 10,
+   "s": 160.652,
+   "e": 162.638,
+   "text": "Ese calor en tu mano no es una falla."
+  },
+  {
+   "p": 10,
+   "s": 162.976,
+   "e": 164.675,
+   "text": "Es energía cambiando de forma."
+  },
+  {
+   "p": 10,
+   "s": 165.18,
+   "e": 167.347,
+   "text": "El problema empieza cuando pierde el control."
+  }
+ ],
+ "para": [
+  [
+   2.624,
+   17.694
+  ],
+  [
+   18.392,
+   26.529
+  ],
+  [
+   27.193,
+   46.008
+  ],
+  [
+   46.818,
+   75.454
+  ],
+  [
+   76.198,
+   99.592
+  ],
+  [
+   100.282,
+   113.32
+  ],
+  [
+   113.973,
+   129.209
+  ],
+  [
+   129.801,
+   141.694
+  ],
+  [
+   142.534,
+   151.512
+  ],
+  [
+   152.127,
+   160.081
+  ],
+  [
+   160.652,
+   167.347
+  ]
+ ],
+ "outro": 169.547,
+ "total": 174.547,
+ "voiceOffset": 2.4,
+ "audio": "m1.wav"
+}

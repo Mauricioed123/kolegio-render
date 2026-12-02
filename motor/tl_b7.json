@@ -1,0 +1,421 @@
+{
+ "code": "b7",
+ "scenes": [
+  {
+   "i": 0,
+   "t0": 2.0,
+   "t1": 21.185
+  },
+  {
+   "i": 1,
+   "t0": 21.185,
+   "t1": 30.894
+  },
+  {
+   "i": 2,
+   "t0": 30.894,
+   "t1": 39.825
+  },
+  {
+   "i": 3,
+   "t0": 39.825,
+   "t1": 53.094
+  },
+  {
+   "i": 4,
+   "t0": 53.094,
+   "t1": 71.063
+  },
+  {
+   "i": 5,
+   "t0": 71.063,
+   "t1": 81.723
+  },
+  {
+   "i": 6,
+   "t0": 81.723,
+   "t1": 104.542
+  },
+  {
+   "i": 7,
+   "t0": 104.542,
+   "t1": 112.188
+  },
+  {
+   "i": 8,
+   "t0": 112.188,
+   "t1": 120.552
+  },
+  {
+   "i": 9,
+   "t0": 120.552,
+   "t1": 125.726
+  }
+ ],
+ "subs": [
+  {
+   "p": 0,
+   "s": 2.4,
+   "e": 3.987,
+   "text": "Septiembre de 2007."
+  },
+  {
+   "p": 0,
+   "s": 4.593,
+   "e": 6.417,
+   "text": "Un cohete despega rumbo al espacio."
+  },
+  {
+   "p": 0,
+   "s": 6.897,
+   "e": 8.919,
+   "text": "A bordo no viajan astronautas,"
+  },
+  {
+   "p": 0,
+   "s": 8.919,
+   "e": 11.186,
+   "text": "sino miles de pasajeros diminutos,"
+  },
+  {
+   "p": 0,
+   "s": 11.409,
+   "e": 13.484,
+   "text": "más pequeños que un grano de sal."
+  },
+  {
+   "p": 0,
+   "s": 13.985,
+   "e": 15.15,
+   "text": "Una vez en órbita,"
+  },
+  {
+   "p": 0,
+   "s": 15.15,
+   "e": 17.922,
+   "text": "una tapa se abre y quedan expuestos al espacio,"
+  },
+  {
+   "p": 0,
+   "s": 18.225,
+   "e": 19.468,
+   "text": "sin traje, sin aire"
+  },
+  {
+   "p": 0,
+   "s": 19.698,
+   "e": 20.566,
+   "text": "y sin protección."
+  },
+  {
+   "p": 1,
+   "s": 21.435,
+   "e": 23.269,
+   "text": "Diez días después vuelven a la Tierra."
+  },
+  {
+   "p": 1,
+   "s": 23.625,
+   "e": 25.819,
+   "text": "Los científicos les ponen una gota de agua…"
+  },
+  {
+   "p": 1,
+   "s": 26.361,
+   "e": 28.51,
+   "text": "y muchos empiezan a moverse otra vez."
+  },
+  {
+   "p": 1,
+   "s": 28.993,
+   "e": 30.764,
+   "text": "Algunos, incluso, tuvieron crías."
+  },
+  {
+   "p": 2,
+   "s": 31.144,
+   "e": 33.259,
+   "text": "¿Quiénes son estos pequeños viajeros?"
+  },
+  {
+   "p": 2,
+   "s": 33.525,
+   "e": 35.205,
+   "text": "Se llaman tardígrados,"
+  },
+  {
+   "p": 2,
+   "s": 35.436,
+   "e": 36.974,
+   "text": "aunque les dicen \"osos de agua\"."
+  },
+  {
+   "p": 2,
+   "s": 37.336,
+   "e": 39.179,
+   "text": "Y quizás viven en el musgo de tu patio."
+  },
+  {
+   "p": 3,
+   "s": 40.075,
+   "e": 41.35,
+   "text": "Míralos con un microscopio:"
+  },
+  {
+   "p": 3,
+   "s": 41.653,
+   "e": 42.868,
+   "text": "tienen un cuerpo gordito,"
+  },
+  {
+   "p": 3,
+   "s": 43.126,
+   "e": 45.942,
+   "text": "ocho patas cortas con garras y caminan lento,"
+  },
+  {
+   "p": 3,
+   "s": 45.942,
+   "e": 47.585,
+   "text": "como un osito de peluche."
+  },
+  {
+   "p": 3,
+   "s": 47.585,
+   "e": 49.228,
+   "text": "Viven en lugares húmedos:"
+  },
+  {
+   "p": 3,
+   "s": 49.518,
+   "e": 52.863,
+   "text": "musgos, líquenes, charcos y hasta en el fondo del mar."
+  },
+  {
+   "p": 4,
+   "s": 53.344,
+   "e": 56.764,
+   "text": "Pero su verdadero superpoder aparece cuando todo se seca."
+  },
+  {
+   "p": 4,
+   "s": 57.179,
+   "e": 59.382,
+   "text": "En vez de morir, el tardígrado se encoge,"
+  },
+  {
+   "p": 4,
+   "s": 59.729,
+   "e": 62.679,
+   "text": "guarda sus patas y se convierte en una bolita seca."
+  },
+  {
+   "p": 4,
+   "s": 63.274,
+   "e": 65.201,
+   "text": "En ese estado casi no gasta energía."
+  },
+  {
+   "p": 4,
+   "s": 65.642,
+   "e": 66.951,
+   "text": "Puede pasar años así,"
+  },
+  {
+   "p": 4,
+   "s": 67.312,
+   "e": 67.804,
+   "text": "esperando."
+  },
+  {
+   "p": 4,
+   "s": 68.324,
+   "e": 70.926,
+   "text": "Y cuando vuelve el agua, se despierta como si nada."
+  },
+  {
+   "p": 5,
+   "s": 71.313,
+   "e": 73.561,
+   "text": "En esa forma resiste cosas increíbles:"
+  },
+  {
+   "p": 5,
+   "s": 73.561,
+   "e": 75.646,
+   "text": "un frío mucho peor que el del polo,"
+  },
+  {
+   "p": 5,
+   "s": 75.954,
+   "e": 78.718,
+   "text": "un calor mayor que el del agua hirviendo por un rato"
+  },
+  {
+   "p": 5,
+   "s": 78.718,
+   "e": 81.381,
+   "text": "y una radiación que sería peligrosa para nosotros."
+  },
+  {
+   "p": 6,
+   "s": 81.973,
+   "e": 82.891,
+   "text": "Ahora, el giro:"
+  },
+  {
+   "p": 6,
+   "s": 83.246,
+   "e": 85.032,
+   "text": "los tardígrados no son nuevos."
+  },
+  {
+   "p": 6,
+   "s": 85.295,
+   "e": 87.901,
+   "text": "Existen desde hace cientos de millones de años,"
+  },
+  {
+   "p": 6,
+   "s": 88.125,
+   "e": 89.55,
+   "text": "mucho antes que los dinosaurios."
+  },
+  {
+   "p": 6,
+   "s": 89.966,
+   "e": 92.411,
+   "text": "Han sobrevivido a cambios enormes en el planeta."
+  },
+  {
+   "p": 6,
+   "s": 92.978,
+   "e": 94.509,
+   "text": "Por eso los científicos los estudian:"
+  },
+  {
+   "p": 6,
+   "s": 94.829,
+   "e": 97.587,
+   "text": "quieren saber cómo protegen su cuerpo cuando se secan."
+  },
+  {
+   "p": 6,
+   "s": 97.816,
+   "e": 99.705,
+   "text": "Esa respuesta podría ayudarnos algún"
+  },
+  {
+   "p": 6,
+   "s": 99.705,
+   "e": 101.787,
+   "text": "día a guardar medicinas sin refrigerador"
+  },
+  {
+   "p": 6,
+   "s": 101.787,
+   "e": 104.159,
+   "text": "o a cuidar a los astronautas en viajes largos."
+  },
+  {
+   "p": 7,
+   "s": 104.792,
+   "e": 105.245,
+   "text": "Y lo mejor:"
+  },
+  {
+   "p": 7,
+   "s": 105.497,
+   "e": 107.608,
+   "text": "no necesitas ir al espacio para encontrarlos."
+  },
+  {
+   "p": 7,
+   "s": 107.925,
+   "e": 110.509,
+   "text": "Con un poco de musgo, agua y una lupa potente,"
+  },
+  {
+   "p": 7,
+   "s": 110.509,
+   "e": 112.143,
+   "text": "puedes buscarlos en tu casa."
+  },
+  {
+   "p": 8,
+   "s": 112.438,
+   "e": 113.254,
+   "text": "Te dejo una pregunta:"
+  },
+  {
+   "p": 8,
+   "s": 113.668,
+   "e": 116.657,
+   "text": "si un animal tan pequeño puede sobrevivir al espacio,"
+  },
+  {
+   "p": 8,
+   "s": 116.657,
+   "e": 118.418,
+   "text": "¿qué otros seres sorprendentes"
+  },
+  {
+   "p": 8,
+   "s": 118.418,
+   "e": 120.233,
+   "text": "estarán escondidos cerca de ti?"
+  },
+  {
+   "p": 9,
+   "s": 120.802,
+   "e": 123.526,
+   "text": "A veces, los más fuertes son los que casi no se ven."
+  }
+ ],
+ "para": [
+  [
+   2.4,
+   20.566
+  ],
+  [
+   21.435,
+   30.764
+  ],
+  [
+   31.144,
+   39.179
+  ],
+  [
+   40.075,
+   52.863
+  ],
+  [
+   53.344,
+   70.926
+  ],
+  [
+   71.313,
+   81.381
+  ],
+  [
+   81.973,
+   104.159
+  ],
+  [
+   104.792,
+   112.143
+  ],
+  [
+   112.438,
+   120.233
+  ],
+  [
+   120.802,
+   123.526
+  ]
+ ],
+ "outro": 125.726,
+ "total": 130.726,
+ "voiceOffset": 2.4,
+ "audio": "b7.wav"
+}

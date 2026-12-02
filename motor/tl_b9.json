@@ -1,0 +1,457 @@
+{
+ "code": "b9",
+ "scenes": [
+  {
+   "i": 0,
+   "t0": 2.0,
+   "t1": 17.29
+  },
+  {
+   "i": 1,
+   "t0": 17.29,
+   "t1": 26.727
+  },
+  {
+   "i": 2,
+   "t0": 26.727,
+   "t1": 40.882
+  },
+  {
+   "i": 3,
+   "t0": 40.882,
+   "t1": 52.259
+  },
+  {
+   "i": 4,
+   "t0": 52.259,
+   "t1": 67.477
+  },
+  {
+   "i": 5,
+   "t0": 67.477,
+   "t1": 86.859
+  },
+  {
+   "i": 6,
+   "t0": 86.859,
+   "t1": 100.767
+  },
+  {
+   "i": 7,
+   "t0": 100.767,
+   "t1": 115.244
+  },
+  {
+   "i": 8,
+   "t0": 115.244,
+   "t1": 121.344
+  },
+  {
+   "i": 9,
+   "t0": 121.344,
+   "t1": 129.489
+  }
+ ],
+ "subs": [
+  {
+   "p": 0,
+   "s": 2.643,
+   "e": 3.22,
+   "text": "Alemania,"
+  },
+  {
+   "p": 0,
+   "s": 3.558,
+   "e": 5.609,
+   "text": "hace más de doscientos años."
+  },
+  {
+   "p": 0,
+   "s": 5.609,
+   "e": 7.793,
+   "text": "En una sala de clases ruidosa,"
+  },
+  {
+   "p": 0,
+   "s": 8.259,
+   "e": 10.757,
+   "text": "el profesor quiere un poco de silencio."
+  },
+  {
+   "p": 0,
+   "s": 10.757,
+   "e": 13.909,
+   "text": "Entonces le da a sus alumnos una tarea larguísima:"
+  },
+  {
+   "p": 0,
+   "s": 14.133,
+   "e": 16.746,
+   "text": "sumar todos los números del uno al cien."
+  },
+  {
+   "p": 1,
+   "s": 17.54,
+   "e": 18.632,
+   "text": "Uno"
+  },
+  {
+   "p": 1,
+   "s": 18.936,
+   "e": 19.513,
+   "text": "más dos,"
+  },
+  {
+   "p": 1,
+   "s": 19.82,
+   "e": 22.613,
+   "text": "más tres, más cuatro… Los niños sacan sus pizarras"
+  },
+  {
+   "p": 1,
+   "s": 22.613,
+   "e": 23.93,
+   "text": "y empiezan a escribir."
+  },
+  {
+   "p": 1,
+   "s": 23.93,
+   "e": 26.407,
+   "text": "Calculan que les tomará casi toda la mañana."
+  },
+  {
+   "p": 2,
+   "s": 26.977,
+   "e": 28.84,
+   "text": "Pero, según cuenta la historia,"
+  },
+  {
+   "p": 2,
+   "s": 28.84,
+   "e": 31.252,
+   "text": "a los pocos minutos un niño de unos nueve"
+  },
+  {
+   "p": 2,
+   "s": 31.252,
+   "e": 33.663,
+   "text": "años deja su pizarra sobre el escritorio."
+  },
+  {
+   "p": 2,
+   "s": 34.24,
+   "e": 38.344,
+   "text": "Tiene un solo número escrito:"
+  },
+  {
+   "p": 2,
+   "s": 38.824,
+   "e": 39.469,
+   "text": "cinco mil cincuenta."
+  },
+  {
+   "p": 2,
+   "s": 39.469,
+   "e": 40.255,
+   "text": "Es la respuesta correcta."
+  },
+  {
+   "p": 3,
+   "s": 41.132,
+   "e": 42.238,
+   "text": "¿Cómo lo hizo tan rápido?"
+  },
+  {
+   "p": 3,
+   "s": 42.882,
+   "e": 45.592,
+   "text": "Ese niño se llamaba Carl Friedrich Gauss,"
+  },
+  {
+   "p": 3,
+   "s": 45.592,
+   "e": 47.933,
+   "text": "y no sumó más rápido que los demás."
+  },
+  {
+   "p": 3,
+   "s": 47.933,
+   "e": 50.089,
+   "text": "Hizo algo mucho más inteligente:"
+  },
+  {
+   "p": 3,
+   "s": 50.522,
+   "e": 51.859,
+   "text": "buscó un patrón."
+  },
+  {
+   "p": 4,
+   "s": 52.509,
+   "e": 53.805,
+   "text": "Mira con atención."
+  },
+  {
+   "p": 4,
+   "s": 53.805,
+   "e": 56.272,
+   "text": "Junta el primer número con el último:"
+  },
+  {
+   "p": 4,
+   "s": 56.503,
+   "e": 58.331,
+   "text": "uno más cien da ciento uno."
+  },
+  {
+   "p": 4,
+   "s": 58.77,
+   "e": 62.173,
+   "text": "Ahora el segundo con el penúltimo:"
+  },
+  {
+   "p": 4,
+   "s": 62.525,
+   "e": 63.773,
+   "text": "dos más noventa y nueve… también ciento uno."
+  },
+  {
+   "p": 4,
+   "s": 64.162,
+   "e": 65.504,
+   "text": "Tres más noventa y ocho:"
+  },
+  {
+   "p": 4,
+   "s": 65.85,
+   "e": 67.398,
+   "text": "ciento uno otra vez."
+  },
+  {
+   "p": 5,
+   "s": 67.727,
+   "e": 69.719,
+   "text": "Todas las parejas suman lo mismo."
+  },
+  {
+   "p": 5,
+   "s": 69.719,
+   "e": 71.158,
+   "text": "¿Y cuántas parejas hay?"
+  },
+  {
+   "p": 5,
+   "s": 71.531,
+   "e": 74.228,
+   "text": "Si tienes cien números y los juntas de a dos,"
+  },
+  {
+   "p": 5,
+   "s": 74.228,
+   "e": 75.802,
+   "text": "tienes cincuenta parejas."
+  },
+  {
+   "p": 5,
+   "s": 76.457,
+   "e": 79.388,
+   "text": "Entonces el problema gigante se vuelve pequeño:"
+  },
+  {
+   "p": 5,
+   "s": 79.388,
+   "e": 81.439,
+   "text": "cincuenta parejas por ciento uno"
+  },
+  {
+   "p": 5,
+   "s": 81.87,
+   "e": 83.653,
+   "text": "da cinco mil cincuenta."
+  },
+  {
+   "p": 5,
+   "s": 84.229,
+   "e": 84.544,
+   "text": "Listo."
+  },
+  {
+   "p": 5,
+   "s": 85.018,
+   "e": 86.445,
+   "text": "Sin sumar uno por uno."
+  },
+  {
+   "p": 6,
+   "s": 87.109,
+   "e": 88.156,
+   "text": "Ahora, el giro:"
+  },
+  {
+   "p": 6,
+   "s": 88.156,
+   "e": 90.249,
+   "text": "este truco funciona con cualquier"
+  },
+  {
+   "p": 6,
+   "s": 90.249,
+   "e": 92.111,
+   "text": "cantidad de números seguidos."
+  },
+  {
+   "p": 6,
+   "s": 92.382,
+   "e": 93.134,
+   "text": "Del uno al diez:"
+  },
+  {
+   "p": 6,
+   "s": 93.467,
+   "e": 94.768,
+   "text": "cinco parejas de once,"
+  },
+  {
+   "p": 6,
+   "s": 95.131,
+   "e": 95.876,
+   "text": "cincuenta y cinco."
+  },
+  {
+   "p": 6,
+   "s": 96.31,
+   "e": 97.343,
+   "text": "Del uno al mil:"
+  },
+  {
+   "p": 6,
+   "s": 97.343,
+   "e": 99.237,
+   "text": "quinientas parejas de mil uno."
+  },
+  {
+   "p": 6,
+   "s": 99.873,
+   "e": 100.317,
+   "text": "Pruébalo tú."
+  },
+  {
+   "p": 7,
+   "s": 101.017,
+   "e": 102.339,
+   "text": "Ese niño se convirtió"
+  },
+  {
+   "p": 7,
+   "s": 102.339,
+   "e": 105.645,
+   "text": "en uno de los matemáticos más importantes de la historia."
+  },
+  {
+   "p": 7,
+   "s": 105.645,
+   "e": 108.289,
+   "text": "Lo llamaron \"el príncipe de las matemáticas\"."
+  },
+  {
+   "p": 7,
+   "s": 108.576,
+   "e": 110.384,
+   "text": "Pero su gran secreto empezó ahí,"
+  },
+  {
+   "p": 7,
+   "s": 110.707,
+   "e": 112.098,
+   "text": "en una sala de clases:"
+  },
+  {
+   "p": 7,
+   "s": 112.098,
+   "e": 113.267,
+   "text": "antes de calcular,"
+  },
+  {
+   "p": 7,
+   "s": 113.644,
+   "e": 114.915,
+   "text": "detenerse a mirar."
+  },
+  {
+   "p": 8,
+   "s": 115.494,
+   "e": 116.804,
+   "text": "Te dejo una pregunta:"
+  },
+  {
+   "p": 8,
+   "s": 116.804,
+   "e": 118.878,
+   "text": "¿qué tarea larga de tu vida podrías"
+  },
+  {
+   "p": 8,
+   "s": 118.878,
+   "e": 121.006,
+   "text": "hacer más corta si buscas un patrón?"
+  },
+  {
+   "p": 9,
+   "s": 121.594,
+   "e": 124.47,
+   "text": "Las matemáticas no son hacer cuentas más rápido."
+  },
+  {
+   "p": 9,
+   "s": 124.47,
+   "e": 127.289,
+   "text": "Son encontrar la forma inteligente de hacerlas."
+  }
+ ],
+ "para": [
+  [
+   2.643,
+   16.746
+  ],
+  [
+   17.54,
+   26.407
+  ],
+  [
+   26.977,
+   40.255
+  ],
+  [
+   41.132,
+   51.859
+  ],
+  [
+   52.509,
+   67.398
+  ],
+  [
+   67.727,
+   86.445
+  ],
+  [
+   87.109,
+   100.317
+  ],
+  [
+   101.017,
+   114.915
+  ],
+  [
+   115.494,
+   121.006
+  ],
+  [
+   121.594,
+   127.289
+  ]
+ ],
+ "outro": 129.489,
+ "total": 134.489,
+ "voiceOffset": 2.4,
+ "audio": "b9.wav"
+}

@@ -1,0 +1,397 @@
+{
+ "code": "b10",
+ "scenes": [
+  {
+   "i": 0,
+   "t0": 2.0,
+   "t1": 23.997
+  },
+  {
+   "i": 1,
+   "t0": 23.997,
+   "t1": 31.619
+  },
+  {
+   "i": 2,
+   "t0": 31.619,
+   "t1": 43.5
+  },
+  {
+   "i": 3,
+   "t0": 43.5,
+   "t1": 58.35
+  },
+  {
+   "i": 4,
+   "t0": 58.35,
+   "t1": 74.407
+  },
+  {
+   "i": 5,
+   "t0": 74.407,
+   "t1": 88.367
+  },
+  {
+   "i": 6,
+   "t0": 88.367,
+   "t1": 100.411
+  },
+  {
+   "i": 7,
+   "t0": 100.411,
+   "t1": 110.439
+  },
+  {
+   "i": 8,
+   "t0": 110.439,
+   "t1": 118.004
+  },
+  {
+   "i": 9,
+   "t0": 118.004,
+   "t1": 123.733
+  }
+ ],
+ "subs": [
+  {
+   "p": 0,
+   "s": 2.4,
+   "e": 5.763,
+   "text": "En el norte de Chile, en los salares de la cordillera,"
+  },
+  {
+   "p": 0,
+   "s": 6.032,
+   "e": 9.885,
+   "text": "el agua es tan salada que casi nada puede vivir en ella."
+  },
+  {
+   "p": 0,
+   "s": 10.419,
+   "e": 11.915,
+   "text": "El viento es frío,"
+  },
+  {
+   "p": 0,
+   "s": 11.915,
+   "e": 15.478,
+   "text": "el sol quema y el suelo parece de otro planeta."
+  },
+  {
+   "p": 0,
+   "s": 16.187,
+   "e": 17.447,
+   "text": "Y, sin embargo,"
+  },
+  {
+   "p": 0,
+   "s": 17.447,
+   "e": 21.646,
+   "text": "en medio de ese paisaje aparecen cientos de aves rosadas,"
+  },
+  {
+   "p": 0,
+   "s": 21.646,
+   "e": 23.605,
+   "text": "paradas en una sola pata."
+  },
+  {
+   "p": 1,
+   "s": 24.247,
+   "e": 25.234,
+   "text": "Son flamencos."
+  },
+  {
+   "p": 1,
+   "s": 25.545,
+   "e": 27.888,
+   "text": "En Chile viven tres tipos distintos,"
+  },
+  {
+   "p": 1,
+   "s": 27.888,
+   "e": 31.312,
+   "text": "y muchos de ellos pasan parte del año en el altiplano."
+  },
+  {
+   "p": 2,
+   "s": 31.869,
+   "e": 33.573,
+   "text": "Pero aquí viene el misterio:"
+  },
+  {
+   "p": 2,
+   "s": 33.977,
+   "e": 35.19,
+   "text": "cuando un flamenco nace,"
+  },
+  {
+   "p": 2,
+   "s": 35.526,
+   "e": 36.714,
+   "text": "no es rosado."
+  },
+  {
+   "p": 2,
+   "s": 36.964,
+   "e": 39.547,
+   "text": "Es gris o blanco, cubierto de plumón."
+  },
+  {
+   "p": 2,
+   "s": 40.11,
+   "e": 42.17,
+   "text": "¿De dónde sale, entonces, ese color"
+  },
+  {
+   "p": 2,
+   "s": 42.424,
+   "e": 43.219,
+   "text": "tan llamativo?"
+  },
+  {
+   "p": 3,
+   "s": 43.75,
+   "e": 46.028,
+   "text": "La respuesta está en lo que comen."
+  },
+  {
+   "p": 3,
+   "s": 46.274,
+   "e": 49.274,
+   "text": "Los flamencos meten la cabeza al agua al revés"
+  },
+  {
+   "p": 3,
+   "s": 49.274,
+   "e": 51.05,
+   "text": "y la usan como un colador."
+  },
+  {
+   "p": 3,
+   "s": 51.554,
+   "e": 55.456,
+   "text": "Con su pico atrapan algas diminutas y pequeños crustáceos,"
+  },
+  {
+   "p": 3,
+   "s": 55.456,
+   "e": 58.079,
+   "text": "parecidos a camarones muy chiquititos."
+  },
+  {
+   "p": 4,
+   "s": 58.6,
+   "e": 62.392,
+   "text": "Esos alimentos tienen unos pigmentos llamados carotenoides."
+  },
+  {
+   "p": 4,
+   "s": 62.71,
+   "e": 63.558,
+   "text": "Son los mismos"
+  },
+  {
+   "p": 4,
+   "s": 63.558,
+   "e": 66.052,
+   "text": "que le dan su color a la zanahoria o al tomate."
+  },
+  {
+   "p": 4,
+   "s": 66.411,
+   "e": 68.212,
+   "text": "Cuando el flamenco los come,"
+  },
+  {
+   "p": 4,
+   "s": 68.212,
+   "e": 70.419,
+   "text": "su cuerpo los guarda en las plumas,"
+  },
+  {
+   "p": 4,
+   "s": 70.419,
+   "e": 72.917,
+   "text": "en la piel y en las patas. Y poco a poco"
+  },
+  {
+   "p": 4,
+   "s": 73.16,
+   "e": 74.052,
+   "text": "se vuelve rosado."
+  },
+  {
+   "p": 5,
+   "s": 74.657,
+   "e": 75.873,
+   "text": "Ahora, el giro:"
+  },
+  {
+   "p": 5,
+   "s": 76.106,
+   "e": 78.727,
+   "text": "si un flamenco deja de comer esos alimentos,"
+  },
+  {
+   "p": 5,
+   "s": 78.727,
+   "e": 80.232,
+   "text": "su color se va apagando."
+  },
+  {
+   "p": 5,
+   "s": 80.739,
+   "e": 82.539,
+   "text": "Por eso, en algunos zoológicos,"
+  },
+  {
+   "p": 5,
+   "s": 82.539,
+   "e": 85.027,
+   "text": "les dan comida especial con estos pigmentos."
+  },
+  {
+   "p": 5,
+   "s": 85.37,
+   "e": 85.919,
+   "text": "Sin ella,"
+  },
+  {
+   "p": 5,
+   "s": 86.154,
+   "e": 88.242,
+   "text": "sus plumas nuevas saldrían pálidas."
+  },
+  {
+   "p": 6,
+   "s": 88.617,
+   "e": 91.267,
+   "text": "Y el color no es solo para verse bonito."
+  },
+  {
+   "p": 6,
+   "s": 91.525,
+   "e": 93.439,
+   "text": "Un flamenco muy rosado muestra"
+  },
+  {
+   "p": 6,
+   "s": 93.439,
+   "e": 95.47,
+   "text": "que está sano y bien alimentado."
+  },
+  {
+   "p": 6,
+   "s": 95.785,
+   "e": 97.045,
+   "text": "Para otros flamencos,"
+  },
+  {
+   "p": 6,
+   "s": 97.045,
+   "e": 100.091,
+   "text": "eso es una señal importante a la hora de formar pareja."
+  },
+  {
+   "p": 7,
+   "s": 100.661,
+   "e": 101.908,
+   "text": "¿Y lo de pararse en una pata?"
+  },
+  {
+   "p": 7,
+   "s": 102.164,
+   "e": 103.875,
+   "text": "Los científicos descubrieron"
+  },
+  {
+   "p": 7,
+   "s": 103.875,
+   "e": 106.964,
+   "text": "que su cuerpo se equilibra casi solo en esa posición,"
+  },
+  {
+   "p": 7,
+   "s": 106.964,
+   "e": 108.509,
+   "text": "sin gastar mucha energía."
+  },
+  {
+   "p": 7,
+   "s": 108.976,
+   "e": 110.085,
+   "text": "Es su forma de descansar."
+  },
+  {
+   "p": 8,
+   "s": 110.689,
+   "e": 111.975,
+   "text": "Te dejo una pregunta:"
+  },
+  {
+   "p": 8,
+   "s": 112.207,
+   "e": 114.699,
+   "text": "si lo que come un flamenco cambia su color,"
+  },
+  {
+   "p": 8,
+   "s": 115.009,
+   "e": 117.691,
+   "text": "¿qué cosas de tu cuerpo dependen de lo que comes tú?"
+  },
+  {
+   "p": 9,
+   "s": 118.254,
+   "e": 121.533,
+   "text": "En la naturaleza, hasta un color puede contar una historia."
+  }
+ ],
+ "para": [
+  [
+   2.4,
+   23.605
+  ],
+  [
+   24.247,
+   31.312
+  ],
+  [
+   31.869,
+   43.219
+  ],
+  [
+   43.75,
+   58.079
+  ],
+  [
+   58.6,
+   74.052
+  ],
+  [
+   74.657,
+   88.242
+  ],
+  [
+   88.617,
+   100.091
+  ],
+  [
+   100.661,
+   110.085
+  ],
+  [
+   110.689,
+   117.691
+  ],
+  [
+   118.254,
+   121.533
+  ]
+ ],
+ "outro": 123.733,
+ "total": 128.733,
+ "voiceOffset": 2.4,
+ "audio": "b10.wav"
+}

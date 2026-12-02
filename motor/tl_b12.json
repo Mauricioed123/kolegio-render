@@ -1,0 +1,379 @@
+{
+ "code": "b12",
+ "scenes": [
+  {
+   "i": 0,
+   "t0": 2.0,
+   "t1": 12.117
+  },
+  {
+   "i": 1,
+   "t0": 12.117,
+   "t1": 26.343
+  },
+  {
+   "i": 2,
+   "t0": 26.343,
+   "t1": 32.551
+  },
+  {
+   "i": 3,
+   "t0": 32.551,
+   "t1": 44.697
+  },
+  {
+   "i": 4,
+   "t0": 44.697,
+   "t1": 63.427
+  },
+  {
+   "i": 5,
+   "t0": 63.427,
+   "t1": 74.834
+  },
+  {
+   "i": 6,
+   "t0": 74.834,
+   "t1": 91.506
+  },
+  {
+   "i": 7,
+   "t0": 91.506,
+   "t1": 102.514
+  },
+  {
+   "i": 8,
+   "t0": 102.514,
+   "t1": 110.096
+  },
+  {
+   "i": 9,
+   "t0": 110.096,
+   "t1": 115.943
+  }
+ ],
+ "subs": [
+  {
+   "p": 0,
+   "s": 2.4,
+   "e": 3.894,
+   "text": "Hay un lugar en la Tierra"
+  },
+  {
+   "p": 0,
+   "s": 3.894,
+   "e": 7.203,
+   "text": "donde la NASA prueba sus robots antes de mandarlos a Marte."
+  },
+  {
+   "p": 0,
+   "s": 7.203,
+   "e": 8.645,
+   "text": "No está en otro planeta."
+  },
+  {
+   "p": 0,
+   "s": 9.064,
+   "e": 9.748,
+   "text": "Está en Chile."
+  },
+  {
+   "p": 0,
+   "s": 10.233,
+   "e": 12.084,
+   "text": "Es el desierto de Atacama."
+  },
+  {
+   "p": 1,
+   "s": 12.367,
+   "e": 13.471,
+   "text": "Su suelo rojizo,"
+  },
+  {
+   "p": 1,
+   "s": 13.471,
+   "e": 15.389,
+   "text": "seco y casi sin vida se parece"
+  },
+  {
+   "p": 1,
+   "s": 15.389,
+   "e": 17.307,
+   "text": "tanto a la superficie de Marte"
+  },
+  {
+   "p": 1,
+   "s": 17.307,
+   "e": 20.097,
+   "text": "que los científicos lo usan como laboratorio."
+  },
+  {
+   "p": 1,
+   "s": 20.097,
+   "e": 21.433,
+   "text": "Y en algunas partes,"
+  },
+  {
+   "p": 1,
+   "s": 21.433,
+   "e": 23.99,
+   "text": "las estaciones del tiempo han pasado años"
+  },
+  {
+   "p": 1,
+   "s": 23.99,
+   "e": 26.257,
+   "text": "sin registrar ni una gota de lluvia."
+  },
+  {
+   "p": 2,
+   "s": 26.593,
+   "e": 29.928,
+   "text": "¿Por qué llueve tan poco justo ahí, al lado del mar?"
+  },
+  {
+   "p": 2,
+   "s": 30.497,
+   "e": 32.144,
+   "text": "Para entenderlo, hay que mirar el mapa."
+  },
+  {
+   "p": 3,
+   "s": 32.801,
+   "e": 35.783,
+   "text": "Al este del desierto está la cordillera de los Andes."
+  },
+  {
+   "p": 3,
+   "s": 35.783,
+   "e": 38.285,
+   "text": "Es como un muro gigante que atrapa las nubes"
+  },
+  {
+   "p": 3,
+   "s": 38.285,
+   "e": 40.841,
+   "text": "que vienen desde el otro lado del continente."
+  },
+  {
+   "p": 3,
+   "s": 41.089,
+   "e": 44.498,
+   "text": "Cuando el aire logra cruzar, ya perdió casi toda su humedad."
+  },
+  {
+   "p": 4,
+   "s": 44.947,
+   "e": 46.788,
+   "text": "Al oeste está el océano Pacífico."
+  },
+  {
+   "p": 4,
+   "s": 47.213,
+   "e": 50.506,
+   "text": "Pero frente a Chile corre una corriente de agua muy fría,"
+  },
+  {
+   "p": 4,
+   "s": 50.506,
+   "e": 52.043,
+   "text": "la corriente de Humboldt."
+  },
+  {
+   "p": 4,
+   "s": 52.043,
+   "e": 54.293,
+   "text": "El agua fría enfría el aire de arriba,"
+  },
+  {
+   "p": 4,
+   "s": 54.293,
+   "e": 56.488,
+   "text": "y ese aire frío no sube lo suficiente"
+  },
+  {
+   "p": 4,
+   "s": 56.488,
+   "e": 58.19,
+   "text": "para formar nubes de lluvia."
+  },
+  {
+   "p": 4,
+   "s": 58.51,
+   "e": 60.065,
+   "text": "Por eso, en vez de lluvia,"
+  },
+  {
+   "p": 4,
+   "s": 60.065,
+   "e": 63.389,
+   "text": "aparece una neblina baja que en el norte llaman camanchaca."
+  },
+  {
+   "p": 5,
+   "s": 63.677,
+   "e": 66.675,
+   "text": "Y los habitantes del norte aprendieron a aprovecharla:"
+  },
+  {
+   "p": 5,
+   "s": 67.025,
+   "e": 70.381,
+   "text": "ponen grandes mallas que atrapan las gotitas de la neblina."
+  },
+  {
+   "p": 5,
+   "s": 70.61,
+   "e": 72.675,
+   "text": "Así juntan agua en pleno desierto."
+  },
+  {
+   "p": 5,
+   "s": 72.913,
+   "e": 74.671,
+   "text": "Se llaman atrapanieblas."
+  },
+  {
+   "p": 6,
+   "s": 75.084,
+   "e": 76.127,
+   "text": "Ahora, el giro:"
+  },
+  {
+   "p": 6,
+   "s": 76.435,
+   "e": 79.712,
+   "text": "cuando por fin llueve en Atacama, ocurre algo mágico."
+  },
+  {
+   "p": 6,
+   "s": 79.712,
+   "e": 81.935,
+   "text": "Semillas que esperaron años bajo la"
+  },
+  {
+   "p": 6,
+   "s": 81.935,
+   "e": 84.1,
+   "text": "tierra despiertan al mismo tiempo,"
+  },
+  {
+   "p": 6,
+   "s": 84.1,
+   "e": 86.85,
+   "text": "y el desierto se cubre de flores de colores."
+  },
+  {
+   "p": 6,
+   "s": 87.225,
+   "e": 88.675,
+   "text": "Es el desierto florido,"
+  },
+  {
+   "p": 6,
+   "s": 88.675,
+   "e": 91.296,
+   "text": "uno de los espectáculos más bellos de Chile."
+  },
+  {
+   "p": 7,
+   "s": 91.756,
+   "e": 94.923,
+   "text": "Y su cielo tan seco y despejado tiene otro regalo:"
+  },
+  {
+   "p": 7,
+   "s": 94.923,
+   "e": 98.508,
+   "text": "es uno de los mejores del mundo para mirar las estrellas."
+  },
+  {
+   "p": 7,
+   "s": 98.731,
+   "e": 100.399,
+   "text": "Por eso allí están algunos de los"
+  },
+  {
+   "p": 7,
+   "s": 100.399,
+   "e": 102.206,
+   "text": "telescopios más grandes del planeta."
+  },
+  {
+   "p": 8,
+   "s": 102.764,
+   "e": 104.074,
+   "text": "Te dejo una pregunta:"
+  },
+  {
+   "p": 8,
+   "s": 104.474,
+   "e": 107.619,
+   "text": "si en el lugar más seco del mundo hay vida esperando,"
+  },
+  {
+   "p": 8,
+   "s": 107.919,
+   "e": 109.771,
+   "text": "¿dónde más podría haber vida escondida?"
+  },
+  {
+   "p": 9,
+   "s": 110.346,
+   "e": 111.905,
+   "text": "El desierto parece vacío."
+  },
+  {
+   "p": 9,
+   "s": 112.244,
+   "e": 113.743,
+   "text": "Pero solo está esperando."
+  }
+ ],
+ "para": [
+  [
+   2.4,
+   12.084
+  ],
+  [
+   12.367,
+   26.257
+  ],
+  [
+   26.593,
+   32.144
+  ],
+  [
+   32.801,
+   44.498
+  ],
+  [
+   44.947,
+   63.389
+  ],
+  [
+   63.677,
+   74.671
+  ],
+  [
+   75.084,
+   91.296
+  ],
+  [
+   91.756,
+   102.206
+  ],
+  [
+   102.764,
+   109.771
+  ],
+  [
+   110.346,
+   113.743
+  ]
+ ],
+ "outro": 115.943,
+ "total": 120.943,
+ "voiceOffset": 2.4,
+ "audio": "b12.wav"
+}

@@ -1,0 +1,511 @@
+{
+ "code": "m5",
+ "scenes": [
+  {
+   "i": 0,
+   "t0": 2.0,
+   "t1": 24.248
+  },
+  {
+   "i": 1,
+   "t0": 24.248,
+   "t1": 43.26
+  },
+  {
+   "i": 2,
+   "t0": 43.26,
+   "t1": 57.095
+  },
+  {
+   "i": 3,
+   "t0": 57.095,
+   "t1": 77.419
+  },
+  {
+   "i": 4,
+   "t0": 77.419,
+   "t1": 93.061
+  },
+  {
+   "i": 5,
+   "t0": 93.061,
+   "t1": 113.832
+  },
+  {
+   "i": 6,
+   "t0": 113.832,
+   "t1": 136.703
+  },
+  {
+   "i": 7,
+   "t0": 136.703,
+   "t1": 144.075
+  },
+  {
+   "i": 8,
+   "t0": 144.075,
+   "t1": 151.774
+  },
+  {
+   "i": 9,
+   "t0": 151.774,
+   "t1": 162.243
+  }
+ ],
+ "subs": [
+  {
+   "p": 0,
+   "s": 2.4,
+   "e": 5.847,
+   "text": "Martes 25 de febrero de 2025,"
+  },
+  {
+   "p": 0,
+   "s": 6.16,
+   "e": 7.687,
+   "text": "tres y cuarto de la tarde."
+  },
+  {
+   "p": 0,
+   "s": 8.085,
+   "e": 11.561,
+   "text": "En casi todo Chile, desde Arica hasta Los Lagos,"
+  },
+  {
+   "p": 0,
+   "s": 11.561,
+   "e": 13.947,
+   "text": "la luz se corta al mismo tiempo."
+  },
+  {
+   "p": 0,
+   "s": 14.258,
+   "e": 15.723,
+   "text": "Se apagan los semáforos."
+  },
+  {
+   "p": 0,
+   "s": 15.723,
+   "e": 17.784,
+   "text": "El metro se detiene en los túneles."
+  },
+  {
+   "p": 0,
+   "s": 17.784,
+   "e": 19.519,
+   "text": "Más de diecinueve millones de"
+  },
+  {
+   "p": 0,
+   "s": 19.519,
+   "e": 21.472,
+   "text": "personas quedan sin electricidad,"
+  },
+  {
+   "p": 0,
+   "s": 21.472,
+   "e": 23.696,
+   "text": "y esa noche se decreta toque de queda."
+  },
+  {
+   "p": 1,
+   "s": 24.498,
+   "e": 26.535,
+   "text": "Lo más increíble vino después."
+  },
+  {
+   "p": 1,
+   "s": 26.765,
+   "e": 27.728,
+   "text": "Al investigar,"
+  },
+  {
+   "p": 1,
+   "s": 27.728,
+   "e": 30.558,
+   "text": "se descubrió que en la línea donde partió todo,"
+  },
+  {
+   "p": 1,
+   "s": 30.558,
+   "e": 33.615,
+   "text": "entre Vallenar y Coquimbo, no había una falla real."
+  },
+  {
+   "p": 1,
+   "s": 33.95,
+   "e": 36.801,
+   "text": "Un sistema de protección se activó cuando no debía,"
+  },
+  {
+   "p": 1,
+   "s": 36.801,
+   "e": 38.12,
+   "text": "durante unos trabajos."
+  },
+  {
+   "p": 1,
+   "s": 38.432,
+   "e": 41.396,
+   "text": "Un solo error, y un país entero a oscuras."
+  },
+  {
+   "p": 1,
+   "s": 41.758,
+   "e": 42.78,
+   "text": "¿Cómo es posible?"
+  },
+  {
+   "p": 2,
+   "s": 43.51,
+   "e": 46.543,
+   "text": "Para entenderlo, hay que olvidar una idea muy común:"
+  },
+  {
+   "p": 2,
+   "s": 46.543,
+   "e": 49.134,
+   "text": "que la electricidad se guarda en algún lado,"
+  },
+  {
+   "p": 2,
+   "s": 49.134,
+   "e": 51.395,
+   "text": "como el agua en un estanque. En la red"
+  },
+  {
+   "p": 2,
+   "s": 51.616,
+   "e": 52.911,
+   "text": "casi no hay estanque."
+  },
+  {
+   "p": 2,
+   "s": 52.911,
+   "e": 54.477,
+   "text": "La electricidad se produce"
+  },
+  {
+   "p": 2,
+   "s": 54.477,
+   "e": 56.582,
+   "text": "en el mismo instante en que la usas."
+  },
+  {
+   "p": 3,
+   "s": 57.345,
+   "e": 58.576,
+   "text": "Piensa en su viaje."
+  },
+  {
+   "p": 3,
+   "s": 58.84,
+   "e": 60.368,
+   "text": "En una central, el agua,"
+  },
+  {
+   "p": 3,
+   "s": 60.368,
+   "e": 63.14,
+   "text": "el viento o el vapor hacen girar un generador;"
+  },
+  {
+   "p": 3,
+   "s": 63.14,
+   "e": 66.252,
+   "text": "los paneles solares transforman la luz directamente."
+  },
+  {
+   "p": 3,
+   "s": 66.552,
+   "e": 68.594,
+   "text": "Después, la energía viaja cientos de"
+  },
+  {
+   "p": 3,
+   "s": 68.594,
+   "e": 70.95,
+   "text": "kilómetros por las torres de alta tensión,"
+  },
+  {
+   "p": 3,
+   "s": 70.95,
+   "e": 72.311,
+   "text": "a quinientos mil volts."
+  },
+  {
+   "p": 3,
+   "s": 72.882,
+   "e": 73.83,
+   "text": "Cerca de tu casa,"
+  },
+  {
+   "p": 3,
+   "s": 73.83,
+   "e": 75.346,
+   "text": "los transformadores bajan ese"
+  },
+  {
+   "p": 3,
+   "s": 75.346,
+   "e": 77.053,
+   "text": "voltaje hasta el de tus enchufes."
+  },
+  {
+   "p": 4,
+   "s": 77.669,
+   "e": 78.997,
+   "text": "Y aquí está el secreto:"
+  },
+  {
+   "p": 4,
+   "s": 79.263,
+   "e": 80.257,
+   "text": "en cada segundo,"
+  },
+  {
+   "p": 4,
+   "s": 80.257,
+   "e": 81.199,
+   "text": "la electricidad"
+  },
+  {
+   "p": 4,
+   "s": 81.199,
+   "e": 83.972,
+   "text": "que se produce debe ser igual a la que se consume."
+  },
+  {
+   "p": 4,
+   "s": 83.972,
+   "e": 86.588,
+   "text": "Es como una balanza que nunca puede inclinarse."
+  },
+  {
+   "p": 4,
+   "s": 86.588,
+   "e": 88.419,
+   "text": "Si a la hora de la once millones"
+  },
+  {
+   "p": 4,
+   "s": 88.419,
+   "e": 90.355,
+   "text": "de personas encienden el hervidor,"
+  },
+  {
+   "p": 4,
+   "s": 90.355,
+   "e": 92.709,
+   "text": "las centrales deben responder al instante."
+  },
+  {
+   "p": 5,
+   "s": 93.311,
+   "e": 94.305,
+   "text": "Ese día, la línea"
+  },
+  {
+   "p": 5,
+   "s": 94.305,
+   "e": 96.889,
+   "text": "que se desconectó llevaba energía desde el norte,"
+  },
+  {
+   "p": 5,
+   "s": 96.889,
+   "e": 99.125,
+   "text": "donde está gran parte de la energía solar,"
+  },
+  {
+   "p": 5,
+   "s": 99.125,
+   "e": 100.517,
+   "text": "hacia el centro y el sur."
+  },
+  {
+   "p": 5,
+   "s": 100.807,
+   "e": 103.278,
+   "text": "De golpe, esa energía dejó de llegar."
+  },
+  {
+   "p": 5,
+   "s": 103.547,
+   "e": 104.833,
+   "text": "La balanza se inclinó,"
+  },
+  {
+   "p": 5,
+   "s": 104.833,
+   "e": 107.046,
+   "text": "y las protecciones del resto del sistema"
+  },
+  {
+   "p": 5,
+   "s": 107.046,
+   "e": 109.412,
+   "text": "empezaron a desconectar centrales y líneas,"
+  },
+  {
+   "p": 5,
+   "s": 109.412,
+   "e": 111.47,
+   "text": "una tras otra, como fichas de dominó."
+  },
+  {
+   "p": 5,
+   "s": 111.47,
+   "e": 113.477,
+   "text": "Es su forma de evitar daños mayores."
+  },
+  {
+   "p": 6,
+   "s": 114.082,
+   "e": 117.198,
+   "text": "Volver a encender un país tampoco es apretar un botón."
+  },
+  {
+   "p": 6,
+   "s": 117.198,
+   "e": 120.204,
+   "text": "Muchas centrales necesitan electricidad para partir,"
+  },
+  {
+   "p": 6,
+   "s": 120.498,
+   "e": 121.996,
+   "text": "como un auto necesita batería."
+  },
+  {
+   "p": 6,
+   "s": 122.558,
+   "e": 126.171,
+   "text": "Por eso se usan centrales capaces de arrancar solas,"
+  },
+  {
+   "p": 6,
+   "s": 126.171,
+   "e": 129.193,
+   "text": "y desde ahí la red se reconecta por partes,"
+  },
+  {
+   "p": 6,
+   "s": 129.193,
+   "e": 132.084,
+   "text": "con cuidado, para no provocar otro corte."
+  },
+  {
+   "p": 6,
+   "s": 132.437,
+   "e": 136.097,
+   "text": "Para muchos, la luz volvió recién en la noche o al día siguiente."
+  },
+  {
+   "p": 7,
+   "s": 136.953,
+   "e": 139.049,
+   "text": "El futuro está en guardar energía:"
+  },
+  {
+   "p": 7,
+   "s": 139.049,
+   "e": 142.108,
+   "text": "grandes baterías que acumulan la luz del sol de día"
+  },
+  {
+   "p": 7,
+   "s": 142.108,
+   "e": 143.581,
+   "text": "y la entregan de noche."
+  },
+  {
+   "p": 8,
+   "s": 144.325,
+   "e": 145.845,
+   "text": "Te dejo una pregunta:"
+  },
+  {
+   "p": 8,
+   "s": 145.845,
+   "e": 148.442,
+   "text": "si un solo error puede apagar un país,"
+  },
+  {
+   "p": 8,
+   "s": 148.685,
+   "e": 151.295,
+   "text": "¿cómo diseñarías tú una red más segura?"
+  },
+  {
+   "p": 9,
+   "s": 152.024,
+   "e": 153.984,
+   "text": "Cada vez que enciendes la luz,"
+  },
+  {
+   "p": 9,
+   "s": 153.984,
+   "e": 156.479,
+   "text": "una red de miles de kilómetros responde"
+  },
+  {
+   "p": 9,
+   "s": 156.479,
+   "e": 157.905,
+   "text": "en ese mismo segundo."
+  },
+  {
+   "p": 9,
+   "s": 157.905,
+   "e": 160.043,
+   "text": "Y casi siempre, sin que lo notes."
+  }
+ ],
+ "para": [
+  [
+   2.4,
+   23.695
+  ],
+  [
+   24.498,
+   42.78
+  ],
+  [
+   43.51,
+   56.582
+  ],
+  [
+   57.345,
+   77.053
+  ],
+  [
+   77.669,
+   92.71
+  ],
+  [
+   93.311,
+   113.477
+  ],
+  [
+   114.082,
+   136.097
+  ],
+  [
+   136.953,
+   143.581
+  ],
+  [
+   144.325,
+   151.295
+  ],
+  [
+   152.024,
+   160.043
+  ]
+ ],
+ "outro": 162.243,
+ "total": 167.243,
+ "voiceOffset": 2.4,
+ "audio": "m5.wav"
+}

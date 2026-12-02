@@ -1,0 +1,14 @@
+node_modules/
+motor/node_modules/
+__pycache__/
+*.pyc
+motor/st_*.jpg
+motor/*_final.mp4
+motor/*_p??.mp4
+motor/*.log
+motor/qc_*/
+motor/music_*.wav
+motor/sfx_*.wav
+motor/voice_*.wav
+motor/mat_*/
+.DS_Store

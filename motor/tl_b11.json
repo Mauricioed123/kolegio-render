@@ -1,0 +1,364 @@
+{
+ "code": "b11",
+ "scenes": [
+  {
+   "i": 0,
+   "t0": 2.0,
+   "t1": 19.615
+  },
+  {
+   "i": 1,
+   "t0": 19.615,
+   "t1": 25.902
+  },
+  {
+   "i": 2,
+   "t0": 25.902,
+   "t1": 38.253
+  },
+  {
+   "i": 3,
+   "t0": 38.253,
+   "t1": 53.283
+  },
+  {
+   "i": 4,
+   "t0": 53.283,
+   "t1": 59.009
+  },
+  {
+   "i": 5,
+   "t0": 59.009,
+   "t1": 88.703
+  },
+  {
+   "i": 6,
+   "t0": 88.703,
+   "t1": 106.172
+  },
+  {
+   "i": 7,
+   "t0": 106.172,
+   "t1": 113.394
+  },
+  {
+   "i": 8,
+   "t0": 113.394,
+   "t1": 119.63
+  }
+ ],
+ "subs": [
+  {
+   "p": 0,
+   "s": 2.4,
+   "e": 4.822,
+   "text": "Suiza, 1941."
+  },
+  {
+   "p": 0,
+   "s": 5.234,
+   "e": 7.525,
+   "text": "Un ingeniero llamado George de Mestral"
+  },
+  {
+   "p": 0,
+   "s": 7.525,
+   "e": 10.094,
+   "text": "vuelve de pasear por el campo con su perro."
+  },
+  {
+   "p": 0,
+   "s": 10.632,
+   "e": 12.535,
+   "text": "Al llegar, nota que su pantalón"
+  },
+  {
+   "p": 0,
+   "s": 12.535,
+   "e": 14.606,
+   "text": "y el pelaje del perro están llenos"
+  },
+  {
+   "p": 0,
+   "s": 14.606,
+   "e": 16.453,
+   "text": "de pequeñas bolitas espinosas,"
+  },
+  {
+   "p": 0,
+   "s": 16.764,
+   "e": 19.289,
+   "text": "unas semillas de plantas que se pegan a todo."
+  },
+  {
+   "p": 1,
+   "s": 19.865,
+   "e": 22.1,
+   "text": "Molesto, empieza a sacarlas una por una."
+  },
+  {
+   "p": 1,
+   "s": 22.448,
+   "e": 24.221,
+   "text": "Pero entonces se hace una pregunta:"
+  },
+  {
+   "p": 1,
+   "s": 24.783,
+   "e": 25.862,
+   "text": "¿por qué se pegan tan bien?"
+  },
+  {
+   "p": 2,
+   "s": 26.152,
+   "e": 26.81,
+   "text": "Pone una bajo"
+  },
+  {
+   "p": 2,
+   "s": 27.543,
+   "e": 30.291,
+   "text": "el microscopio y descubre el secreto:"
+  },
+  {
+   "p": 2,
+   "s": 30.796,
+   "e": 34.118,
+   "text": "la semilla está cubierta de cientos de ganchitos diminutos."
+  },
+  {
+   "p": 2,
+   "s": 34.396,
+   "e": 37.762,
+   "text": "Cuando tocan una tela o un pelo, se enganchan como anzuelos."
+  },
+  {
+   "p": 3,
+   "s": 38.503,
+   "e": 41.609,
+   "text": "Pasó años probando materiales hasta lograr copiarlo."
+  },
+  {
+   "p": 3,
+   "s": 42.092,
+   "e": 43.367,
+   "text": "Una cinta con ganchitos"
+  },
+  {
+   "p": 3,
+   "s": 43.367,
+   "e": 45.966,
+   "text": "y otra con pequeños rulos que se agarran entre sí."
+  },
+  {
+   "p": 3,
+   "s": 46.505,
+   "e": 47.826,
+   "text": "Así nació el velcro,"
+  },
+  {
+   "p": 3,
+   "s": 48.276,
+   "e": 50.102,
+   "text": "el mismo que tienen tus zapatillas,"
+  },
+  {
+   "p": 3,
+   "s": 50.102,
+   "e": 52.602,
+   "text": "tu mochila y hasta los trajes de los astronautas."
+  },
+  {
+   "p": 4,
+   "s": 53.533,
+   "e": 55.368,
+   "text": "A esto se le llama biomimética:"
+  },
+  {
+   "p": 4,
+   "s": 55.768,
+   "e": 58.577,
+   "text": "copiar ideas de la naturaleza para resolver problemas."
+  },
+  {
+   "p": 5,
+   "s": 59.259,
+   "e": 60.476,
+   "text": "Y hay más ejemplos."
+  },
+  {
+   "p": 5,
+   "s": 60.476,
+   "e": 63.133,
+   "text": "En Japón, los trenes bala tenían un problema:"
+  },
+  {
+   "p": 5,
+   "s": 63.482,
+   "e": 66.243,
+   "text": "al entrar rápido a un túnel empujaban el aire y,"
+  },
+  {
+   "p": 5,
+   "s": 66.243,
+   "e": 69.546,
+   "text": "al salir, hacían un estruendo que molestaba a los vecinos."
+  },
+  {
+   "p": 5,
+   "s": 70.093,
+   "e": 72.081,
+   "text": "Un ingeniero que observaba aves,"
+  },
+  {
+   "p": 5,
+   "s": 72.081,
+   "e": 74.75,
+   "text": "Eiji Nakatsu, se acordó del martín pescador,"
+  },
+  {
+   "p": 5,
+   "s": 75.219,
+   "e": 78.115,
+   "text": "un pájaro que se lanza al agua casi sin salpicar."
+  },
+  {
+   "p": 5,
+   "s": 78.476,
+   "e": 80.344,
+   "text": "Su pico es largo y afilado."
+  },
+  {
+   "p": 5,
+   "s": 80.836,
+   "e": 83.292,
+   "text": "Así que le dieron al tren una nariz con esa forma."
+  },
+  {
+   "p": 5,
+   "s": 83.744,
+   "e": 84.762,
+   "text": "El ruido bajó,"
+  },
+  {
+   "p": 5,
+   "s": 84.762,
+   "e": 88.178,
+   "text": "el tren quedó más rápido y además gasta menos energía."
+  },
+  {
+   "p": 6,
+   "s": 88.953,
+   "e": 89.98,
+   "text": "Ahora, el giro:"
+  },
+  {
+   "p": 6,
+   "s": 90.44,
+   "e": 93.704,
+   "text": "la naturaleza lleva millones de años probando soluciones."
+  },
+  {
+   "p": 6,
+   "s": 94.113,
+   "e": 96.877,
+   "text": "Cada ser vivo que existe hoy es el resultado de pruebas"
+  },
+  {
+   "p": 6,
+   "s": 96.877,
+   "e": 97.782,
+   "text": "que funcionaron."
+  },
+  {
+   "p": 6,
+   "s": 98.299,
+   "e": 101.594,
+   "text": "Por eso, cuando un científico tiene un problema difícil,"
+  },
+  {
+   "p": 6,
+   "s": 101.594,
+   "e": 104.499,
+   "text": "a veces la mejor idea es salir a mirar un bosque,"
+  },
+  {
+   "p": 6,
+   "s": 104.499,
+   "e": 105.728,
+   "text": "el mar o un jardín."
+  },
+  {
+   "p": 7,
+   "s": 106.422,
+   "e": 107.285,
+   "text": "Te dejo una pregunta:"
+  },
+  {
+   "p": 7,
+   "s": 107.702,
+   "e": 111.161,
+   "text": "la próxima vez que veas una planta, un insecto o un animal,"
+  },
+  {
+   "p": 7,
+   "s": 111.513,
+   "e": 112.982,
+   "text": "¿qué invento podría esconder?"
+  },
+  {
+   "p": 8,
+   "s": 113.644,
+   "e": 115.654,
+   "text": "Los mejores inventores no solo piensan."
+  },
+  {
+   "p": 8,
+   "s": 115.967,
+   "e": 117.43,
+   "text": "También saben observar."
+  }
+ ],
+ "para": [
+  [
+   2.4,
+   19.289
+  ],
+  [
+   19.865,
+   25.862
+  ],
+  [
+   26.152,
+   37.762
+  ],
+  [
+   38.503,
+   52.602
+  ],
+  [
+   53.533,
+   58.577
+  ],
+  [
+   59.259,
+   88.178
+  ],
+  [
+   88.953,
+   105.728
+  ],
+  [
+   106.422,
+   112.982
+  ],
+  [
+   113.644,
+   117.43
+  ]
+ ],
+ "outro": 119.63,
+ "total": 124.63,
+ "voiceOffset": 2.4,
+ "audio": "b11.wav"
+}

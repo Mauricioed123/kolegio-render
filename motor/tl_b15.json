@@ -1,0 +1,385 @@
+{
+ "code": "b15",
+ "scenes": [
+  {
+   "i": 0,
+   "t0": 2.0,
+   "t1": 17.835
+  },
+  {
+   "i": 1,
+   "t0": 17.835,
+   "t1": 26.705
+  },
+  {
+   "i": 2,
+   "t0": 26.705,
+   "t1": 39.917
+  },
+  {
+   "i": 3,
+   "t0": 39.917,
+   "t1": 54.681
+  },
+  {
+   "i": 4,
+   "t0": 54.681,
+   "t1": 69.386
+  },
+  {
+   "i": 5,
+   "t0": 69.386,
+   "t1": 83.355
+  },
+  {
+   "i": 6,
+   "t0": 83.355,
+   "t1": 93.749
+  },
+  {
+   "i": 7,
+   "t0": 93.749,
+   "t1": 116.9
+  },
+  {
+   "i": 8,
+   "t0": 116.9,
+   "t1": 125.322
+  },
+  {
+   "i": 9,
+   "t0": 125.322,
+   "t1": 133.39
+  }
+ ],
+ "subs": [
+  {
+   "p": 0,
+   "s": 2.643,
+   "e": 5.532,
+   "text": "Londres, año 1715."
+  },
+  {
+   "p": 0,
+   "s": 5.806,
+   "e": 7.663,
+   "text": "El astrónomo Edmond Halley,"
+  },
+  {
+   "p": 0,
+   "s": 7.663,
+   "e": 10.509,
+   "text": "el mismo que dio nombre a un famoso cometa,"
+  },
+  {
+   "p": 0,
+   "s": 10.509,
+   "e": 13.727,
+   "text": "presenta una idea curiosa ante otros científicos:"
+  },
+  {
+   "p": 0,
+   "s": 14.076,
+   "e": 17.321,
+   "text": "usar la sal del mar para calcular la edad de la Tierra."
+  },
+  {
+   "p": 1,
+   "s": 18.085,
+   "e": 20.43,
+   "text": "¿Cómo podría la sal decir algo así?"
+  },
+  {
+   "p": 1,
+   "s": 20.706,
+   "e": 23.237,
+   "text": "Y antes de eso, ¿de dónde sale tanta sal,"
+  },
+  {
+   "p": 1,
+   "s": 23.237,
+   "e": 26.17,
+   "text": "si los ríos que llegan al mar son de agua dulce?"
+  },
+  {
+   "p": 2,
+   "s": 26.955,
+   "e": 29.132,
+   "text": "La historia empieza en el cielo."
+  },
+  {
+   "p": 2,
+   "s": 29.362,
+   "e": 33.282,
+   "text": "Cuando llueve, las gotas atrapan un poco de un gas del aire"
+  },
+  {
+   "p": 2,
+   "s": 33.282,
+   "e": 35.179,
+   "text": "y se vuelven apenas ácidas."
+  },
+  {
+   "p": 2,
+   "s": 35.464,
+   "e": 38.808,
+   "text": "Muy poco, pero suficiente para ir gastando las rocas,"
+  },
+  {
+   "p": 2,
+   "s": 39.058,
+   "e": 39.47,
+   "text": "de a poco."
+  },
+  {
+   "p": 3,
+   "s": 40.167,
+   "e": 44.874,
+   "text": "Al gastarlas, la lluvia arrastra pedacitos invisibles de minerales,"
+  },
+  {
+   "p": 3,
+   "s": 44.874,
+   "e": 46.354,
+   "text": "entre ellos la sal."
+  },
+  {
+   "p": 3,
+   "s": 46.591,
+   "e": 49.998,
+   "text": "Esa agua llega a los ríos, y los ríos la llevan al mar."
+  },
+  {
+   "p": 3,
+   "s": 50.533,
+   "e": 54.474,
+   "text": "Los ríos sí tienen sal, pero tan poquita que no la notamos."
+  },
+  {
+   "p": 4,
+   "s": 54.931,
+   "e": 56.79,
+   "text": "En el mar pasa algo distinto."
+  },
+  {
+   "p": 4,
+   "s": 57.075,
+   "e": 60.439,
+   "text": "El sol calienta la superficie y el agua se evapora."
+  },
+  {
+   "p": 4,
+   "s": 60.439,
+   "e": 62.246,
+   "text": "Pero la sal no se evapora:"
+  },
+  {
+   "p": 4,
+   "s": 62.625,
+   "e": 63.127,
+   "text": "se queda."
+  },
+  {
+   "p": 4,
+   "s": 63.619,
+   "e": 65.336,
+   "text": "Durante millones de años,"
+  },
+  {
+   "p": 4,
+   "s": 65.336,
+   "e": 69.016,
+   "text": "los ríos siguieron trayendo sal y el mar la fue juntando."
+  },
+  {
+   "p": 5,
+   "s": 69.636,
+   "e": 71.887,
+   "text": "Hoy, un litro de agua de mar tiene"
+  },
+  {
+   "p": 5,
+   "s": 71.887,
+   "e": 73.896,
+   "text": "unas seis cucharaditas de sal."
+  },
+  {
+   "p": 5,
+   "s": 73.896,
+   "e": 76.33,
+   "text": "Y si sacáramos toda la sal del océano"
+  },
+  {
+   "p": 5,
+   "s": 76.33,
+   "e": 79.008,
+   "text": "y la repartiéramos sobre los continentes,"
+  },
+  {
+   "p": 5,
+   "s": 79.008,
+   "e": 80.772,
+   "text": "formaría una capa tan alta"
+  },
+  {
+   "p": 5,
+   "s": 80.772,
+   "e": 83.085,
+   "text": "como un edificio de cuarenta pisos."
+  },
+  {
+   "p": 6,
+   "s": 83.605,
+   "e": 85.065,
+   "text": "En Chile se aprovecha esto."
+  },
+  {
+   "p": 6,
+   "s": 85.552,
+   "e": 87.4,
+   "text": "En Cáhuil, cerca de Pichilemu,"
+  },
+  {
+   "p": 6,
+   "s": 87.4,
+   "e": 89.976,
+   "text": "los salineros llenan pozas con agua de mar,"
+  },
+  {
+   "p": 6,
+   "s": 89.976,
+   "e": 93.279,
+   "text": "dejan que el sol la evapore y cosechan la sal que queda."
+  },
+  {
+   "p": 7,
+   "s": 93.999,
+   "e": 95.255,
+   "text": "Ahora, el giro:"
+  },
+  {
+   "p": 7,
+   "s": 95.732,
+   "e": 97.587,
+   "text": "la idea de Halley no funcionó."
+  },
+  {
+   "p": 7,
+   "s": 97.844,
+   "e": 100.679,
+   "text": "Cuando otros científicos hicieron el cálculo,"
+  },
+  {
+   "p": 7,
+   "s": 100.679,
+   "e": 103.75,
+   "text": "les dio una Tierra de unos cien millones de años."
+  },
+  {
+   "p": 7,
+   "s": 103.981,
+   "e": 107.059,
+   "text": "Pero tiene unos cuatro mil quinientos millones."
+  },
+  {
+   "p": 7,
+   "s": 107.512,
+   "e": 108.002,
+   "text": "¿Qué falló?"
+  },
+  {
+   "p": 7,
+   "s": 108.648,
+   "e": 110.493,
+   "text": "El mar también pierde sal:"
+  },
+  {
+   "p": 7,
+   "s": 110.493,
+   "e": 113.739,
+   "text": "una parte se deposita en el fondo y forma rocas."
+  },
+  {
+   "p": 7,
+   "s": 114.113,
+   "e": 116.627,
+   "text": "Hoy entra y sale casi la misma cantidad."
+  },
+  {
+   "p": 8,
+   "s": 117.15,
+   "e": 118.11,
+   "text": "Te dejo una pregunta:"
+  },
+  {
+   "p": 8,
+   "s": 118.688,
+   "e": 122.319,
+   "text": "si un lago recibe ríos pero no tiene ninguna salida,"
+  },
+  {
+   "p": 8,
+   "s": 122.557,
+   "e": 124.917,
+   "text": "¿qué crees que le pasará a su agua con el tiempo?"
+  },
+  {
+   "p": 9,
+   "s": 125.572,
+   "e": 127.901,
+   "text": "Cada ola trae un poco de montaña."
+  },
+  {
+   "p": 9,
+   "s": 128.255,
+   "e": 131.19,
+   "text": "El mar es salado porque la tierra viaja hacia él."
+  }
+ ],
+ "para": [
+  [
+   2.643,
+   17.321
+  ],
+  [
+   18.085,
+   26.17
+  ],
+  [
+   26.955,
+   39.47
+  ],
+  [
+   40.167,
+   54.474
+  ],
+  [
+   54.931,
+   69.016
+  ],
+  [
+   69.636,
+   83.085
+  ],
+  [
+   83.605,
+   93.279
+  ],
+  [
+   93.999,
+   116.627
+  ],
+  [
+   117.15,
+   124.917
+  ],
+  [
+   125.572,
+   131.19
+  ]
+ ],
+ "outro": 133.39,
+ "total": 138.39,
+ "voiceOffset": 2.4,
+ "audio": "b15.wav"
+}

@@ -1,0 +1,418 @@
+{
+ "code": "b13",
+ "scenes": [
+  {
+   "i": 0,
+   "t0": 2.0,
+   "t1": 21.782
+  },
+  {
+   "i": 1,
+   "t0": 21.782,
+   "t1": 31.879
+  },
+  {
+   "i": 2,
+   "t0": 31.879,
+   "t1": 35.937
+  },
+  {
+   "i": 3,
+   "t0": 35.937,
+   "t1": 50.311
+  },
+  {
+   "i": 4,
+   "t0": 50.311,
+   "t1": 65.673
+  },
+  {
+   "i": 5,
+   "t0": 65.673,
+   "t1": 80.862
+  },
+  {
+   "i": 6,
+   "t0": 80.862,
+   "t1": 88.701
+  },
+  {
+   "i": 7,
+   "t0": 88.701,
+   "t1": 104.463
+  },
+  {
+   "i": 8,
+   "t0": 104.463,
+   "t1": 114.734
+  },
+  {
+   "i": 9,
+   "t0": 114.734,
+   "t1": 123.624
+  },
+  {
+   "i": 10,
+   "t0": 123.624,
+   "t1": 131.52
+  }
+ ],
+ "subs": [
+  {
+   "p": 0,
+   "s": 2.638,
+   "e": 5.9,
+   "text": "Domingo 22 de mayo de 1960,"
+  },
+  {
+   "p": 0,
+   "s": 6.339,
+   "e": 7.383,
+   "text": "tres de la tarde."
+  },
+  {
+   "p": 0,
+   "s": 7.819,
+   "e": 11.067,
+   "text": "En Valdivia, muchas familias terminan de almorzar."
+  },
+  {
+   "p": 0,
+   "s": 11.347,
+   "e": 13.502,
+   "text": "De pronto, el suelo empieza a moverse."
+  },
+  {
+   "p": 0,
+   "s": 14.113,
+   "e": 15.41,
+   "text": "Y no se detiene."
+  },
+  {
+   "p": 0,
+   "s": 15.662,
+   "e": 16.88,
+   "text": "Pasan uno,"
+  },
+  {
+   "p": 0,
+   "s": 17.218,
+   "e": 17.851,
+   "text": "dos,"
+  },
+  {
+   "p": 0,
+   "s": 18.174,
+   "e": 21.278,
+   "text": "cinco minutos, y la tierra sigue temblando."
+  },
+  {
+   "p": 1,
+   "s": 22.032,
+   "e": 24.044,
+   "text": "Fue el terremoto más fuerte"
+  },
+  {
+   "p": 1,
+   "s": 24.044,
+   "e": 28.404,
+   "text": "que se ha registrado en la historia del planeta: magnitud 9,5."
+  },
+  {
+   "p": 1,
+   "s": 28.948,
+   "e": 31.486,
+   "text": "Ningún otro lugar del mundo ha medido uno igual."
+  },
+  {
+   "p": 2,
+   "s": 32.129,
+   "e": 33.577,
+   "text": "¿Por qué justo en Chile?"
+  },
+  {
+   "p": 2,
+   "s": 33.577,
+   "e": 35.292,
+   "text": "¿Qué pasa bajo nuestros pies?"
+  },
+  {
+   "p": 3,
+   "s": 36.187,
+   "e": 37.99,
+   "text": "Para entenderlo, hay que imaginar"
+  },
+  {
+   "p": 3,
+   "s": 37.99,
+   "e": 40.745,
+   "text": "que la superficie de la Tierra no es una sola pieza."
+  },
+  {
+   "p": 3,
+   "s": 41.044,
+   "e": 43.115,
+   "text": "Está partida en trozos gigantes,"
+  },
+  {
+   "p": 3,
+   "s": 43.115,
+   "e": 45.778,
+   "text": "como la cáscara quebrada de un huevo duro."
+  },
+  {
+   "p": 3,
+   "s": 45.778,
+   "e": 48.323,
+   "text": "Esos trozos se llaman placas tectónicas,"
+  },
+  {
+   "p": 3,
+   "s": 48.323,
+   "e": 49.803,
+   "text": "y se mueven muy lento."
+  },
+  {
+   "p": 4,
+   "s": 50.561,
+   "e": 53.316,
+   "text": "Frente a la costa de Chile se encuentran dos placas."
+  },
+  {
+   "p": 4,
+   "s": 53.675,
+   "e": 56.516,
+   "text": "La placa de Nazca, que está bajo el océano Pacífico,"
+  },
+  {
+   "p": 4,
+   "s": 56.516,
+   "e": 58.014,
+   "text": "avanza hacia el continente"
+  },
+  {
+   "p": 4,
+   "s": 58.014,
+   "e": 60.544,
+   "text": "y se mete por debajo de la placa Sudamericana."
+  },
+  {
+   "p": 4,
+   "s": 61.045,
+   "e": 62.847,
+   "text": "Avanza unos centímetros cada año,"
+  },
+  {
+   "p": 4,
+   "s": 62.847,
+   "e": 65.248,
+   "text": "un poco más rápido de lo que crecen tus uñas."
+  },
+  {
+   "p": 5,
+   "s": 65.923,
+   "e": 68.73,
+   "text": "Pero las placas no se deslizan suavemente."
+  },
+  {
+   "p": 5,
+   "s": 68.73,
+   "e": 72.223,
+   "text": "Se traban, como dos manos que se aprietan con fuerza."
+  },
+  {
+   "p": 5,
+   "s": 72.607,
+   "e": 74.651,
+   "text": "Durante años, la presión se acumula."
+  },
+  {
+   "p": 5,
+   "s": 75.182,
+   "e": 77.931,
+   "text": "Hasta que un día las rocas no aguantan más,"
+  },
+  {
+   "p": 5,
+   "s": 77.931,
+   "e": 80.561,
+   "text": "se sueltan de golpe, y la tierra tiembla."
+  },
+  {
+   "p": 6,
+   "s": 81.112,
+   "e": 82.266,
+   "text": "En 1960, el trozo"
+  },
+  {
+   "p": 6,
+   "s": 82.266,
+   "e": 85.437,
+   "text": "que se soltó medía cerca de mil kilómetros de largo."
+  },
+  {
+   "p": 6,
+   "s": 85.437,
+   "e": 88.378,
+   "text": "Casi la distancia entre Santiago y Puerto Montt."
+  },
+  {
+   "p": 7,
+   "s": 88.951,
+   "e": 89.985,
+   "text": "Ahora, el giro:"
+  },
+  {
+   "p": 7,
+   "s": 89.985,
+   "e": 93.433,
+   "text": "los terremotos también construyeron el Chile que conoces."
+  },
+  {
+   "p": 7,
+   "s": 93.656,
+   "e": 95.497,
+   "text": "Ese mismo empuje de las placas,"
+  },
+  {
+   "p": 7,
+   "s": 95.497,
+   "e": 97.501,
+   "text": "repetido durante millones de años,"
+  },
+  {
+   "p": 7,
+   "s": 97.501,
+   "e": 99.56,
+   "text": "levantó la cordillera de los Andes."
+  },
+  {
+   "p": 7,
+   "s": 99.898,
+   "e": 102.053,
+   "text": "Las montañas que ves desde casi cualquier"
+  },
+  {
+   "p": 7,
+   "s": 102.053,
+   "e": 104.111,
+   "text": "ciudad de Chile nacieron de ese choque."
+  },
+  {
+   "p": 8,
+   "s": 104.713,
+   "e": 107.15,
+   "text": "Y por vivir con temblores, Chile aprendió mucho."
+  },
+  {
+   "p": 8,
+   "s": 107.524,
+   "e": 109.076,
+   "text": "Hoy tiene reglas estrictas"
+  },
+  {
+   "p": 8,
+   "s": 109.076,
+   "e": 111.271,
+   "text": "para construir edificios que resistan,"
+  },
+  {
+   "p": 8,
+   "s": 111.271,
+   "e": 114.483,
+   "text": "y en los colegios se practica qué hacer y hacia dónde ir."
+  },
+  {
+   "p": 9,
+   "s": 114.984,
+   "e": 116.386,
+   "text": "Te dejo una pregunta:"
+  },
+  {
+   "p": 9,
+   "s": 116.386,
+   "e": 119.483,
+   "text": "si las placas se mueven unos centímetros cada año,"
+  },
+  {
+   "p": 9,
+   "s": 119.852,
+   "e": 121.758,
+   "text": "¿cómo se verá el mapa de Sudamérica"
+  },
+  {
+   "p": 9,
+   "s": 121.758,
+   "e": 123.263,
+   "text": "dentro de millones de años?"
+  },
+  {
+   "p": 10,
+   "s": 123.874,
+   "e": 126.163,
+   "text": "Chile tiembla porque su tierra está viva."
+  },
+  {
+   "p": 10,
+   "s": 126.163,
+   "e": 127.568,
+   "text": "Y saber convivir con eso"
+  },
+  {
+   "p": 10,
+   "s": 127.828,
+   "e": 129.32,
+   "text": "también nos hace más fuertes."
+  }
+ ],
+ "para": [
+  [
+   2.638,
+   21.278
+  ],
+  [
+   22.032,
+   31.486
+  ],
+  [
+   32.129,
+   35.292
+  ],
+  [
+   36.187,
+   49.803
+  ],
+  [
+   50.561,
+   65.248
+  ],
+  [
+   65.923,
+   80.561
+  ],
+  [
+   81.112,
+   88.378
+  ],
+  [
+   88.951,
+   104.111
+  ],
+  [
+   104.713,
+   114.483
+  ],
+  [
+   114.984,
+   123.263
+  ],
+  [
+   123.874,
+   129.32
+  ]
+ ],
+ "outro": 131.52,
+ "total": 136.52,
+ "voiceOffset": 2.4,
+ "audio": "b13.wav"
+}

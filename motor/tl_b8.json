@@ -1,0 +1,403 @@
+{
+ "code": "b8",
+ "scenes": [
+  {
+   "i": 0,
+   "t0": 2.0,
+   "t1": 17.567
+  },
+  {
+   "i": 1,
+   "t0": 17.567,
+   "t1": 32.417
+  },
+  {
+   "i": 2,
+   "t0": 32.417,
+   "t1": 40.46
+  },
+  {
+   "i": 3,
+   "t0": 40.46,
+   "t1": 55.552
+  },
+  {
+   "i": 4,
+   "t0": 55.552,
+   "t1": 71.482
+  },
+  {
+   "i": 5,
+   "t0": 71.482,
+   "t1": 89.389
+  },
+  {
+   "i": 6,
+   "t0": 89.389,
+   "t1": 108.513
+  },
+  {
+   "i": 7,
+   "t0": 108.513,
+   "t1": 118.278
+  },
+  {
+   "i": 8,
+   "t0": 118.278,
+   "t1": 124.825
+  },
+  {
+   "i": 9,
+   "t0": 124.825,
+   "t1": 131.395
+  }
+ ],
+ "subs": [
+  {
+   "p": 0,
+   "s": 2.4,
+   "e": 4.365,
+   "text": "En medio del océano Pacífico,"
+  },
+  {
+   "p": 0,
+   "s": 4.365,
+   "e": 7.373,
+   "text": "a miles de kilómetros de cualquier continente,"
+  },
+  {
+   "p": 0,
+   "s": 7.373,
+   "e": 10.566,
+   "text": "hay una isla chilena llena de gigantes de piedra."
+  },
+  {
+   "p": 0,
+   "s": 11.072,
+   "e": 13.115,
+   "text": "Son los moáis de Rapa Nui."
+  },
+  {
+   "p": 0,
+   "s": 13.115,
+   "e": 17.553,
+   "text": "Hay casi mil, y algunos pesan más que diez elefantes juntos."
+  },
+  {
+   "p": 1,
+   "s": 17.817,
+   "e": 21.402,
+   "text": "Durante siglos, una pregunta dejó a todos sin respuesta:"
+  },
+  {
+   "p": 1,
+   "s": 21.725,
+   "e": 22.598,
+   "text": "¿cómo los movieron?"
+  },
+  {
+   "p": 1,
+   "s": 23.095,
+   "e": 25.777,
+   "text": "En la isla no había grúas, ni camiones,"
+  },
+  {
+   "p": 1,
+   "s": 25.777,
+   "e": 28.14,
+   "text": "ni animales grandes para tirarlos."
+  },
+  {
+   "p": 1,
+   "s": 28.4,
+   "e": 30.916,
+   "text": "Y muchos moáis están a kilómetros del lugar"
+  },
+  {
+   "p": 1,
+   "s": 30.916,
+   "e": 32.283,
+   "text": "donde fueron tallados."
+  },
+  {
+   "p": 2,
+   "s": 32.667,
+   "e": 35.069,
+   "text": "El pueblo rapanui tenía una respuesta."
+  },
+  {
+   "p": 2,
+   "s": 35.41,
+   "e": 38.549,
+   "text": "Sus historias antiguas decían algo sorprendente:"
+  },
+  {
+   "p": 2,
+   "s": 38.549,
+   "e": 40.211,
+   "text": "que los moáis caminaron."
+  },
+  {
+   "p": 3,
+   "s": 40.71,
+   "e": 41.75,
+   "text": "Por mucho tiempo,"
+  },
+  {
+   "p": 3,
+   "s": 41.75,
+   "e": 44.66,
+   "text": "los visitantes pensaron que eso era solo una leyenda."
+  },
+  {
+   "p": 3,
+   "s": 44.66,
+   "e": 47.675,
+   "text": "Algunos creían que los habían arrastrado sobre troncos,"
+  },
+  {
+   "p": 3,
+   "s": 47.675,
+   "e": 48.974,
+   "text": "acostados en el suelo."
+  },
+  {
+   "p": 3,
+   "s": 48.974,
+   "e": 50.325,
+   "text": "Pero había un problema:"
+  },
+  {
+   "p": 3,
+   "s": 50.62,
+   "e": 52.974,
+   "text": "los troncos no explicaban bien las marcas"
+  },
+  {
+   "p": 3,
+   "s": 52.974,
+   "e": 55.434,
+   "text": "en los caminos ni la forma de las estatuas."
+  },
+  {
+   "p": 4,
+   "s": 55.802,
+   "e": 57.071,
+   "text": "Entonces, en 2012,"
+  },
+  {
+   "p": 4,
+   "s": 57.071,
+   "e": 59.91,
+   "text": "dos científicos decidieron hacer una prueba."
+  },
+  {
+   "p": 4,
+   "s": 60.323,
+   "e": 62.624,
+   "text": "Construyeron una copia de un moái,"
+  },
+  {
+   "p": 4,
+   "s": 62.624,
+   "e": 66.169,
+   "text": "de casi cinco toneladas, el peso de un camión pequeño."
+  },
+  {
+   "p": 4,
+   "s": 66.169,
+   "e": 67.973,
+   "text": "Le amarraron tres cuerdas:"
+  },
+  {
+   "p": 4,
+   "s": 68.334,
+   "e": 71.159,
+   "text": "una a cada lado de la cabeza y otra por detrás."
+  },
+  {
+   "p": 5,
+   "s": 71.732,
+   "e": 74.057,
+   "text": "Dieciocho personas comenzaron a tirar,"
+  },
+  {
+   "p": 5,
+   "s": 74.057,
+   "e": 76.155,
+   "text": "por turnos, de un lado y del otro."
+  },
+  {
+   "p": 5,
+   "s": 76.624,
+   "e": 78.954,
+   "text": "Y el moái empezó a balancearse…"
+  },
+  {
+   "p": 5,
+   "s": 79.2,
+   "e": 79.822,
+   "text": "y a avanzar."
+  },
+  {
+   "p": 5,
+   "s": 80.169,
+   "e": 83.339,
+   "text": "Un paso, otro paso, en zigzag,"
+  },
+  {
+   "p": 5,
+   "s": 83.617,
+   "e": 85.899,
+   "text": "como una persona que camina meciéndose."
+  },
+  {
+   "p": 5,
+   "s": 86.341,
+   "e": 89.122,
+   "text": "En cuarenta minutos recorrió cien metros."
+  },
+  {
+   "p": 6,
+   "s": 89.639,
+   "e": 90.801,
+   "text": "Ahora, el giro:"
+  },
+  {
+   "p": 6,
+   "s": 91.271,
+   "e": 94.235,
+   "text": "la forma del moái era parte del secreto."
+  },
+  {
+   "p": 6,
+   "s": 94.517,
+   "e": 95.965,
+   "text": "Los que encontraron tirados"
+  },
+  {
+   "p": 6,
+   "s": 95.965,
+   "e": 97.847,
+   "text": "en los caminos tienen una base ancha"
+  },
+  {
+   "p": 6,
+   "s": 97.847,
+   "e": 99.777,
+   "text": "y se inclinan un poco hacia adelante."
+  },
+  {
+   "p": 6,
+   "s": 100.239,
+   "e": 103.201,
+   "text": "Esa forma les ayudaba a balancearse sin caer."
+  },
+  {
+   "p": 6,
+   "s": 103.48,
+   "e": 105.095,
+   "text": "Al llegar a su lugar final,"
+  },
+  {
+   "p": 6,
+   "s": 105.095,
+   "e": 108.324,
+   "text": "los rapanui tallaban la base para dejarlos bien derechos."
+  },
+  {
+   "p": 7,
+   "s": 108.763,
+   "e": 110.993,
+   "text": "O sea, la leyenda tenía razón."
+  },
+  {
+   "p": 7,
+   "s": 111.346,
+   "e": 114.638,
+   "text": "Los moáis caminaron, gracias al ingenio de un pueblo"
+  },
+  {
+   "p": 7,
+   "s": 114.638,
+   "e": 118.11,
+   "text": "que entendía muy bien cómo se mueven las cosas pesadas."
+  },
+  {
+   "p": 8,
+   "s": 118.528,
+   "e": 119.548,
+   "text": "Te dejo una pregunta:"
+  },
+  {
+   "p": 8,
+   "s": 120.0,
+   "e": 121.338,
+   "text": "¿qué otras historias"
+  },
+  {
+   "p": 8,
+   "s": 121.338,
+   "e": 124.363,
+   "text": "que creemos leyendas podrían esconder una verdad?"
+  },
+  {
+   "p": 9,
+   "s": 125.075,
+   "e": 127.107,
+   "text": "Detrás de cada gigante de piedra,"
+  },
+  {
+   "p": 9,
+   "s": 127.107,
+   "e": 129.195,
+   "text": "hay un pueblo que pensó en grande."
+  }
+ ],
+ "para": [
+  [
+   2.4,
+   17.553
+  ],
+  [
+   17.817,
+   32.283
+  ],
+  [
+   32.667,
+   40.211
+  ],
+  [
+   40.71,
+   55.434
+  ],
+  [
+   55.802,
+   71.159
+  ],
+  [
+   71.732,
+   89.122
+  ],
+  [
+   89.639,
+   108.324
+  ],
+  [
+   108.763,
+   118.11
+  ],
+  [
+   118.528,
+   124.363
+  ],
+  [
+   125.075,
+   129.195
+  ]
+ ],
+ "outro": 131.395,
+ "total": 136.395,
+ "voiceOffset": 2.4,
+ "audio": "b8.wav"
+}

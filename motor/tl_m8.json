@@ -1,0 +1,526 @@
+{
+ "code": "m8",
+ "scenes": [
+  {
+   "i": 0,
+   "t0": 2.0,
+   "t1": 22.14
+  },
+  {
+   "i": 1,
+   "t0": 22.14,
+   "t1": 32.805
+  },
+  {
+   "i": 2,
+   "t0": 32.805,
+   "t1": 48.732
+  },
+  {
+   "i": 3,
+   "t0": 48.732,
+   "t1": 57.498
+  },
+  {
+   "i": 4,
+   "t0": 57.498,
+   "t1": 73.297
+  },
+  {
+   "i": 5,
+   "t0": 73.297,
+   "t1": 99.844
+  },
+  {
+   "i": 6,
+   "t0": 99.844,
+   "t1": 116.502
+  },
+  {
+   "i": 7,
+   "t0": 116.502,
+   "t1": 136.703
+  },
+  {
+   "i": 8,
+   "t0": 136.703,
+   "t1": 158.537
+  },
+  {
+   "i": 9,
+   "t0": 158.537,
+   "t1": 168.218
+  },
+  {
+   "i": 10,
+   "t0": 168.218,
+   "t1": 175.6
+  }
+ ],
+ "subs": [
+  {
+   "p": 0,
+   "s": 2.4,
+   "e": 4.18,
+   "text": "Junio de 2014."
+  },
+  {
+   "p": 0,
+   "s": 4.52,
+   "e": 7.427,
+   "text": "En Brasil comienza el Mundial de fútbol."
+  },
+  {
+   "p": 0,
+   "s": 7.427,
+   "e": 9.861,
+   "text": "Juegan treinta y dos selecciones,"
+  },
+  {
+   "p": 0,
+   "s": 9.861,
+   "e": 12.362,
+   "text": "cada una con veintitrés jugadores."
+  },
+  {
+   "p": 0,
+   "s": 12.362,
+   "e": 15.471,
+   "text": "Un periodista de la BBC decide revisar algo"
+  },
+  {
+   "p": 0,
+   "s": 15.471,
+   "e": 18.243,
+   "text": "que parece un detalle sin importancia:"
+  },
+  {
+   "p": 0,
+   "s": 18.243,
+   "e": 20.271,
+   "text": "las fechas de nacimiento de"
+  },
+  {
+   "p": 0,
+   "s": 20.502,
+   "e": 21.665,
+   "text": "todos los jugadores."
+  },
+  {
+   "p": 1,
+   "s": 22.39,
+   "e": 24.574,
+   "text": "Y encuentra algo sorprendente."
+  },
+  {
+   "p": 1,
+   "s": 24.836,
+   "e": 27.292,
+   "text": "En dieciséis de las treinta y dos selecciones,"
+  },
+  {
+   "p": 1,
+   "s": 27.53,
+   "e": 28.674,
+   "text": "justo la mitad,"
+  },
+  {
+   "p": 1,
+   "s": 28.674,
+   "e": 32.549,
+   "text": "hay al menos dos compañeros que cumplen años el mismo día."
+  },
+  {
+   "p": 2,
+   "s": 33.055,
+   "e": 33.84,
+   "text": "¿Casualidad?"
+  },
+  {
+   "p": 2,
+   "s": 34.329,
+   "e": 37.074,
+   "text": "Un año tiene trescientos sesenta y cinco días,"
+  },
+  {
+   "p": 2,
+   "s": 37.074,
+   "e": 39.764,
+   "text": "y un equipo tiene apenas veintitrés personas."
+  },
+  {
+   "p": 2,
+   "s": 39.99,
+   "e": 41.926,
+   "text": "Parece muy difícil que coincidan."
+  },
+  {
+   "p": 2,
+   "s": 43.816,
+   "e": 45.797,
+   "text": "¿O no? Nuestra intuición nos engaña"
+  },
+  {
+   "p": 2,
+   "s": 45.797,
+   "e": 48.664,
+   "text": "porque pensamos en la pregunta equivocada. Pensamos:"
+  },
+  {
+   "p": 3,
+   "s": 48.982,
+   "e": 51.301,
+   "text": "¿alguien cumple años el mismo día que yo?"
+  },
+  {
+   "p": 3,
+   "s": 51.675,
+   "e": 53.875,
+   "text": "Pero la pregunta real es otra:"
+  },
+  {
+   "p": 3,
+   "s": 54.111,
+   "e": 57.129,
+   "text": "¿hay alguna pareja, cualquiera, que coincida?"
+  },
+  {
+   "p": 4,
+   "s": 57.748,
+   "e": 59.32,
+   "text": "Contemos las parejas."
+  },
+  {
+   "p": 4,
+   "s": 59.608,
+   "e": 61.102,
+   "text": "Con veintitrés personas,"
+  },
+  {
+   "p": 4,
+   "s": 61.102,
+   "e": 64.203,
+   "text": "cada una puede formar pareja con las otras veintidós."
+  },
+  {
+   "p": 4,
+   "s": 64.203,
+   "e": 66.196,
+   "text": "Si hacemos la cuenta sin repetir,"
+  },
+  {
+   "p": 4,
+   "s": 66.196,
+   "e": 68.687,
+   "text": "salen doscientas cincuenta y tres parejas."
+  },
+  {
+   "p": 4,
+   "s": 68.687,
+   "e": 70.182,
+   "text": "Son doscientas cincuenta"
+  },
+  {
+   "p": 4,
+   "s": 70.182,
+   "e": 72.785,
+   "text": "y tres oportunidades distintas de coincidir."
+  },
+  {
+   "p": 5,
+   "s": 73.547,
+   "e": 75.953,
+   "text": "Hay una forma más precisa de calcularlo:"
+  },
+  {
+   "p": 5,
+   "s": 75.953,
+   "e": 77.519,
+   "text": "preguntarse lo contrario."
+  },
+  {
+   "p": 5,
+   "s": 78.078,
+   "e": 80.767,
+   "text": "¿Qué probabilidad hay de que nadie coincida?"
+  },
+  {
+   "p": 5,
+   "s": 81.202,
+   "e": 83.661,
+   "text": "La primera persona puede nacer cualquier día."
+  },
+  {
+   "p": 5,
+   "s": 83.896,
+   "e": 86.795,
+   "text": "La segunda debe nacer en uno de los trescientos sesenta"
+  },
+  {
+   "p": 5,
+   "s": 86.795,
+   "e": 88.145,
+   "text": "y cuatro días restantes."
+  },
+  {
+   "p": 5,
+   "s": 88.145,
+   "e": 90.544,
+   "text": "La tercera, en uno de los trescientos sesenta"
+  },
+  {
+   "p": 5,
+   "s": 90.544,
+   "e": 91.594,
+   "text": "y tres que quedan."
+  },
+  {
+   "p": 5,
+   "s": 91.839,
+   "e": 92.612,
+   "text": "Y así sigue."
+  },
+  {
+   "p": 5,
+   "s": 93.011,
+   "e": 95.502,
+   "text": "Al multiplicar todas esas probabilidades"
+  },
+  {
+   "p": 5,
+   "s": 95.502,
+   "e": 97.297,
+   "text": "hasta la persona veintitrés,"
+  },
+  {
+   "p": 5,
+   "s": 97.297,
+   "e": 99.672,
+   "text": "el resultado baja a menos de la mitad."
+  },
+  {
+   "p": 6,
+   "s": 100.094,
+   "e": 102.204,
+   "text": "Por lo tanto, con veintitrés personas,"
+  },
+  {
+   "p": 6,
+   "s": 102.204,
+   "e": 103.284,
+   "text": "la probabilidad de"
+  },
+  {
+   "p": 6,
+   "s": 103.284,
+   "e": 105.497,
+   "text": "que al menos dos compartan cumpleaños es"
+  },
+  {
+   "p": 6,
+   "s": 105.497,
+   "e": 107.555,
+   "text": "un poco más del cincuenta por ciento."
+  },
+  {
+   "p": 6,
+   "s": 107.915,
+   "e": 110.963,
+   "text": "Con treinta personas, sube a setenta por ciento."
+  },
+  {
+   "p": 6,
+   "s": 110.963,
+   "e": 113.473,
+   "text": "Y con setenta personas, es casi seguro:"
+  },
+  {
+   "p": 6,
+   "s": 113.823,
+   "e": 116.098,
+   "text": "noventa y nueve coma nueve por ciento."
+  },
+  {
+   "p": 7,
+   "s": 116.752,
+   "e": 117.203,
+   "text": "Ahora,"
+  },
+  {
+   "p": 7,
+   "s": 117.464,
+   "e": 121.694,
+   "text": "el giro: si buscas a alguien que cumpla años el mismo día que tú,"
+  },
+  {
+   "p": 7,
+   "s": 121.694,
+   "e": 123.063,
+   "text": "la historia cambia."
+  },
+  {
+   "p": 7,
+   "s": 123.447,
+   "e": 125.439,
+   "text": "Para tener la mitad de probabilidad,"
+  },
+  {
+   "p": 7,
+   "s": 125.439,
+   "e": 128.402,
+   "text": "necesitarías unas doscientas cincuenta y tres personas."
+  },
+  {
+   "p": 7,
+   "s": 128.873,
+   "e": 130.767,
+   "text": "El mismo número de parejas de antes."
+  },
+  {
+   "p": 7,
+   "s": 131.088,
+   "e": 133.515,
+   "text": "Coincidencia bonita, pero lógica:"
+  },
+  {
+   "p": 7,
+   "s": 133.515,
+   "e": 136.683,
+   "text": "en ambos casos se cuentan las oportunidades."
+  },
+  {
+   "p": 8,
+   "s": 136.953,
+   "e": 139.583,
+   "text": "Y esta paradoja tiene un uso muy serio."
+  },
+  {
+   "p": 8,
+   "s": 139.583,
+   "e": 142.275,
+   "text": "Los computadores crean huellas digitales"
+  },
+  {
+   "p": 8,
+   "s": 142.275,
+   "e": 144.717,
+   "text": "para revisar contraseñas y archivos."
+  },
+  {
+   "p": 8,
+   "s": 144.989,
+   "e": 146.632,
+   "text": "Si esas huellas son cortas,"
+  },
+  {
+   "p": 8,
+   "s": 146.632,
+   "e": 149.096,
+   "text": "encontrar dos archivos con la misma huella"
+  },
+  {
+   "p": 8,
+   "s": 149.096,
+   "e": 151.341,
+   "text": "es mucho más fácil de lo que uno cree."
+  },
+  {
+   "p": 8,
+   "s": 151.624,
+   "e": 155.147,
+   "text": "Por eso los expertos en seguridad las hacen larguísimas."
+  },
+  {
+   "p": 8,
+   "s": 155.147,
+   "e": 158.311,
+   "text": "Lo llaman, precisamente, el ataque del cumpleaños."
+  },
+  {
+   "p": 9,
+   "s": 158.787,
+   "e": 159.779,
+   "text": "Te dejo una pregunta:"
+  },
+  {
+   "p": 9,
+   "s": 160.074,
+   "e": 162.099,
+   "text": "¿cuántas personas necesitarías"
+  },
+  {
+   "p": 9,
+   "s": 162.099,
+   "e": 164.246,
+   "text": "para estar completamente seguro,"
+  },
+  {
+   "p": 9,
+   "s": 164.246,
+   "e": 167.928,
+   "text": "al cien por ciento, de que dos cumplen años el mismo día?"
+  },
+  {
+   "p": 10,
+   "s": 168.468,
+   "e": 169.724,
+   "text": "La intuición es rápida."
+  },
+  {
+   "p": 10,
+   "s": 170.092,
+   "e": 173.4,
+   "text": "Pero las matemáticas cuentan todas las posibilidades."
+  }
+ ],
+ "para": [
+  [
+   2.4,
+   21.665
+  ],
+  [
+   22.39,
+   32.549
+  ],
+  [
+   33.055,
+   48.664
+  ],
+  [
+   48.982,
+   57.129
+  ],
+  [
+   57.748,
+   72.785
+  ],
+  [
+   73.547,
+   99.672
+  ],
+  [
+   100.094,
+   116.098
+  ],
+  [
+   116.752,
+   136.683
+  ],
+  [
+   136.953,
+   158.311
+  ],
+  [
+   158.787,
+   167.928
+  ],
+  [
+   168.468,
+   173.4
+  ]
+ ],
+ "outro": 175.6,
+ "total": 180.6,
+ "voiceOffset": 2.4,
+ "audio": "m8.wav"
+}

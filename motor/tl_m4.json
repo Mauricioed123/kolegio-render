@@ -1,0 +1,517 @@
+{
+ "code": "m4",
+ "scenes": [
+  {
+   "i": 0,
+   "t0": 2.0,
+   "t1": 19.503
+  },
+  {
+   "i": 1,
+   "t0": 19.503,
+   "t1": 38.322
+  },
+  {
+   "i": 2,
+   "t0": 38.322,
+   "t1": 54.942
+  },
+  {
+   "i": 3,
+   "t0": 54.942,
+   "t1": 74.405
+  },
+  {
+   "i": 4,
+   "t0": 74.405,
+   "t1": 90.471
+  },
+  {
+   "i": 5,
+   "t0": 90.471,
+   "t1": 105.44
+  },
+  {
+   "i": 6,
+   "t0": 105.44,
+   "t1": 118.781
+  },
+  {
+   "i": 7,
+   "t0": 118.781,
+   "t1": 143.609
+  },
+  {
+   "i": 8,
+   "t0": 143.609,
+   "t1": 152.584
+  },
+  {
+   "i": 9,
+   "t0": 152.584,
+   "t1": 159.685
+  }
+ ],
+ "subs": [
+  {
+   "p": 0,
+   "s": 2.4,
+   "e": 3.975,
+   "text": "Houston, Estados Unidos."
+  },
+  {
+   "p": 0,
+   "s": 3.975,
+   "e": 6.133,
+   "text": "Ciento ochenta pacientes con dolor"
+  },
+  {
+   "p": 0,
+   "s": 6.133,
+   "e": 8.116,
+   "text": "de rodilla entran al quirófano."
+  },
+  {
+   "p": 0,
+   "s": 8.374,
+   "e": 10.237,
+   "text": "A un tercio le limpian la articulación."
+  },
+  {
+   "p": 0,
+   "s": 10.562,
+   "e": 12.664,
+   "text": "A otro tercio, se la lavan por dentro."
+  },
+  {
+   "p": 0,
+   "s": 12.664,
+   "e": 13.793,
+   "text": "Y al último tercio…"
+  },
+  {
+   "p": 0,
+   "s": 14.293,
+   "e": 14.779,
+   "text": "nada."
+  },
+  {
+   "p": 0,
+   "s": 15.105,
+   "e": 17.277,
+   "text": "Solo le hacen pequeños cortes en la piel,"
+  },
+  {
+   "p": 0,
+   "s": 17.277,
+   "e": 19.153,
+   "text": "para que crean que fueron operados."
+  },
+  {
+   "p": 1,
+   "s": 19.753,
+   "e": 23.304,
+   "text": "Durante dos años, todos cuentan lo mismo: menos dolor,"
+  },
+  {
+   "p": 1,
+   "s": 23.541,
+   "e": 24.455,
+   "text": "mejor movimiento."
+  },
+  {
+   "p": 1,
+   "s": 25.036,
+   "e": 27.133,
+   "text": "Los operados de verdad no mejoraron más"
+  },
+  {
+   "p": 1,
+   "s": 27.133,
+   "e": 28.83,
+   "text": "que los que no recibieron nada."
+  },
+  {
+   "p": 1,
+   "s": 29.208,
+   "e": 32.654,
+   "text": "El estudio se publicó en 2002 y sorprendió a la medicina."
+  },
+  {
+   "p": 1,
+   "s": 33.258,
+   "e": 35.579,
+   "text": "¿Cómo puede curar algo que no existe?"
+  },
+  {
+   "p": 1,
+   "s": 36.053,
+   "e": 37.62,
+   "text": "Bienvenido al efecto placebo."
+  },
+  {
+   "p": 2,
+   "s": 38.572,
+   "e": 41.083,
+   "text": "Un placebo es un tratamiento sin ningún efecto propio:"
+  },
+  {
+   "p": 2,
+   "s": 41.467,
+   "e": 42.897,
+   "text": "una pastilla de azúcar,"
+  },
+  {
+   "p": 2,
+   "s": 42.897,
+   "e": 45.921,
+   "text": "una inyección de agua con sal, una cirugía simulada."
+  },
+  {
+   "p": 2,
+   "s": 46.456,
+   "e": 49.131,
+   "text": "Mucha gente cree que el placebo es solo imaginación,"
+  },
+  {
+   "p": 2,
+   "s": 49.131,
+   "e": 50.541,
+   "text": "que el paciente se engaña."
+  },
+  {
+   "p": 2,
+   "s": 50.541,
+   "e": 52.68,
+   "text": "Pero los científicos han medido algo más:"
+  },
+  {
+   "p": 2,
+   "s": 53.058,
+   "e": 54.591,
+   "text": "el cuerpo cambia de verdad."
+  },
+  {
+   "p": 3,
+   "s": 55.192,
+   "e": 57.001,
+   "text": "Cuando esperas que algo te alivie,"
+  },
+  {
+   "p": 3,
+   "s": 57.001,
+   "e": 59.591,
+   "text": "tu cerebro libera sus propios calmantes naturales,"
+  },
+  {
+   "p": 3,
+   "s": 59.591,
+   "e": 60.471,
+   "text": "las endorfinas."
+  },
+  {
+   "p": 3,
+   "s": 60.803,
+   "e": 62.383,
+   "text": "A fines de los años setenta,"
+  },
+  {
+   "p": 3,
+   "s": 62.383,
+   "e": 65.237,
+   "text": "unos investigadores dieron a pacientes un medicamento"
+  },
+  {
+   "p": 3,
+   "s": 65.237,
+   "e": 66.817,
+   "text": "que bloquea esas sustancias."
+  },
+  {
+   "p": 3,
+   "s": 67.114,
+   "e": 67.769,
+   "text": "¿El resultado?"
+  },
+  {
+   "p": 3,
+   "s": 68.04,
+   "e": 69.898,
+   "text": "El placebo dejó de funcionar."
+  },
+  {
+   "p": 3,
+   "s": 70.367,
+   "e": 72.702,
+   "text": "La mente no estaba imaginando el alivio:"
+  },
+  {
+   "p": 3,
+   "s": 72.702,
+   "e": 74.006,
+   "text": "lo estaba fabricando."
+  },
+  {
+   "p": 4,
+   "s": 74.655,
+   "e": 76.058,
+   "text": "Y los detalles importan,"
+  },
+  {
+   "p": 4,
+   "s": 76.348,
+   "e": 79.439,
+   "text": "mucho. Dos pastillas suelen funcionar mejor que una."
+  },
+  {
+   "p": 4,
+   "s": 79.439,
+   "e": 81.744,
+   "text": "Una inyección, mejor que una pastilla."
+  },
+  {
+   "p": 4,
+   "s": 82.214,
+   "e": 83.413,
+   "text": "Y en un experimento,"
+  },
+  {
+   "p": 4,
+   "s": 83.413,
+   "e": 85.813,
+   "text": "la misma pastilla falsa alivió más el dolor"
+  },
+  {
+   "p": 4,
+   "s": 85.813,
+   "e": 88.003,
+   "text": "cuando las personas creían que era cara"
+  },
+  {
+   "p": 4,
+   "s": 88.003,
+   "e": 90.142,
+   "text": "que cuando creían que estaba rebajada."
+  },
+  {
+   "p": 5,
+   "s": 90.721,
+   "e": 91.728,
+   "text": "Ahora, el giro:"
+  },
+  {
+   "p": 5,
+   "s": 92.117,
+   "e": 94.299,
+   "text": "funciona incluso sabiendo que es falso."
+  },
+  {
+   "p": 5,
+   "s": 95.065,
+   "e": 96.256,
+   "text": "En 2010, en Harvard,"
+  },
+  {
+   "p": 5,
+   "s": 96.256,
+   "e": 98.327,
+   "text": "a un grupo de pacientes con problemas"
+  },
+  {
+   "p": 5,
+   "s": 98.327,
+   "e": 100.192,
+   "text": "digestivos les dijeron la verdad:"
+  },
+  {
+   "p": 5,
+   "s": 100.433,
+   "e": 101.883,
+   "text": "estas son pastillas de azúcar."
+  },
+  {
+   "p": 5,
+   "s": 102.374,
+   "e": 104.97,
+   "text": "Igual mejoraron más que quienes no tomaron nada."
+  },
+  {
+   "p": 6,
+   "s": 105.69,
+   "e": 107.581,
+   "text": "Pero existe un lado oscuro:"
+  },
+  {
+   "p": 6,
+   "s": 107.581,
+   "e": 108.842,
+   "text": "el efecto nocebo."
+  },
+  {
+   "p": 6,
+   "s": 109.112,
+   "e": 110.827,
+   "text": "Si esperas que algo te haga mal,"
+  },
+  {
+   "p": 6,
+   "s": 110.827,
+   "e": 112.885,
+   "text": "puedes sentir efectos negativos reales."
+  },
+  {
+   "p": 6,
+   "s": 113.199,
+   "e": 114.796,
+   "text": "Muchas personas sienten mareos"
+  },
+  {
+   "p": 6,
+   "s": 114.796,
+   "e": 116.634,
+   "text": "o dolor de cabeza solo por leer los"
+  },
+  {
+   "p": 6,
+   "s": 116.634,
+   "e": 118.424,
+   "text": "efectos secundarios de un remedio."
+  },
+  {
+   "p": 7,
+   "s": 119.031,
+   "e": 120.838,
+   "text": "Ojo: el placebo tiene límites."
+  },
+  {
+   "p": 7,
+   "s": 120.838,
+   "e": 123.796,
+   "text": "Solo sirve para cosas que el cerebro puede regular,"
+  },
+  {
+   "p": 7,
+   "s": 124.076,
+   "e": 125.863,
+   "text": "como el dolor o el mareo."
+  },
+  {
+   "p": 7,
+   "s": 126.164,
+   "e": 128.999,
+   "text": "No va a curar una infección ni a encoger un tumor."
+  },
+  {
+   "p": 7,
+   "s": 129.469,
+   "e": 130.858,
+   "text": "Pero demuestra que la mente"
+  },
+  {
+   "p": 7,
+   "s": 130.858,
+   "e": 133.358,
+   "text": "y el cuerpo no están tan separados como pensábamos."
+  },
+  {
+   "p": 7,
+   "s": 133.95,
+   "e": 137.337,
+   "text": "Puede aliviar el dolor, el cansancio o las náuseas,"
+  },
+  {
+   "p": 7,
+   "s": 137.337,
+   "e": 140.787,
+   "text": "pero no elimina una infección ni sana un hueso roto."
+  },
+  {
+   "p": 7,
+   "s": 140.787,
+   "e": 143.359,
+   "text": "Nunca reemplaza un tratamiento médico."
+  },
+  {
+   "p": 8,
+   "s": 143.859,
+   "e": 145.252,
+   "text": "Te dejo una pregunta:"
+  },
+  {
+   "p": 8,
+   "s": 145.252,
+   "e": 147.749,
+   "text": "si lo que esperas cambia lo que sientes,"
+  },
+  {
+   "p": 8,
+   "s": 147.749,
+   "e": 150.652,
+   "text": "¿cuánto influye tu actitud antes de una prueba,"
+  },
+  {
+   "p": 8,
+   "s": 150.652,
+   "e": 152.568,
+   "text": "un partido o una presentación?"
+  },
+  {
+   "p": 9,
+   "s": 152.834,
+   "e": 155.679,
+   "text": "Tu cerebro no solo recibe lo que pasa en tu cuerpo."
+  },
+  {
+   "p": 9,
+   "s": 155.994,
+   "e": 157.485,
+   "text": "También ayuda a escribirlo."
+  }
+ ],
+ "para": [
+  [
+   2.4,
+   19.153
+  ],
+  [
+   19.753,
+   37.62
+  ],
+  [
+   38.572,
+   54.591
+  ],
+  [
+   55.192,
+   74.006
+  ],
+  [
+   74.655,
+   90.142
+  ],
+  [
+   90.721,
+   104.97
+  ],
+  [
+   105.69,
+   118.424
+  ],
+  [
+   119.031,
+   143.359
+  ],
+  [
+   143.859,
+   152.568
+  ],
+  [
+   152.834,
+   157.485
+  ]
+ ],
+ "outro": 159.685,
+ "total": 164.685,
+ "voiceOffset": 2.4,
+ "audio": "m4.wav"
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#000}
+  :root{--chip:#4d64f0;--chipt:#fff;--stepbg:#f9d64a;--stept:#14213d;--tfont:'Anton';--tcol:#fff;--bar:#f9d64a;--lblbg:rgba(14,26,51,.84);--lblfont:'Fira Sans';--accent:#f9d64a}
+  #bg{position:absolute;inset:0;background:#0c1426}
+  #c{position:absolute;inset:0;width:1920px;height:1080px}
+  .ov{position:absolute;left:0;right:0;text-align:center;pointer-events:none}
+  #wm{position:absolute;right:36px;top:30px;background:#fff;border-radius:18px;padding:7px 16px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+  #wm img{display:block;width:190px}
+  /* Logo de esquina nuevo (aprobado 29-11-2026): anillo de colores + robot, sin caja blanca.
+     Para volver al logo anterior: en <div id="wm"> quitar class="nuevo" y usar src="logo.png". */
+  #wm.nuevo{right:23px;top:17px;background:none;padding:0;border-radius:0;box-shadow:none}
+  #wm.nuevo img{width:135px}
+  #step{position:absolute;left:56px;top:44px;display:flex;align-items:center;gap:20px}
+  #stepn{font-family:var(--tfont);font-size:38px;color:var(--stept);background:var(--stepbg);border-radius:16px;padding:6px 22px 8px;letter-spacing:2px;font-weight:900}
+  #stept{font-family:var(--tfont);font-size:50px;color:var(--tcol);letter-spacing:1px;text-shadow:0 4px 18px rgba(0,0,0,.55);font-weight:900}
+  #titlecard{position:absolute;--k:1}
+  #titlecard .chip{display:inline-block;font-family:var(--tfont);font-size:44px;color:var(--chipt);background:var(--chip);border-radius:16px;padding:6px 26px 10px;letter-spacing:3px;font-weight:900}
+  #titlecard .t{font-family:var(--tfont);font-size:118px;line-height:1.02;color:var(--tcol);margin-top:22px;text-shadow:0 6px 30px rgba(0,0,0,.45);font-weight:900}
+  #titlecard .bar{height:10px;border-radius:5px;background:var(--bar);margin-top:30px;width:calc(180px * var(--k))}
+  .tc-left{left:0;top:250px;padding:50px 90px 60px 110px;text-align:left;max-width:1150px;background:linear-gradient(90deg,rgba(6,12,28,.72) 0%,rgba(6,12,28,.5) 70%,rgba(6,12,28,0) 100%);border-radius:0 30px 30px 0;transform:translateY(calc(24px * (1 - var(--k))))}
+  .tc-center{left:0;right:0;top:330px;text-align:center;transform:scale(calc(.9 + .1 * var(--k)))}
+  .tc-center .bar{margin-left:auto;margin-right:auto}
+  .tc-plain{left:110px;top:270px;text-align:left;max-width:1200px;transform:translateX(calc(-40px * (1 - var(--k))))}
+  .tc-plain .t{text-shadow:none}
+  #tagline{top:140px;padding:0 200px}
+  #tagline span{display:inline-block;font-family:var(--tfont);font-size:80px;line-height:1.12;color:var(--tcol);text-shadow:0 6px 30px rgba(0,0,0,.6);font-weight:900}
+  #sub{bottom:54px;padding:0 220px}
+  #sub span{display:inline-block;text-wrap:balance;max-width:1300px;font-family:'Fira Sans';font-weight:800;font-size:48px;line-height:1.15;color:#fff;background:rgba(0,0,0,.62);padding:12px 28px 16px;border-radius:16px}
+  .lbl{position:absolute;transform:translate(-50%,-50%);font-family:var(--lblfont);font-weight:800;color:#fff;white-space:nowrap;text-shadow:0 3px 12px rgba(0,0,0,.85);text-align:center;line-height:1.08}
+  .lbl.box{background:var(--lblbg);padding:8px 22px 12px;border-radius:14px;text-shadow:none;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+  .lbl .s{display:block;font-weight:600;font-size:.62em;color:var(--accent);margin-top:4px}
+  #brand{inset:0;background:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center}
+  #brand img{width:860px}
+  #brand .u{font-family:'Anton';font-size:96px;color:#4d64f0;margin-top:30px;letter-spacing:2px}
+  #brand .m{font-family:'Fira Sans';font-weight:700;font-size:56px;color:#5c677d;margin-top:20px}
+  .dot{position:absolute;border-radius:50%}
+  #fade{inset:0;background:#000}
+  /* fuentes desde node_modules (por si el sistema no las tiene) */
+  @font-face{font-family:'Anton';src:url('node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2') format('woff2');font-weight:400}
+  @font-face{font-family:'Fira Sans';src:url('node_modules/@fontsource/fira-sans/files/fira-sans-latin-600-normal.woff2') format('woff2');font-weight:600}
+  @font-face{font-family:'Fira Sans';src:url('node_modules/@fontsource/fira-sans/files/fira-sans-latin-700-normal.woff2') format('woff2');font-weight:700}
+  @font-face{font-family:'Fira Sans';src:url('node_modules/@fontsource/fira-sans/files/fira-sans-latin-800-normal.woff2') format('woff2');font-weight:800}
+  /* formato vertical (Shorts, 1080x1920): zona segura sin la franja inferior ni la columna derecha de botones */
+  body.vert,html:has(body.vert){width:1080px;height:1920px}
+  body.vert #c{width:1080px;height:1920px}
+  body.vert #wm{right:44px;top:150px;border-radius:16px;padding:6px 14px}
+  body.vert #wm img{width:170px}
+  body.vert #wm.nuevo{right:34px;top:136px}
+  body.vert #wm.nuevo img{width:172px}
+  body.vert #step{left:44px;top:150px;gap:14px;max-width:760px;flex-wrap:wrap}
+  body.vert #stepn{font-size:32px}
+  body.vert #stept{font-size:42px}
+  body.vert .tc-left{top:360px;padding:40px 60px 50px 60px;max-width:900px}
+  body.vert .tc-center{top:420px;padding:0 60px}
+  body.vert .tc-plain{left:60px;top:380px;max-width:920px}
+  body.vert #titlecard .t{font-size:104px}
+  body.vert #tagline{top:400px;padding:0 70px}
+  body.vert #tagline span{font-size:76px}
+  body.vert #sub{bottom:560px;padding:0 60px}
+  body.vert #sub span{max-width:930px;font-size:52px}
+  body.vert #brand img{width:760px}
+  body.vert #brand .u{font-size:88px}
+  body.vert #brand .m{font-size:50px}
+</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<div id="bg"></div>
+<canvas id="c" width="1920" height="1080"></canvas>
+<div id="labels" class="ov" style="inset:0"></div>
+<div id="wm" class="nuevo"><img src="logo_esquina.png"></div>
+<div id="step"><div id="stepn"></div><div id="stept"></div></div>
+<div id="titlecard"><div class="chip" id="tchip"></div><div class="t" id="ttitle"></div><div class="bar"></div></div>
+<div id="tagline" class="ov"><span id="tagline_s"></span></div>
+<div id="sub" class="ov"><span></span></div>
+<div id="brand" class="ov"><img src="logo.png"><div class="u">kolegio.cl</div><div class="m">Aprende a tu ritmo</div></div>
+<div id="fade" class="ov"></div>
+<script type="module">
+import { run } from './esp_lib.js';
+const v = new URLSearchParams(location.search).get('v');
+const mod = await import(`./scenes_${v}.js`);
+await run(mod.default);
+</script>
+</body></html>

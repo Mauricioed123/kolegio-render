@@ -1,0 +1,541 @@
+{
+ "code": "m2",
+ "scenes": [
+  {
+   "i": 0,
+   "t0": 2.0,
+   "t1": 23.163
+  },
+  {
+   "i": 1,
+   "t0": 23.163,
+   "t1": 36.174
+  },
+  {
+   "i": 2,
+   "t0": 36.174,
+   "t1": 59.077
+  },
+  {
+   "i": 3,
+   "t0": 59.077,
+   "t1": 78.664
+  },
+  {
+   "i": 4,
+   "t0": 78.664,
+   "t1": 93.322
+  },
+  {
+   "i": 5,
+   "t0": 93.322,
+   "t1": 116.072
+  },
+  {
+   "i": 6,
+   "t0": 116.072,
+   "t1": 131.158
+  },
+  {
+   "i": 7,
+   "t0": 131.158,
+   "t1": 142.043
+  },
+  {
+   "i": 8,
+   "t0": 142.043,
+   "t1": 150.096
+  },
+  {
+   "i": 9,
+   "t0": 150.096,
+   "t1": 158.955
+  }
+ ],
+ "subs": [
+  {
+   "p": 0,
+   "s": 2.4,
+   "e": 4.523,
+   "text": "Septiembre de 2016."
+  },
+  {
+   "p": 0,
+   "s": 4.797,
+   "e": 7.327,
+   "text": "En un hospital de Reno, en Estados Unidos,"
+  },
+  {
+   "p": 0,
+   "s": 7.327,
+   "e": 10.474,
+   "text": "una mujer de setenta años lucha contra una infección."
+  },
+  {
+   "p": 0,
+   "s": 11.041,
+   "e": 12.689,
+   "text": "Los médicos prueban un antibiótico."
+  },
+  {
+   "p": 0,
+   "s": 13.036,
+   "e": 13.66,
+   "text": "No funciona."
+  },
+  {
+   "p": 0,
+   "s": 14.142,
+   "e": 14.687,
+   "text": "Prueban otro."
+  },
+  {
+   "p": 0,
+   "s": 15.138,
+   "e": 15.621,
+   "text": "Tampoco."
+  },
+  {
+   "p": 0,
+   "s": 16.258,
+   "e": 18.062,
+   "text": "Al final prueban veintiséis,"
+  },
+  {
+   "p": 0,
+   "s": 18.062,
+   "e": 20.158,
+   "text": "todos los disponibles en el país."
+  },
+  {
+   "p": 0,
+   "s": 20.51,
+   "e": 22.469,
+   "text": "Ninguno logra detener a la bacteria."
+  },
+  {
+   "p": 1,
+   "s": 23.413,
+   "e": 25.22,
+   "text": "¿Cómo puede un ser vivo tan diminuto"
+  },
+  {
+   "p": 1,
+   "s": 25.22,
+   "e": 26.936,
+   "text": "vencer a toda la medicina moderna?"
+  },
+  {
+   "p": 1,
+   "s": 27.392,
+   "e": 29.153,
+   "text": "La respuesta tiene un nombre"
+  },
+  {
+   "p": 1,
+   "s": 29.153,
+   "e": 31.879,
+   "text": "que quizás asocias con fósiles y dinosaurios:"
+  },
+  {
+   "p": 1,
+   "s": 32.115,
+   "e": 32.748,
+   "text": "evolución."
+  },
+  {
+   "p": 1,
+   "s": 33.258,
+   "e": 34.38,
+   "text": "Y no es historia antigua."
+  },
+  {
+   "p": 1,
+   "s": 34.602,
+   "e": 35.687,
+   "text": "Está pasando ahora mismo."
+  },
+  {
+   "p": 2,
+   "s": 36.424,
+   "e": 38.212,
+   "text": "Empecemos por un error muy común:"
+  },
+  {
+   "p": 2,
+   "s": 38.512,
+   "e": 39.801,
+   "text": "creer que venimos del mono."
+  },
+  {
+   "p": 2,
+   "s": 40.252,
+   "e": 41.861,
+   "text": "Seguro has visto la imagen:"
+  },
+  {
+   "p": 2,
+   "s": 41.861,
+   "e": 42.934,
+   "text": "un mono encorvado"
+  },
+  {
+   "p": 2,
+   "s": 42.934,
+   "e": 45.777,
+   "text": "que se va enderezando hasta convertirse en humano."
+  },
+  {
+   "p": 2,
+   "s": 46.011,
+   "e": 46.624,
+   "text": "Es famosa,"
+  },
+  {
+   "p": 2,
+   "s": 46.87,
+   "e": 47.556,
+   "text": "y está equivocada."
+  },
+  {
+   "p": 2,
+   "s": 48.031,
+   "e": 49.603,
+   "text": "La evolución no es una fila."
+  },
+  {
+   "p": 2,
+   "s": 49.907,
+   "e": 53.59,
+   "text": "Es un árbol. Los chimpancés y nosotros tenemos un antepasado común"
+  },
+  {
+   "p": 2,
+   "s": 53.59,
+   "e": 56.045,
+   "text": "que vivió hace unos siete millones de años."
+  },
+  {
+   "p": 2,
+   "s": 56.347,
+   "e": 57.352,
+   "text": "No somos sus nietos:"
+  },
+  {
+   "p": 2,
+   "s": 57.755,
+   "e": 58.591,
+   "text": "somos sus primos."
+  },
+  {
+   "p": 3,
+   "s": 59.327,
+   "e": 60.818,
+   "text": "¿Y cómo cambia una especie?"
+  },
+  {
+   "p": 3,
+   "s": 61.367,
+   "e": 62.192,
+   "text": "Mira a tu curso:"
+  },
+  {
+   "p": 3,
+   "s": 62.515,
+   "e": 63.743,
+   "text": "nadie es idéntico."
+  },
+  {
+   "p": 3,
+   "s": 63.743,
+   "e": 66.492,
+   "text": "Alturas, colores de pelo, formas de la cara."
+  },
+  {
+   "p": 3,
+   "s": 66.492,
+   "e": 68.48,
+   "text": "Algunas diferencias se heredan."
+  },
+  {
+   "p": 3,
+   "s": 68.956,
+   "e": 70.842,
+   "text": "Si una de ellas ayuda a sobrevivir,"
+  },
+  {
+   "p": 3,
+   "s": 70.842,
+   "e": 73.026,
+   "text": "quienes la tienen dejan más descendencia,"
+  },
+  {
+   "p": 3,
+   "s": 73.329,
+   "e": 75.156,
+   "text": "y esa característica se vuelve más común."
+  },
+  {
+   "p": 3,
+   "s": 75.644,
+   "e": 78.256,
+   "text": "Darwin y Wallace lo llamaron selección natural."
+  },
+  {
+   "p": 4,
+   "s": 78.914,
+   "e": 80.925,
+   "text": "En Inglaterra se pudo ver en vivo."
+  },
+  {
+   "p": 4,
+   "s": 81.265,
+   "e": 83.132,
+   "text": "Durante la Revolución Industrial,"
+  },
+  {
+   "p": 4,
+   "s": 83.132,
+   "e": 85.726,
+   "text": "el humo de las fábricas ennegreció los árboles."
+  },
+  {
+   "p": 4,
+   "s": 85.726,
+   "e": 88.735,
+   "text": "Las polillas claras quedaron a la vista de los pájaros;"
+  },
+  {
+   "p": 4,
+   "s": 88.735,
+   "e": 90.136,
+   "text": "las oscuras, escondidas."
+  },
+  {
+   "p": 4,
+   "s": 90.499,
+   "e": 91.301,
+   "text": "En pocas décadas,"
+  },
+  {
+   "p": 4,
+   "s": 91.546,
+   "e": 93.016,
+   "text": "casi todas eran oscuras."
+  },
+  {
+   "p": 5,
+   "s": 93.572,
+   "e": 94.901,
+   "text": "Ahora volvamos al hospital."
+  },
+  {
+   "p": 5,
+   "s": 95.414,
+   "e": 96.897,
+   "text": "Cuando tomas un antibiótico,"
+  },
+  {
+   "p": 5,
+   "s": 96.897,
+   "e": 98.571,
+   "text": "mueren casi todas las bacterias."
+  },
+  {
+   "p": 5,
+   "s": 98.851,
+   "e": 100.596,
+   "text": "Pero si alguna tiene, por azar,"
+  },
+  {
+   "p": 5,
+   "s": 100.596,
+   "e": 102.7,
+   "text": "una pequeña diferencia que la protege,"
+  },
+  {
+   "p": 5,
+   "s": 103.028,
+   "e": 103.656,
+   "text": "sobrevive."
+  },
+  {
+   "p": 5,
+   "s": 104.098,
+   "e": 106.95,
+   "text": "Y una bacteria puede dividirse cada veinte minutos."
+  },
+  {
+   "p": 5,
+   "s": 106.95,
+   "e": 109.327,
+   "text": "En un día, sus descendientes son millones,"
+  },
+  {
+   "p": 5,
+   "s": 109.327,
+   "e": 110.912,
+   "text": "y todos heredan su defensa."
+  },
+  {
+   "p": 5,
+   "s": 111.499,
+   "e": 113.816,
+   "text": "Lo que en los animales toma miles de años,"
+  },
+  {
+   "p": 5,
+   "s": 113.816,
+   "e": 115.875,
+   "text": "en las bacterias puede tomar semanas."
+  },
+  {
+   "p": 6,
+   "s": 116.322,
+   "e": 119.032,
+   "text": "Por eso es tan peligroso dejar un tratamiento a medias"
+  },
+  {
+   "p": 6,
+   "s": 119.258,
+   "e": 120.677,
+   "text": "o tomar antibióticos sin receta:"
+  },
+  {
+   "p": 6,
+   "s": 121.285,
+   "e": 123.708,
+   "text": "las que sobreviven son justamente las más fuertes."
+  },
+  {
+   "p": 6,
+   "s": 124.234,
+   "e": 126.668,
+   "text": "Los médicos las llaman superbacterias,"
+  },
+  {
+   "p": 6,
+   "s": 126.668,
+   "e": 129.399,
+   "text": "y se consideran una de las mayores amenazas"
+  },
+  {
+   "p": 6,
+   "s": 129.399,
+   "e": 130.883,
+   "text": "para la salud mundial."
+  },
+  {
+   "p": 7,
+   "s": 131.408,
+   "e": 132.939,
+   "text": "Ojo con un detalle:"
+  },
+  {
+   "p": 7,
+   "s": 132.939,
+   "e": 136.072,
+   "text": "la bacteria no decide volverse resistente."
+  },
+  {
+   "p": 7,
+   "s": 136.072,
+   "e": 138.23,
+   "text": "Nadie evoluciona por querer."
+  },
+  {
+   "p": 7,
+   "s": 138.558,
+   "e": 141.544,
+   "text": "Simplemente, sobreviven los que ya eran distintos."
+  },
+  {
+   "p": 8,
+   "s": 142.293,
+   "e": 143.6,
+   "text": "Te dejo una pregunta:"
+  },
+  {
+   "p": 8,
+   "s": 143.6,
+   "e": 145.288,
+   "text": "si las bacterias evolucionan"
+  },
+  {
+   "p": 8,
+   "s": 145.508,
+   "e": 147.766,
+   "text": "tan rápido, ¿qué crees que debemos hacer"
+  },
+  {
+   "p": 8,
+   "s": 147.766,
+   "e": 149.762,
+   "text": "para no quedarnos sin antibióticos?"
+  },
+  {
+   "p": 9,
+   "s": 150.346,
+   "e": 152.925,
+   "text": "La evolución no está solo en los libros."
+  },
+  {
+   "p": 9,
+   "s": 153.168,
+   "e": 154.071,
+   "text": "Está en tu cuerpo,"
+  },
+  {
+   "p": 9,
+   "s": 154.294,
+   "e": 156.755,
+   "text": "en tu casa y en cada receta médica."
+  }
+ ],
+ "para": [
+  [
+   2.4,
+   22.469
+  ],
+  [
+   23.413,
+   35.687
+  ],
+  [
+   36.424,
+   58.591
+  ],
+  [
+   59.327,
+   78.256
+  ],
+  [
+   78.914,
+   93.016
+  ],
+  [
+   93.572,
+   115.875
+  ],
+  [
+   116.322,
+   130.883
+  ],
+  [
+   131.408,
+   141.544
+  ],
+  [
+   142.293,
+   149.762
+  ],
+  [
+   150.346,
+   156.755
+  ]
+ ],
+ "outro": 158.955,
+ "total": 163.955,
+ "voiceOffset": 2.4,
+ "audio": "m2.wav"
+}
