@@ -53,11 +53,22 @@ jobs:
       - name: Python para audio
         run: pip install --quiet numpy scipy soundfile pillow imageio-ffmpeg
 
+      - name: ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg > /dev/null
+
       - name: Archivos del video
         run: cp trabajo/* motor/
 
       - name: Render
         run: cd motor && python renderizar.py "${{ inputs.codigo }}" "${{ inputs.modo }}" ${{ inputs.tiempos }} --procesos ${{ inputs.procesos }}
+
+      - name: Diagnostico si falla
+        if: failure()
+        run: |
+          echo '--- registro de captura ---'
+          cat motor/render_*.log 2>/dev/null || true
+          echo '--- ffmpeg ---'
+          which ffmpeg && ffmpeg -version | head -1
 
       - name: Guardar video
         if: inputs.modo == 'video'
