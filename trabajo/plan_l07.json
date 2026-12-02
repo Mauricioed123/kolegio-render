@@ -42,10 +42,7 @@
     {"desde": "La próxima vez que recibas", "tipo": "propio", "fn": "t15"},
     {"desde": "El terremoto ya había empezado", "tipo": "foto", "archivo": "imagenes/19_openverse_102cf565-4a6b-44b0-9231-505e7f2a7654.jpg", "mov": "acercar", "foco": [0.5, 0.72]},
     {"desde": "Y si te llega", "tipo": "propio", "fn": "t16"},
-    {"desde": "Revisa que las alertas", "tomas": [
-      {"tipo": "foto", "archivo": "imagenes/21_pixabay_1894723.jpg", "mov": "acercar", "foco": [0.55, 0.55], "peso": 1},
-      {"tipo": "foto", "archivo": "imagenes/20_pixabay_1665892.jpg", "mov": "alejar", "foco": [0.5, 0.5], "peso": 1}
-    ]},
+    {"desde": "Revisa que las alertas", "tipo": "foto", "archivo": "imagenes/21_pixabay_1894723.jpg", "mov": "acercar", "foco": [0.55, 0.55]},
     {"desde": "Son diez segundos", "tipo": "propio", "fn": "t17"}
   ]
 }
