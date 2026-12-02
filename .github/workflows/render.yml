@@ -19,6 +19,10 @@ on:
         description: 'Segundos para el modo fotos (ej. "3" o "5 20 40")'
         required: false
         default: '3'
+      procesos:
+        description: 'Procesos de captura (2 en repo privado de 2 núcleos, 4 en público)'
+        required: false
+        default: '2'
 
 # Un solo render a la vez: dos en paralelo gastarían el doble y podrían pisarse.
 concurrency:
@@ -53,7 +57,7 @@ jobs:
         run: cp trabajo/* motor/
 
       - name: Render
-        run: cd motor && python renderizar.py "${{ inputs.codigo }}" "${{ inputs.modo }}" ${{ inputs.tiempos }}
+        run: cd motor && python renderizar.py "${{ inputs.codigo }}" "${{ inputs.modo }}" ${{ inputs.tiempos }} --procesos ${{ inputs.procesos }}
 
       - name: Guardar video
         if: inputs.modo == 'video'
