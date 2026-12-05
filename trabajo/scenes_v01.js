@@ -208,30 +208,44 @@ export default async function build(A) {
       // calle
       g.fillStyle = '#081a29'; g.fillRect(0, base, W, H - base);
       L(0, base, W, base, 4, PAL.agua, .8);
-      for (let i = 0; i < 4; i++) {
-        const x = 300 + i * 400 + Math.sin(lt * 5 + i) * 10, y = base - 40;
-        g.fillStyle = PAL.hueso;
-        g.beginPath(); g.arc(x, y - 30, 10, 0, 7); g.fill();
-        g.fillRect(x - 6, y - 18, 12, 34);
-        g.fillRect(x - 12, y + 16, 9, 18); g.fillRect(x + 3, y + 16, 9, 18);
+      for (let i = 0; i < 5; i++) {
+        const x = 240 + i * 350 + Math.sin(lt * 5 + i) * 12, y = base;
+        const caido = i === 3;
+        const tilt = caido ? 1.42 : (0.16 + 0.1 * Math.sin(lt * 3 + i)) * (i % 2 ? 1 : -1);
+        g.save(); g.translate(x, y - (caido ? 6 : 0)); g.rotate(tilt);
+        g.fillStyle = PAL.hueso; g.strokeStyle = PAL.hueso; g.lineCap = 'round';
+        g.beginPath(); g.arc(0, -98, 13, 0, 7); g.fill();          // cabeza
+        g.fillRect(-10, -86, 20, 50);                               // torso
+        L(-7, -40, -22, -2, 8, PAL.hueso); L(7, -40, 22, -2, 8, PAL.hueso);   // piernas abiertas
+        L(-10, -74, -34, -50, 7, PAL.hueso); L(10, -74, 34, -50, 7, PAL.hueso); // brazos
+        g.restore();
       }
       MAY('nadie podía quedarse de pie', 120, 190, 42, PAL.hueso, { fam: '"Fira Sans"', peso: 700 });
     },
     // 5 — el rio
     (t, lt, u) => {
       BG(PAL.prof); grano(.04);
-      g.fillStyle = '#0b2236'; g.fillRect(0, 620, W, 460);
-      for (let i = 0; i < 7; i++) { g.fillStyle = '#0a1d2d'; g.fillRect(120 + i * 250, 700, 150, 300); }
-      const alza = 180 * ease(lt / 1.8);
-      g.fillStyle = 'rgba(29,79,110,.92)';
-      g.beginPath(); g.moveTo(0, 640 - alza);
-      for (let x = 0; x <= W; x += 40) g.lineTo(x, 640 - alza + Math.sin(x * .01 + lt * 2) * 9);
+      // pueblo: casas con ventanas encendidas
+      for (let i = 0; i < 7; i++) {
+        const x = 120 + i * 250, w = 160, h = 210 + (i % 3) * 40;
+        g.fillStyle = '#173b52'; g.fillRect(x, 700 - h, w, h + 200);
+        g.fillStyle = 'rgba(217,155,60,.78)';
+        g.fillRect(x + 24, 700 - h + 40, 34, 34); g.fillRect(x + 92, 700 - h + 40, 34, 34);
+        g.fillStyle = 'rgba(217,155,60,.32)';
+        g.fillRect(x + 24, 700 - h + 110, 34, 34);
+        g.fillStyle = '#0b2236';
+        g.beginPath(); g.moveTo(x - 10, 700 - h); g.lineTo(x + w / 2, 700 - h - 52); g.lineTo(x + w + 10, 700 - h); g.closePath(); g.fill();
+      }
+      const alza = 200 * ease(lt / 2.0);
+      g.fillStyle = 'rgba(29,79,110,.88)';
+      g.beginPath(); g.moveTo(0, 760 - alza);
+      for (let x = 0; x <= W; x += 40) g.lineTo(x, 760 - alza + Math.sin(x * .01 + lt * 2) * 9);
       g.lineTo(W, H); g.lineTo(0, H); g.closePath(); g.fill();
-      g.save(); g.strokeStyle = '#6fa7c4'; g.lineWidth = 4; g.globalAlpha = .8;
-      g.beginPath(); g.moveTo(0, 640 - alza);
-      for (let x = 0; x <= W; x += 40) g.lineTo(x, 640 - alza + Math.sin(x * .01 + lt * 2) * 9);
+      g.save(); g.strokeStyle = '#8fc0d6'; g.lineWidth = 5; g.globalAlpha = .85;
+      g.beginPath(); g.moveTo(0, 760 - alza);
+      for (let x = 0; x <= W; x += 40) g.lineTo(x, 760 - alza + Math.sin(x * .01 + lt * 2) * 9);
       g.stroke(); g.restore();
-      MAY('el río se salió de su cauce', 120, 220, 40, PAL.hueso, { fam: '"Fira Sans"', peso: 700 });
+      MAY('el río se salió de su cauce', 120, 200, 42, PAL.hueso, { fam: '"Fira Sans"', peso: 700 });
     },
     // 6 — los barcos en el pasto
     (t, lt, u) => {
