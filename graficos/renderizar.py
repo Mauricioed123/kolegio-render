@@ -75,6 +75,16 @@ try:
         print('audio listo')
     elif a.modo == 'union':
         unir(json.load(open(f'tl_{code}.json', encoding='utf-8')))
+    elif a.modo == 'tramo':
+        # Una máquina de las tres: captura las piezas que le tocan (tramo i de n), con HILOS procesos.
+        navegador(); srv = servidor()
+        i, n, H = int(a.tiempos[0]), int(a.tiempos[1]), a.procesos
+        ps = []
+        for k in range(H):
+            ps.append(subprocess.Popen([NODE, 'cap.mjs', code, 'video', str(i * H + k), str(n * H)], env=ENV, stdout=open(f'render_{i}_{k}.log', 'w'), stderr=subprocess.STDOUT)); time.sleep(4)
+        codigos = [p.wait() for p in ps]
+        if any(codigos): sys.exit(f'Falló la captura del tramo {i} (ver render_{i}_N.log): {codigos}')
+        print(f'tramo {i} listo')
     elif a.modo == 'fotos':
         navegador(); srv = servidor()
         subprocess.run([NODE, 'cap.mjs', code, 'stills'] + a.tiempos, env=ENV, check=True)
