@@ -25,7 +25,7 @@ on:
         required: false
         default: '3'
       procesos:
-        description: 'Procesos de captura'
+        description: 'Procesos de captura por máquina (modo video)'
         required: false
         default: '4'
 
@@ -36,65 +36,145 @@ concurrency:
 permissions:
   contents: read
 
+env:
+  TRAMOS: 3      # máquinas que capturan en paralelo
+  HILOS: 4       # procesos por máquina (el runner tiene 4 núcleos)
+
 jobs:
-  render:
+  # ---------------------------------------------------------------- fotos y qc
+  estudio:
+    if: inputs.modo != 'video'
     runs-on: ubuntu-latest
-    # TOPE DURO: ninguna ejecución puede pasar de 45 minutos, aunque se cuelgue.
-    timeout-minutes: 45
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-node@v4
-        with:
-          node-version: '24'
-
+        with: { node-version: '24' }
       - name: Dependencias del motor
         run: cd ${{ inputs.motor }} && npm install --no-audit --no-fund
-
       - name: Navegador
         run: cd ${{ inputs.motor }} && npx playwright install --with-deps chromium
-
       - name: Python para audio
         run: pip install --quiet numpy scipy soundfile pillow imageio-ffmpeg
-
       - name: ffmpeg
         run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg > /dev/null
-
       - name: Archivos del video
         run: cp -a trabajo/. ${{ inputs.motor }}/
-
       - name: Render
         run: |
           cd ${{ inputs.motor }}
-          python renderizar.py "${{ inputs.codigo }}" "${{ inputs.modo }}" ${{ inputs.tiempos }} --procesos ${{ inputs.procesos }} > render_stdout.log 2>&1 &
-          PID=$!
-          while kill -0 $PID 2>/dev/null; do
-            sleep 30
-            echo "piezas terminadas: $(ls *_p*.mp4 2>/dev/null | wc -l) | $(date +%H:%M:%S)"
-          done
-          wait $PID
-          tail -15 render_stdout.log
-
-      - name: Diagnostico si falla
-        if: failure()
-        run: |
-          echo '--- registro de captura ---'
-          cat ${{ inputs.motor }}/render_*.log 2>/dev/null || true
-          echo '--- salida ---'
-          cat ${{ inputs.motor }}/render_stdout.log 2>/dev/null || true
-
-      - name: Guardar video
-        if: inputs.modo == 'video'
-        uses: actions/upload-artifact@v4
-        with:
-          name: video-${{ inputs.codigo }}
-          path: ${{ inputs.motor }}/${{ inputs.codigo }}_final.mp4
-          retention-days: 1
-
+          python renderizar.py "${{ inputs.codigo }}" "${{ inputs.modo }}" ${{ inputs.tiempos }} --procesos ${{ inputs.procesos }}
       - name: Guardar fotos de prueba
         if: inputs.modo == 'fotos'
         uses: actions/upload-artifact@v4
         with:
           name: fotos-${{ inputs.codigo }}
           path: ${{ inputs.motor }}/st_*.jpg
+          retention-days: 1
+
+  # ---------------------------------------------------------------- 1) audio
+  audio:
+    if: inputs.modo == 'video'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Python para audio
+        run: pip install --quiet numpy scipy soundfile pillow imageio-ffmpeg
+      - name: ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg > /dev/null
+      - name: Archivos del video
+        run: cp -a trabajo/. ${{ inputs.motor }}/
+      - name: Música y efectos
+        run: cd ${{ inputs.motor }} && python renderizar.py "${{ inputs.codigo }}" audio
+      - name: Guardar audio
+        uses: actions/upload-artifact@v4
+        with:
+          name: audio-${{ inputs.codigo }}
+          path: |
+            ${{ inputs.motor }}/music_${{ inputs.codigo }}.wav
+            ${{ inputs.motor }}/sfx_${{ inputs.codigo }}.wav
+            ${{ inputs.motor }}/voice_${{ inputs.codigo }}.wav
+          if-no-files-found: ignore
+          retention-days: 1
+
+  # ---------------------------------------------------------------- 2) captura
+  captura:
+    if: inputs.modo == 'video'
+    needs: audio
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        tramo: [0, 1, 2]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '24' }
+      - name: Dependencias del motor
+        run: cd ${{ inputs.motor }} && npm install --no-audit --no-fund
+      - name: Navegador
+        run: cd ${{ inputs.motor }} && npx playwright install --with-deps chromium
+      - name: Python para audio
+        run: pip install --quiet numpy scipy soundfile pillow imageio-ffmpeg
+      - name: ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg > /dev/null
+      - name: Archivos del video
+        run: cp -a trabajo/. ${{ inputs.motor }}/
+      - name: Capturar tramo ${{ matrix.tramo }}
+        run: |
+          cd ${{ inputs.motor }}
+          H=${{ env.HILOS }}; T=${{ env.TRAMOS }}
+          for k in $(seq 0 $((H-1))); do
+            node cap.mjs "${{ inputs.codigo }}" video $(( ${{ matrix.tramo }} * H + k )) $(( H * T )) > render_$k.log 2>&1 &
+            sleep 4
+          done
+          wait
+          tail -3 render_0.log || true
+          ls -1 ${{ inputs.codigo }}_p*.mp4 | wc -l
+      - name: Guardar piezas
+        uses: actions/upload-artifact@v4
+        with:
+          name: piezas-${{ inputs.codigo }}-${{ matrix.tramo }}
+          path: |
+            ${{ inputs.motor }}/${{ inputs.codigo }}_p*.mp4
+            ${{ inputs.motor }}/${{ inputs.codigo }}_parts.txt
+          retention-days: 1
+
+  # ---------------------------------------------------------------- 3) unión
+  union:
+    if: inputs.modo == 'video'
+    needs: captura
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Python para audio
+        run: pip install --quiet numpy scipy soundfile pillow imageio-ffmpeg
+      - name: ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg > /dev/null
+      - name: Archivos del video
+        run: cp -a trabajo/. ${{ inputs.motor }}/
+      - name: Bajar piezas
+        uses: actions/download-artifact@v4
+        with:
+          pattern: piezas-${{ inputs.codigo }}-*
+          path: ${{ inputs.motor }}
+          merge-multiple: true
+      - name: Bajar audio
+        uses: actions/download-artifact@v4
+        with:
+          name: audio-${{ inputs.codigo }}
+          path: ${{ inputs.motor }}
+      - name: Unir y mezclar
+        run: |
+          cd ${{ inputs.motor }}
+          ls -1 ${{ inputs.codigo }}_p*.mp4 | wc -l
+          python renderizar.py "${{ inputs.codigo }}" union
+      - name: Guardar video
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ inputs.codigo }}
+          path: ${{ inputs.motor }}/${{ inputs.codigo }}_final.mp4
           retention-days: 1
