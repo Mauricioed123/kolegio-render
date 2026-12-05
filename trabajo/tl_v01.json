@@ -1,0 +1,745 @@
+{
+ "code": "v01",
+ "scenes": [
+  {
+   "i": 0,
+   "t0": 0.0,
+   "t1": 3.34
+  },
+  {
+   "i": 1,
+   "t0": 3.34,
+   "t1": 10.8
+  },
+  {
+   "i": 2,
+   "t0": 10.8,
+   "t1": 16.45
+  },
+  {
+   "i": 3,
+   "t0": 16.45,
+   "t1": 22.12
+  },
+  {
+   "i": 4,
+   "t0": 22.12,
+   "t1": 27.01
+  },
+  {
+   "i": 5,
+   "t0": 27.01,
+   "t1": 29.58
+  },
+  {
+   "i": 6,
+   "t0": 29.58,
+   "t1": 34.12
+  },
+  {
+   "i": 7,
+   "t0": 34.12,
+   "t1": 37.89
+  },
+  {
+   "i": 8,
+   "t0": 37.89,
+   "t1": 39.85
+  },
+  {
+   "i": 9,
+   "t0": 39.85,
+   "t1": 46.77
+  },
+  {
+   "i": 10,
+   "t0": 46.77,
+   "t1": 52.2
+  },
+  {
+   "i": 11,
+   "t0": 52.2,
+   "t1": 55.49
+  },
+  {
+   "i": 12,
+   "t0": 55.49,
+   "t1": 63.56
+  },
+  {
+   "i": 13,
+   "t0": 63.56,
+   "t1": 64.09
+  },
+  {
+   "i": 14,
+   "t0": 64.09,
+   "t1": 68.14
+  },
+  {
+   "i": 15,
+   "t0": 68.14,
+   "t1": 70.63
+  },
+  {
+   "i": 16,
+   "t0": 70.63,
+   "t1": 76.16
+  },
+  {
+   "i": 17,
+   "t0": 76.16,
+   "t1": 82.79
+  },
+  {
+   "i": 18,
+   "t0": 82.79,
+   "t1": 86.94
+  },
+  {
+   "i": 19,
+   "t0": 86.94,
+   "t1": 92.74
+  },
+  {
+   "i": 20,
+   "t0": 92.74,
+   "t1": 96.82
+  },
+  {
+   "i": 21,
+   "t0": 96.82,
+   "t1": 100.4
+  },
+  {
+   "i": 22,
+   "t0": 100.4,
+   "t1": 105.47
+  },
+  {
+   "i": 23,
+   "t0": 105.47,
+   "t1": 111.6
+  },
+  {
+   "i": 24,
+   "t0": 111.6,
+   "t1": 114.61
+  },
+  {
+   "i": 25,
+   "t0": 114.61,
+   "t1": 117.8
+  },
+  {
+   "i": 26,
+   "t0": 117.8,
+   "t1": 121.74
+  },
+  {
+   "i": 27,
+   "t0": 121.74,
+   "t1": 124.74
+  },
+  {
+   "i": 28,
+   "t0": 124.74,
+   "t1": 131.11
+  },
+  {
+   "i": 29,
+   "t0": 131.11,
+   "t1": 135.59
+  },
+  {
+   "i": 30,
+   "t0": 135.59,
+   "t1": 141.24
+  },
+  {
+   "i": 31,
+   "t0": 141.24,
+   "t1": 144.28
+  },
+  {
+   "i": 32,
+   "t0": 144.28,
+   "t1": 151.85
+  },
+  {
+   "i": 33,
+   "t0": 151.85,
+   "t1": 155.13
+  },
+  {
+   "i": 34,
+   "t0": 155.13,
+   "t1": 159.4
+  },
+  {
+   "i": 35,
+   "t0": 159.4,
+   "t1": 161.22
+  },
+  {
+   "i": 36,
+   "t0": 161.22,
+   "t1": 167.19
+  },
+  {
+   "i": 37,
+   "t0": 167.19,
+   "t1": 173.37
+  }
+ ],
+ "subs": [
+  {
+   "p": 0,
+   "s": 0.13,
+   "e": 0.9,
+   "text": "Una línea recta."
+  },
+  {
+   "p": 0,
+   "s": 0.93,
+   "e": 3.56,
+   "text": "Eso dibuja el mar cuando está quieto."
+  },
+  {
+   "p": 1,
+   "s": 3.59,
+   "e": 6.62,
+   "text": "El 22 de mayo de 1960,"
+  },
+  {
+   "p": 1,
+   "s": 6.65,
+   "e": 11.02,
+   "text": "a las tres y once de la tarde, esa línea se rompió."
+  },
+  {
+   "p": 2,
+   "s": 11.05,
+   "e": 15.11,
+   "text": "En Valdivia, en el sur de Chile,"
+  },
+  {
+   "p": 2,
+   "s": 15.14,
+   "e": 16.67,
+   "text": "el suelo se movió diez minutos."
+  },
+  {
+   "p": 3,
+   "s": 16.7,
+   "e": 19.37,
+   "text": "Diez no es una forma de hablar:"
+  },
+  {
+   "p": 3,
+   "s": 20.03,
+   "e": 22.34,
+   "text": "diez minutos seguidos, sin pausa para respirar."
+  },
+  {
+   "p": 4,
+   "s": 22.37,
+   "e": 26.47,
+   "text": "La gente salió a la calle y no podía quedarse de pie."
+  },
+  {
+   "p": 5,
+   "s": 27.26,
+   "e": 29.8,
+   "text": "El río se salió de su cauce."
+  },
+  {
+   "p": 6,
+   "s": 29.83,
+   "e": 32.53,
+   "text": "Los barcos de carga quedaron en el pasto,"
+  },
+  {
+   "p": 6,
+   "s": 32.56,
+   "e": 34.34,
+   "text": "donde antes había agua."
+  },
+  {
+   "p": 7,
+   "s": 34.37,
+   "e": 38.11,
+   "text": "Las casas de madera se movieron enteras antes de caer."
+  },
+  {
+   "p": 8,
+   "s": 38.14,
+   "e": 40.07,
+   "text": "Y no fue un terremoto."
+  },
+  {
+   "p": 9,
+   "s": 40.1,
+   "e": 41.92,
+   "text": "Fueron treinta y siete,"
+  },
+  {
+   "p": 9,
+   "s": 41.95,
+   "e": 43.59,
+   "text": "encadenados a lo largo de mil"
+  },
+  {
+   "p": 9,
+   "s": 43.62,
+   "e": 45.08,
+   "text": "trescientos cincuenta kilómetros de costa."
+  },
+  {
+   "p": 9,
+   "s": 46.02,
+   "e": 46.99,
+   "text": "Uno empujaba al siguiente."
+  },
+  {
+   "p": 10,
+   "s": 47.02,
+   "e": 50.08,
+   "text": "El primero abrió el suelo y el"
+  },
+  {
+   "p": 10,
+   "s": 50.11,
+   "e": 51.55,
+   "text": "último todavía lo estaba cerrando."
+  },
+  {
+   "p": 11,
+   "s": 52.45,
+   "e": 55.71,
+   "text": "A las pocas horas, el mar se retiró."
+  },
+  {
+   "p": 12,
+   "s": 55.74,
+   "e": 58.25,
+   "text": "Hubo quien caminó hasta donde antes había agua,"
+  },
+  {
+   "p": 12,
+   "s": 58.28,
+   "e": 63.78,
+   "text": "a mirar el fondo, a recoger lo que estaba en el suelo."
+  },
+  {
+   "p": 13,
+   "s": 63.81,
+   "e": 64.31,
+   "text": "Después volvió."
+  },
+  {
+   "p": 14,
+   "s": 64.34,
+   "e": 65.9,
+   "text": "Los mareógrafos de medio mundo dibujaron"
+  },
+  {
+   "p": 14,
+   "s": 65.93,
+   "e": 68.37,
+   "text": "la misma ola con horas de diferencia."
+  },
+  {
+   "p": 15,
+   "s": 68.4,
+   "e": 70.85,
+   "text": "En Valdivia, en Hawái, en Japón:"
+  },
+  {
+   "p": 16,
+   "s": 70.88,
+   "e": 75.98,
+   "text": "el mismo papel, el mismo trazo, la misma subida y bajada."
+  },
+  {
+   "p": 17,
+   "s": 76.41,
+   "e": 78.93,
+   "text": "La ola no se quedó en Chile."
+  },
+  {
+   "p": 17,
+   "s": 78.96,
+   "e": 82.25,
+   "text": "Cruzó el Pacífico a la velocidad de un avión."
+  },
+  {
+   "p": 18,
+   "s": 83.04,
+   "e": 84.65,
+   "text": "Quince horas después llegó a Hawái."
+  },
+  {
+   "p": 18,
+   "s": 85.24,
+   "e": 86.66,
+   "text": "En Hilo avisaron a tiempo."
+  },
+  {
+   "p": 19,
+   "s": 87.18,
+   "e": 88.41,
+   "text": "Murieron sesenta y una personas,"
+  },
+  {
+   "p": 19,
+   "s": 88.44,
+   "e": 92.97,
+   "text": "muchas porque habían bajado a mirar el mar que se retiraba."
+  },
+  {
+   "p": 20,
+   "s": 93.0,
+   "e": 97.04,
+   "text": "A Japón llegó al día siguiente, con olas de seis metros."
+  },
+  {
+   "p": 21,
+   "s": 97.07,
+   "e": 99.01,
+   "text": "Cerca de ciento cuarenta muertos,"
+  },
+  {
+   "p": 21,
+   "s": 99.04,
+   "e": 100.63,
+   "text": "a diecisiete mil kilómetros del epicentro."
+  },
+  {
+   "p": 22,
+   "s": 100.66,
+   "e": 102.73,
+   "text": "Del otro lado del mundo,"
+  },
+  {
+   "p": 22,
+   "s": 102.76,
+   "e": 105.69,
+   "text": "y por una ola que llevaba un día viajando."
+  },
+  {
+   "p": 23,
+   "s": 105.72,
+   "e": 108.57,
+   "text": "En la costa de Chile el suelo bajó"
+  },
+  {
+   "p": 23,
+   "s": 108.6,
+   "e": 111.82,
+   "text": "dos metros y no volvió a subir."
+  },
+  {
+   "p": 24,
+   "s": 111.85,
+   "e": 114.83,
+   "text": "Hay calles que hoy siguen bajo el agua."
+  },
+  {
+   "p": 25,
+   "s": 114.86,
+   "e": 118.02,
+   "text": "Y el recuento de muertos pasó de mil."
+  },
+  {
+   "p": 26,
+   "s": 118.05,
+   "e": 120.46,
+   "text": "El número del terremoto era otro:"
+  },
+  {
+   "p": 26,
+   "s": 121.18,
+   "e": 121.96,
+   "text": "nueve coma cinco."
+  },
+  {
+   "p": 27,
+   "s": 121.99,
+   "e": 124.96,
+   "text": "El más grande del que se tenga registro."
+  },
+  {
+   "p": 28,
+   "s": 124.99,
+   "e": 127.41,
+   "text": "Pero ese nueve coma cinco no existía en 1960."
+  },
+  {
+   "p": 28,
+   "s": 128.13,
+   "e": 130.67,
+   "text": "Los instrumentos de la época no alcanzaban a dibujarlo:"
+  },
+  {
+   "p": 29,
+   "s": 131.36,
+   "e": 134.54,
+   "text": "la aguja llegaba al borde del papel y ahí se quedaba,"
+  },
+  {
+   "p": 29,
+   "s": 134.57,
+   "e": 134.92,
+   "text": "temblando."
+  },
+  {
+   "p": 30,
+   "s": 135.84,
+   "e": 137.13,
+   "text": "Durante años, en los catálogos,"
+  },
+  {
+   "p": 30,
+   "s": 137.16,
+   "e": 138.96,
+   "text": "este terremoto figuró con ocho coma cinco."
+  },
+  {
+   "p": 30,
+   "s": 138.99,
+   "e": 141.46,
+   "text": "La cifra se corrigió mucho después."
+  },
+  {
+   "p": 31,
+   "s": 141.49,
+   "e": 143.94,
+   "text": "La verdadera salió de otro lado."
+  },
+  {
+   "p": 31,
+   "s": 143.97,
+   "e": 144.5,
+   "text": "Del ruido."
+  },
+  {
+   "p": 32,
+   "s": 144.53,
+   "e": 149.19,
+   "text": "Después del sismo, el planeta entero siguió vibrando,"
+  },
+  {
+   "p": 32,
+   "s": 149.22,
+   "e": 152.07,
+   "text": "como un vaso que alguien golpea y deja sonando."
+  },
+  {
+   "p": 33,
+   "s": 152.1,
+   "e": 155.35,
+   "text": "Los sismógrafos de California y del Perú lo registraron."
+  },
+  {
+   "p": 34,
+   "s": 155.38,
+   "e": 157.3,
+   "text": "Fue la primera vez que se pudo"
+  },
+  {
+   "p": 34,
+   "s": 158.08,
+   "e": 159.62,
+   "text": "escuchar cómo suena la Tierra completa."
+  },
+  {
+   "p": 35,
+   "s": 159.65,
+   "e": 161.44,
+   "text": "Para entonces ya no importaba el número."
+  },
+  {
+   "p": 36,
+   "s": 161.47,
+   "e": 164.02,
+   "text": "El mar había hecho lo suyo,"
+  },
+  {
+   "p": 36,
+   "s": 164.05,
+   "e": 167.41,
+   "text": "sin esperar a que alguien lo midiera."
+  },
+  {
+   "p": 37,
+   "s": 167.44,
+   "e": 169.47,
+   "text": "El número se corrigió."
+  },
+  {
+   "p": 37,
+   "s": 169.5,
+   "e": 171.32,
+   "text": "El mar, no."
+  }
+ ],
+ "para": [
+  [
+   0.0,
+   3.34
+  ],
+  [
+   3.34,
+   10.8
+  ],
+  [
+   10.8,
+   16.45
+  ],
+  [
+   16.45,
+   22.12
+  ],
+  [
+   22.12,
+   27.01
+  ],
+  [
+   27.01,
+   29.58
+  ],
+  [
+   29.58,
+   34.12
+  ],
+  [
+   34.12,
+   37.89
+  ],
+  [
+   37.89,
+   39.85
+  ],
+  [
+   39.85,
+   46.77
+  ],
+  [
+   46.77,
+   52.2
+  ],
+  [
+   52.2,
+   55.49
+  ],
+  [
+   55.49,
+   63.56
+  ],
+  [
+   63.56,
+   64.09
+  ],
+  [
+   64.09,
+   68.14
+  ],
+  [
+   68.14,
+   70.63
+  ],
+  [
+   70.63,
+   76.16
+  ],
+  [
+   76.16,
+   82.79
+  ],
+  [
+   82.79,
+   86.94
+  ],
+  [
+   86.94,
+   92.74
+  ],
+  [
+   92.74,
+   96.82
+  ],
+  [
+   96.82,
+   100.4
+  ],
+  [
+   100.4,
+   105.47
+  ],
+  [
+   105.47,
+   111.6
+  ],
+  [
+   111.6,
+   114.61
+  ],
+  [
+   114.61,
+   117.8
+  ],
+  [
+   117.8,
+   121.74
+  ],
+  [
+   121.74,
+   124.74
+  ],
+  [
+   124.74,
+   131.11
+  ],
+  [
+   131.11,
+   135.59
+  ],
+  [
+   135.59,
+   141.24
+  ],
+  [
+   141.24,
+   144.28
+  ],
+  [
+   144.28,
+   151.85
+  ],
+  [
+   151.85,
+   155.13
+  ],
+  [
+   155.13,
+   159.4
+  ],
+  [
+   159.4,
+   161.22
+  ],
+  [
+   161.22,
+   167.19
+  ],
+  [
+   167.19,
+   173.37
+  ]
+ ],
+ "outro": 173.37,
+ "total": 178.37,
+ "voiceOffset": 0.0,
+ "audio": "voice_v01.wav"
+}
