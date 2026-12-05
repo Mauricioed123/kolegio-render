@@ -1,5 +1,5 @@
-import json as _j
-_W = _j.load(open('/home/claude/esp/warp_m1.json'))
+import json as _j, os
+_W = _j.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'warp_m1.json'), encoding='utf-8'))
 def Wp(i, t):
     P = _W[i]['pts']
     if t <= P[0][0]: return P[0][1] + t - P[0][0]
