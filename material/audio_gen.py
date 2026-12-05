@@ -51,7 +51,7 @@ STY = {
 st = STY.get(code, dict(bpm=88, prog=[[53,57,60,64],[45,48,52,55],[50,53,57,60],[46,50,53,57]], pad=.026, bass=.22, kick=.28, snare=.06, hat=.035, arp='sine', arpg=.06, pat=[0,2,1,3,2,1,3,2]))
 BPM = st['bpm']; beat = 60 / BPM; bar = 4 * beat; prog = st['prog']
 mus = np.zeros(N)
-T0 = tl['scenes'][0]['t0']; TE = tl['outro']
+T0 = max(0.9, tl['scenes'][0]['t0']); TE = tl['outro']
 def chord(t): return prog[int((t - T0) // (2 * bar)) % len(prog)]
 t = T0 - 0.5
 while t < TE:
