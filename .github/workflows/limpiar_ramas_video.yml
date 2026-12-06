@@ -1,0 +1,82 @@
+name: limpiar ramas video
+
+# Borra solas las ramas temporales "video-<código>" (ej. video-l11) cuyo último
+# cambio tiene más de 24 horas, y los artefactos (descargas) de más de 24 horas.
+# Nunca toca "main" ni ninguna rama que no empiece con "video-".
+on:
+  schedule:
+    - cron: '17 * * * *'   # cada hora (minuto 17)
+  workflow_dispatch:
+    inputs:
+      horas:
+        description: 'Borrar lo que tenga más de estas horas'
+        required: false
+        default: '24'
+
+concurrency:
+  group: limpiar-ramas-video
+  cancel-in-progress: false
+
+permissions:
+  contents: write   # para borrar ramas
+  actions: write    # para borrar artefactos
+
+jobs:
+  limpiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Borrar ramas video-* viejas
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          HORAS: ${{ inputs.horas || '24' }}
+        run: |
+          set -euo pipefail
+          limite=$(( $(date -u +%s) - HORAS * 3600 ))
+          echo "Borrando ramas video-* con último cambio de más de ${HORAS} h"
+          page=1
+          ramas=""
+          while :; do
+            lote=$(gh api "repos/$REPO/branches?per_page=100&page=$page" --jq '.[] | select(.protected | not) | .name')
+            [ -z "$lote" ] && break
+            ramas="$ramas"$'\n'"$lote"
+            page=$((page+1))
+          done
+          for rama in $ramas; do
+            # Seguridad: solo nombres que empiezan con "video-"; jamás main.
+            case "$rama" in
+              main) continue ;;
+              video-*) ;;
+              *) continue ;;
+            esac
+            fecha=$(gh api "repos/$REPO/commits/heads/$rama" --jq '.commit.committer.date')
+            seg=$(date -u -d "$fecha" +%s)
+            if [ "$seg" -lt "$limite" ]; then
+              echo "BORRAR  $rama (último cambio $fecha)"
+              gh api -X DELETE "repos/$REPO/git/refs/heads/$rama"
+            else
+              echo "dejar   $rama (último cambio $fecha)"
+            fi
+          done
+
+      - name: Borrar artefactos viejos
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          HORAS: ${{ inputs.horas || '24' }}
+        run: |
+          set -euo pipefail
+          limite=$(( $(date -u +%s) - HORAS * 3600 ))
+          page=1
+          while :; do
+            lote=$(gh api "repos/$REPO/actions/artifacts?per_page=100&page=$page" --jq '.artifacts[] | "\(.id) \(.created_at) \(.name)"')
+            [ -z "$lote" ] && break
+            while read -r id fecha nombre; do
+              if [ "$(date -u -d "$fecha" +%s)" -lt "$limite" ]; then
+                echo "BORRAR  artefacto $nombre ($fecha)"
+                gh api -X DELETE "repos/$REPO/actions/artifacts/$id" || true
+              fi
+            done <<< "$lote"
+            page=$((page+1))
+          done
