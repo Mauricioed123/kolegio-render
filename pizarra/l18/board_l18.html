@@ -1,0 +1,195 @@
+<!doctype html><meta charset=utf-8><body style="margin:0;background:#fbfaf5"><canvas id=c width=1920 height=1080></canvas>
+<script>
+const cv=document.getElementById('c'),ctx=cv.getContext('2d');
+const logo=new Image();logo.src='logo.png';
+const F='Arial';
+const GREEN='#0f8b8d',RED='#d62839',PURP='#6a3fa0',INK='#1c1c28',YEL='#ffe066',GRAY='#7a7a86';
+const WORDS=[["Mira", 0.0, 0.24], ["estas", 0.24, 0.55], ["tres", 0.55, 0.79], ["líneas.", 0.79, 1.16], ["Tres", 2.07, 2.33], ["limones", 2.33, 2.79], ["valen", 2.79, 3.12], ["doce.", 3.12, 3.38], ["Un", 4.33, 4.48], ["limón", 4.48, 4.83], ["más", 4.83, 5.05], ["dos", 5.05, 5.26], ["piñas", 5.26, 5.62], ["valen", 5.62, 5.97], ["catorce.", 5.97, 6.47], ["Dos", 7.37, 7.58], ["sandías", 7.58, 8.05], ["valen", 8.05, 8.38], ["veinte.", 8.38, 8.79], ["Cuánto", 9.78, 10.12], ["vale", 10.12, 10.34], ["media", 10.34, 10.76], ["sandía", 10.76, 11.1], ["más", 11.1, 11.26], ["una", 11.26, 11.64], ["piña", 11.64, 11.86], ["por", 11.86, 12.03], ["un", 12.03, 12.14], ["limón?", 12.14, 12.42], ["A,", 12.59, 13.1], ["treinta.", 14.22, 15.16], ["B,", 15.88, 16.12], ["veinticinco.", 16.53, 17.2], ["C,", 17.9, 18.16], ["cuarenta.", 18.65, 19.05], ["O", 19.64, 19.84], ["D,", 19.84, 20.04], ["sesenta.", 20.34, 20.79], ["Piénsalo", 21.54, 21.94], ["unos", 21.94, 22.14], ["momentos.", 22.14, 22.55], ["Aquí", 23.59, 23.79], ["se", 23.79, 23.89], ["equivoca", 23.89, 24.28], ["mucha", 24.28, 24.52], ["gente,", 24.52, 24.77], ["casi", 25.24, 25.49], ["siempre", 25.49, 25.94], ["por", 25.94, 26.13], ["una", 26.13, 26.31], ["de", 26.31, 26.44], ["dos", 26.44, 26.63], ["razones.", 26.63, 27.07], ["La", 27.71, 27.82], ["primera:", 27.82, 28.19], ["tratar", 28.75, 29.1], ["la", 29.1, 29.22], ["media", 29.22, 29.51], ["sandía", 29.51, 29.86], ["como", 29.86, 30.1], ["si", 30.1, 30.21], ["fuera", 30.21, 30.51], ["una", 30.51, 30.68], ["entera.", 30.68, 31.03], ["La", 31.72, 31.83], ["segunda:", 31.83, 32.22], ["sumar", 32.74, 33.05], ["primero,", 33.05, 33.5], ["porque", 33.83, 34.16], ["la", 34.16, 34.27], ["suma", 34.27, 34.49], ["aparece", 34.49, 34.87], ["antes", 34.87, 35.14], ["al", 35.14, 35.25], ["leer", 35.25, 35.47], ["de", 35.47, 35.58], ["izquierda", 35.58, 36.07], ["a", 36.07, 36.12], ["derecha.", 36.12, 36.5], ["Vamos", 37.19, 37.46], ["a", 37.46, 37.51], ["ver", 37.51, 37.68], ["por", 37.68, 37.84], ["qué", 37.84, 38.0], ["ninguna", 38.0, 38.38], ["de", 38.38, 38.49], ["las", 38.49, 38.65], ["dos", 38.65, 38.82], ["funciona.", 38.82, 40.2], ["Empecemos", 40.2, 40.69], ["por", 40.69, 40.85], ["descubrir", 40.85, 41.5], ["cuánto", 41.5, 41.83], ["vale", 41.83, 42.05], ["cada", 42.05, 42.26], ["fruta.", 42.26, 42.53], ["Siempre", 43.13, 43.52], ["se", 43.52, 43.63], ["parte", 43.63, 43.9], ["por", 43.9, 44.07], ["la", 44.07, 44.18], ["línea", 44.18, 44.46], ["más", 44.46, 44.62], ["simple.", 44.62, 44.95], ["Tres", 45.77, 46.01], ["limones", 46.01, 46.43], ["valen", 46.43, 46.73], ["doce.", 46.73, 46.98], ["Si", 47.56, 47.69], ["doce", 47.69, 47.95], ["se", 47.95, 48.08], ["reparte", 48.08, 48.53], ["entre", 48.53, 48.85], ["tres,", 48.85, 49.11], ["cada", 49.51, 49.72], ["limón", 49.72, 49.99], ["vale", 49.99, 50.2], ["cuatro.", 50.2, 50.52], ["Ahora", 51.49, 51.81], ["la", 51.81, 51.93], ["segunda", 51.93, 52.37], ["línea.", 52.37, 53.5], ["Un", 53.5, 53.63], ["limón", 53.63, 54.09], ["más", 54.09, 54.27], ["dos", 54.27, 54.46], ["piñas,", 54.46, 54.78], ["catorce.", 55.04, 55.48], ["Ya", 56.18, 56.27], ["sabemos", 56.27, 56.61], ["que", 56.61, 56.75], ["el", 56.75, 56.85], ["limón", 56.85, 57.09], ["vale", 57.09, 57.28], ["cuatro.", 57.28, 57.57], ["Entonces", 58.03, 58.52], ["las", 58.52, 58.71], ["dos", 58.71, 58.89], ["piñas", 58.89, 59.2], ["valen", 59.2, 59.51], ["catorce", 59.51, 59.95], ["menos", 59.95, 60.25], ["cuatro,", 60.25, 61.19], ["es", 61.19, 61.32], ["decir,", 61.32, 61.63], ["diez.", 61.63, 61.88], ["Y", 62.48, 62.56], ["si", 62.56, 62.7], ["dos", 62.7, 62.92], ["piñas", 62.92, 63.29], ["valen", 63.29, 63.66], ["diez,", 63.66, 63.96], ["cada", 64.45, 64.71], ["piña", 64.71, 64.97], ["vale", 64.97, 65.24], ["cinco.", 65.24, 65.57], ["La", 66.45, 66.56], ["tercera", 66.56, 66.92], ["línea.", 66.92, 67.18], ["Dos", 67.77, 67.93], ["sandías", 67.93, 68.32], ["valen", 68.32, 68.6], ["veinte.", 68.6, 68.93], ["Una", 69.55, 69.73], ["sandía", 69.73, 70.1], ["vale", 70.1, 70.35], ["diez.", 70.35, 70.6], ["Y", 71.1, 71.16], ["aquí", 71.16, 71.38], ["está", 71.38, 71.6], ["la", 71.6, 71.71], ["primera", 71.71, 72.1], ["trampa.", 72.1, 72.44], ["En", 72.86, 72.98], ["la", 72.98, 73.1], ["pregunta", 73.1, 73.56], ["no", 73.56, 73.68], ["aparece", 73.68, 74.09], ["una", 74.09, 74.26], ["sandía", 74.26, 74.61], ["entera.", 74.61, 74.96], ["Aparece", 75.34, 75.85], ["media", 75.85, 76.21], ["sandía.", 76.21, 76.65], ["Y", 77.24, 77.3], ["media", 77.3, 77.59], ["sandía", 77.59, 77.93], ["no", 77.93, 78.05], ["vale", 78.05, 78.28], ["diez.", 78.28, 78.51], ["Vale", 78.76, 79.0], ["la", 79.0, 79.11], ["mitad:", 79.11, 79.41], ["cinco.", 79.76, 80.12], ["Fíjate", 81.09, 81.36], ["en", 81.36, 81.45], ["la", 81.45, 81.55], ["pizarra:", 81.55, 81.87], ["la", 82.29, 82.39], ["fruta", 82.39, 82.64], ["está", 82.64, 82.83], ["cortada.", 82.83, 83.18], ["Mira", 83.91, 84.15], ["siempre", 84.15, 84.55], ["bien", 84.55, 84.79], ["el", 84.79, 84.91], ["dibujo", 84.91, 85.26], ["antes", 85.26, 85.55], ["de", 85.55, 85.66], ["reemplazar.", 85.66, 86.25], ["Ahora", 87.18, 87.45], ["tenemos", 87.45, 87.82], ["todo.", 87.82, 88.03], ["El", 88.68, 88.79], ["limón", 88.79, 89.08], ["vale", 89.08, 89.31], ["cuatro.", 89.31, 89.66], ["La", 90.18, 90.32], ["piña", 90.32, 90.58], ["vale", 90.58, 90.85], ["cinco.", 90.85, 91.18], ["La", 91.75, 91.86], ["media", 91.86, 92.15], ["sandía", 92.15, 92.48], ["vale", 92.48, 92.71], ["cinco.", 92.71, 92.99], ["La", 93.57, 93.67], ["cuenta", 93.67, 93.98], ["queda", 93.98, 94.24], ["así:", 94.24, 94.4], ["cinco", 94.97, 95.35], ["más", 95.35, 95.58], ["cinco", 95.58, 95.96], ["por", 95.96, 96.19], ["cuatro.", 96.19, 96.65], ["Y", 97.46, 97.51], ["llegamos", 97.51, 97.92], ["a", 97.92, 97.97], ["la", 97.97, 98.08], ["segunda", 98.08, 98.44], ["trampa.", 98.44, 98.75], ["Mucha", 99.44, 99.73], ["gente", 99.73, 100.03], ["hace", 100.03, 100.59], ["cinco", 100.59, 100.88], ["más", 100.88, 101.06], ["cinco,", 101.06, 101.35], ["diez,", 101.35, 101.58], ["y", 102.06, 102.11], ["después", 102.11, 102.47], ["diez", 102.47, 102.67], ["por", 102.67, 102.82], ["cuatro,", 102.82, 103.13], ["cuarenta.", 103.13, 103.54], ["Eso", 103.54, 104.42], ["es", 104.42, 104.52], ["leer", 104.52, 104.72], ["de", 104.72, 104.82], ["izquierda", 104.82, 105.28], ["a", 105.28, 105.33], ["derecha,", 105.33, 105.69], ["y", 105.94, 106.0], ["las", 106.0, 106.16], ["matemáticas", 106.16, 106.78], ["no", 106.78, 106.89], ["funcionan", 106.89, 107.39], ["así.", 107.39, 107.56], ["Existe", 108.2, 108.5], ["una", 108.5, 108.65], ["regla", 108.65, 108.9], ["de", 108.9, 109.0], ["prioridad:", 109.0, 109.44], ["primero", 110.1, 110.46], ["se", 110.46, 110.56], ["hacen", 110.56, 110.82], ["las", 110.82, 110.97], ["multiplicaciones", 110.97, 111.79], ["y", 111.79, 111.84], ["las", 111.84, 111.99], ["divisiones.", 111.99, 112.5], ["Después,", 113.0, 113.49], ["las", 113.62, 113.81], ["sumas", 113.81, 114.13], ["y", 114.13, 114.2], ["las", 114.2, 114.39], ["restas.", 114.39, 114.77], ["Entonces,", 115.5, 115.95], ["primero", 116.12, 116.43], ["la", 116.43, 116.52], ["multiplicación:", 116.52, 117.14], ["cinco", 117.89, 118.22], ["por", 118.22, 118.42], ["cuatro,", 118.42, 118.82], ["veinte.", 118.98, 119.33], ["Y", 120.07, 120.13], ["recién", 120.13, 120.49], ["ahora", 120.49, 120.8], ["la", 120.8, 120.92], ["suma:", 120.92, 121.17], ["cinco", 121.8, 122.12], ["más", 122.12, 122.3], ["veinte,", 122.3, 122.67], ["veinticinco.", 122.86, 123.54], ["Si", 124.35, 124.45], ["de", 124.45, 124.54], ["verdad", 124.54, 124.83], ["quisieras", 124.83, 125.27], ["sumar", 125.27, 125.51], ["primero,", 125.51, 125.85], ["tendrías", 126.03, 126.41], ["que", 126.41, 126.56], ["pedirlo", 126.56, 126.89], ["con", 126.89, 127.04], ["paréntesis.", 127.04, 127.52], ["Cinco", 128.15, 128.48], ["más", 128.48, 128.68], ["cinco,", 128.68, 129.01], ["entre", 129.16, 129.47], ["paréntesis,", 129.47, 130.09], ["por", 130.44, 130.63], ["cuatro,", 130.63, 131.0], ["sí", 131.13, 131.26], ["da", 131.26, 131.39], ["cuarenta.", 131.39, 131.92], ["Los", 132.66, 132.81], ["paréntesis", 132.81, 133.3], ["son", 133.3, 133.44], ["la", 133.44, 133.54], ["forma", 133.54, 133.79], ["de", 133.79, 133.89], ["cambiar", 133.89, 134.23], ["el", 134.23, 134.33], ["orden.", 134.33, 134.57], ["Sin", 135.23, 135.44], ["ellos,", 135.44, 135.8], ["manda", 135.98, 136.21], ["la", 136.21, 136.3], ["multiplicación.", 136.3, 136.93], ["Hagamos", 137.93, 138.3], ["un", 138.3, 138.41], ["caso", 138.41, 138.62], ["a", 138.62, 138.67], ["fondo", 138.67, 138.94], ["con", 138.94, 139.1], ["esta", 139.1, 139.31], ["misma", 139.31, 139.57], ["regla.", 139.57, 139.84], ["Tres", 140.52, 140.83], ["más", 140.83, 141.07], ["dos", 141.07, 141.3], ["por", 141.3, 141.54], ["cuatro", 141.54, 142.01], ["menos", 142.01, 142.78], ["seis", 142.78, 143.1], ["dividido", 143.1, 143.9], ["en", 143.9, 144.05], ["dos.", 144.05, 144.29], ["Primero,", 145.3, 145.6], ["las", 145.78, 145.92], ["multiplicaciones", 145.92, 146.71], ["y", 146.71, 146.76], ["divisiones.", 146.76, 147.26], ["Dos", 147.89, 148.06], ["por", 148.06, 148.23], ["cuatro,", 148.23, 148.57], ["ocho.", 148.89, 149.14], ["Seis", 149.77, 150.05], ["dividido", 150.05, 150.6], ["en", 150.6, 150.74], ["dos,", 150.74, 150.94], ["tres.", 151.36, 151.63], ["La", 152.37, 152.48], ["cuenta", 152.48, 152.83], ["queda:", 152.83, 153.12], ["tres", 153.52, 153.83], ["más", 153.83, 154.19], ["ocho", 154.19, 154.5], ["menos", 154.5, 154.87], ["tres.", 154.87, 155.18], ["Ahora,", 155.18, 155.56], ["las", 156.08, 156.29], ["sumas", 156.29, 156.64], ["y", 156.64, 156.71], ["restas,", 156.71, 157.13], ["de", 157.13, 157.27], ["izquierda", 157.27, 157.9], ["a", 157.9, 157.97], ["derecha.", 157.97, 158.46], ["Tres", 158.46, 159.52], ["más", 159.52, 159.73], ["ocho,", 159.73, 160.01], ["once.", 160.4, 160.7], ["Once", 161.3, 161.54], ["menos", 161.54, 161.84], ["tres,", 161.84, 162.08], ["ocho.", 162.36, 162.59], ["El", 163.13, 163.26], ["resultado", 163.26, 163.88], ["es", 163.88, 164.01], ["ocho.", 164.01, 164.28], ["Miremos", 165.61, 165.96], ["cuatro", 165.96, 166.26], ["casos", 166.26, 166.51], ["rápidos.", 166.51, 166.86], ["Dos", 167.58, 167.77], ["más", 167.77, 167.96], ["tres", 167.96, 168.2], ["por", 168.2, 168.39], ["cuatro.", 168.39, 168.76], ["Primero", 169.35, 169.75], ["tres", 169.75, 169.98], ["por", 169.98, 170.15], ["cuatro,", 170.15, 170.49], ["doce,", 170.72, 171.08], ["y", 171.51, 171.58], ["después", 171.58, 172.08], ["dos", 172.08, 172.3], ["más", 172.3, 172.51], ["doce:", 172.51, 172.8], ["catorce.", 173.13, 173.49], ["Diez", 174.47, 174.72], ["menos", 174.72, 175.03], ["dos", 175.03, 175.21], ["por", 175.21, 175.4], ["tres.", 175.4, 175.65], ["Primero", 175.91, 176.45], ["dos", 176.45, 176.69], ["por", 176.69, 176.92], ["tres,", 176.92, 177.24], ["seis,", 177.5, 177.89], ["y", 178.36, 178.42], ["diez", 178.42, 178.66], ["menos", 178.66, 178.95], ["seis:", 178.95, 179.19], ["cuatro.", 179.6, 179.85], ["Seis", 180.78, 181.02], ["más", 181.02, 181.2], ["cuatro", 181.2, 181.57], ["dividido", 181.57, 182.05], ["en", 182.05, 182.18], ["dos.", 182.18, 182.36], ["Primero", 183.0, 183.55], ["cuatro", 183.55, 183.91], ["dividido", 183.91, 184.39], ["en", 184.39, 184.51], ["dos,", 184.51, 185.04], ["dos,", 185.04, 185.22], ["y", 185.61, 185.67], ["seis", 185.67, 185.94], ["más", 185.94, 186.15], ["dos:", 186.15, 186.35], ["ocho.", 186.68, 186.92], ["Y", 187.81, 187.87], ["cinco", 187.87, 188.17], ["por", 188.17, 188.35], ["dos", 188.35, 188.53], ["más", 188.53, 188.72], ["tres", 188.72, 189.08], ["por", 189.08, 189.26], ["cuatro.", 189.26, 189.63], ["Las", 189.63, 189.81], ["dos", 189.81, 189.99], ["multiplicaciones", 189.99, 191.66], ["primero,", 191.66, 192.08], ["diez", 192.42, 192.67], ["y", 192.67, 192.73], ["doce,", 192.73, 193.27], ["y", 193.27, 193.33], ["después", 193.33, 194.15], ["la", 194.15, 194.27], ["suma:", 194.27, 194.52], ["veintidós.", 194.92, 195.57], ["Volvamos", 197.06, 197.6], ["a", 197.6, 197.67], ["la", 197.67, 197.81], ["pregunta.", 197.81, 198.69], ["Media", 198.69, 199.03], ["sandía", 199.03, 199.43], ["más", 199.43, 199.64], ["una", 199.64, 199.84], ["piña", 199.84, 200.11], ["por", 200.11, 200.31], ["un", 200.31, 200.6], ["limón", 200.6, 200.94], ["es", 200.94, 201.07], ["veinticinco.", 201.07, 201.81], ["La", 202.34, 202.45], ["respuesta", 202.45, 202.97], ["es", 202.97, 203.09], ["la", 203.09, 203.21], ["B.", 203.21, 203.26], ["Miremos", 204.07, 204.39], ["otra", 204.39, 204.57], ["vez", 204.57, 204.71], ["las", 204.71, 204.84], ["cuatro", 204.84, 205.12], ["alternativas.", 205.12, 205.66], ["La", 206.42, 206.66], ["A,", 206.66, 206.79], ["treinta,", 207.0, 207.4], ["es", 207.6, 207.71], ["el", 207.71, 207.82], ["error", 207.82, 208.09], ["de", 208.09, 208.2], ["tratar", 208.2, 208.53], ["la", 208.53, 208.64], ["media", 208.64, 208.91], ["sandía", 208.91, 209.24], ["como", 209.24, 209.46], ["una", 209.46, 209.63], ["entera:", 209.63, 209.95], ["diez", 210.38, 210.63], ["más", 210.63, 210.81], ["veinte.", 210.81, 211.17], ["La", 212.01, 212.28], ["C,", 212.28, 212.41], ["cuarenta,", 212.6, 213.09], ["es", 213.27, 213.38], ["el", 213.38, 213.48], ["error", 213.48, 213.74], ["de", 213.74, 213.84], ["sumar", 213.84, 214.11], ["primero:", 214.11, 214.47], ["cinco", 214.92, 215.24], ["más", 215.24, 215.43], ["cinco,", 215.43, 215.74], ["por", 216.0, 216.24], ["cuatro.", 216.24, 217.57], ["La", 217.57, 217.73], ["D,", 217.73, 217.81], ["sesenta,", 217.81, 218.37], ["junta", 218.52, 218.8], ["los", 218.8, 218.97], ["dos", 218.97, 219.13], ["errores:", 219.13, 219.52], ["una", 219.52, 219.69], ["sandía", 219.69, 220.46], ["entera", 220.46, 220.8], ["y", 220.8, 220.86], ["la", 220.86, 221.2], ["suma", 221.2, 221.42], ["primero.", 221.42, 221.82], ["Y", 222.57, 222.63], ["la", 222.63, 222.76], ["B,", 222.76, 222.82], ["veinticinco,", 222.82, 223.53], ["es", 223.53, 223.66], ["la", 223.66, 223.79], ["correcta.", 223.79, 224.31], ["Para", 225.18, 225.39], ["no", 225.39, 225.5], ["caer,", 225.5, 225.71], ["tres", 225.97, 226.21], ["pasos.", 226.21, 226.51], ["Uno:", 227.11, 227.32], ["averigua", 227.82, 228.24], ["el", 228.24, 228.35], ["valor", 228.35, 228.61], ["de", 228.61, 228.71], ["cada", 228.71, 229.05], ["objeto,", 229.05, 229.37], ["y", 229.37, 229.42], ["fíjate", 229.42, 230.09], ["si", 230.09, 230.2], ["alguno", 230.2, 230.51], ["está", 230.51, 230.72], ["cortado.", 230.72, 231.09], ["Dos:", 232.1, 232.37], ["reemplaza", 232.82, 233.59], ["cada", 233.59, 233.87], ["dibujo", 233.87, 234.28], ["por", 234.28, 234.49], ["su", 234.49, 234.63], ["número.", 234.63, 235.94], ["Tres:", 236.44, 236.81], ["primero", 236.94, 237.26], ["multiplicaciones", 237.26, 237.96], ["y", 237.96, 238.01], ["divisiones,", 238.01, 238.45], ["después", 238.85, 239.29], ["sumas", 239.29, 239.6], ["y", 239.6, 239.66], ["restas,", 239.66, 240.04], ["salvo", 240.33, 240.63], ["que", 240.63, 240.81], ["haya", 240.81, 241.04], ["paréntesis.", 241.04, 242.51], ["Con", 242.51, 242.68], ["eso,", 242.68, 242.86], ["ningún", 242.86, 243.22], ["acertijo", 243.22, 243.69], ["con", 243.69, 243.87], ["frutas,", 243.87, 244.22], ["ni", 244.41, 244.5], ["con", 244.5, 244.64], ["lo", 244.64, 244.74], ["que", 244.74, 244.88], ["sea,", 244.88, 245.02], ["te", 245.02, 245.11], ["va", 245.11, 245.21], ["a", 245.21, 245.26], ["engañar.", 245.26, 245.59], ["Hasta", 245.59, 246.48], ["la", 246.48, 246.58], ["próxima.", 246.58, 246.91]];
+const NW=WORDS.map(w=>w[0].toLowerCase().replace(/[^a-záéíóúñü0-9]/g,''));
+// indice de la palabra donde empieza la frase (occ=-1: la ultima aparicion)
+function WI(p,occ=0){const ps=p.toLowerCase().split(' ');const hits=[];
+  for(let i=0;i+ps.length<=NW.length;i++){let ok=true;for(let k=0;k<ps.length;k++)if(NW[i+k]!==ps[k]){ok=false;break;}if(ok)hits.push(i);}
+  const h=occ<0?hits[hits.length+occ]:hits[occ];if(h===undefined)throw new Error('no esta: '+p+' #'+occ);return h;}
+function T(p,occ=0,off=0){return WORDS[WI(p,occ)+off][1];}      // inicio de la palabra
+function TE(p,occ=0,off=0){return WORDS[WI(p,occ)+off][2];}      // fin de la palabra
+const PAUSE_AT=22.8,PAUSE=10,LEAD=0.6;
+const V=t=>t<PAUSE_AT?t+LEAD:t+LEAD+PAUSE;
+const REVEAL=PAUSE_AT+LEAD+PAUSE;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const PG=1080;
+const items=[];
+function add(t,fn,o={}){items.push({t:V(t),until:o.until?V(o.until):1e9,dur:o.dur||0.5,fn});}
+function addRaw(tv,fn,o={}){items.push({t:tv,until:o.until||1e9,dur:o.dur||0.4,fn});}
+function font(sz,bold=true){return (bold?'bold ':'')+sz+'px '+F;}
+function rr(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath();}
+// ---------------- frutas dibujadas con codigo ----------------
+function lemon(c,cx,cy,s){c.save();c.translate(cx,cy);
+  c.fillStyle='#f7dc3a';c.strokeStyle='#b99700';c.lineWidth=s*0.045;
+  c.beginPath();c.ellipse(0,0,s*0.44,s*0.34,-0.12,0,7);c.fill();c.stroke();
+  c.beginPath();c.ellipse(-s*0.46,s*0.05,s*0.07,s*0.055,0,0,7);c.fill();c.stroke();
+  c.beginPath();c.ellipse(s*0.46,-s*0.07,s*0.07,s*0.055,0,0,7);c.fill();c.stroke();
+  c.fillStyle='rgba(255,255,255,.55)';c.beginPath();c.ellipse(-s*0.14,-s*0.14,s*0.12,s*0.05,-0.5,0,7);c.fill();
+  c.fillStyle='#3a9d4a';c.strokeStyle='#1f6b2c';c.lineWidth=s*0.03;c.beginPath();c.ellipse(s*0.12,-s*0.36,s*0.13,s*0.055,-0.6,0,7);c.fill();c.stroke();
+  c.restore();}
+function pine(c,cx,cy,s){c.save();c.translate(cx,cy);
+  c.fillStyle='#2e9e4f';c.strokeStyle='#1c6b34';c.lineWidth=s*0.03;
+  [[-0.2,-0.6,-0.3],[-0.1,-0.7,-0.15],[0,-0.78,0],[0.1,-0.7,0.15],[0.2,-0.6,0.3]].forEach(([tx,ty,bx])=>{c.beginPath();c.moveTo(bx*s*0.5-s*0.07,-s*0.2);c.lineTo(tx*s,ty*s);c.lineTo(bx*s*0.5+s*0.07,-s*0.2);c.closePath();c.fill();c.stroke();});
+  c.fillStyle='#f2a81d';c.strokeStyle='#a86400';c.lineWidth=s*0.04;
+  c.beginPath();c.ellipse(0,s*0.12,s*0.3,s*0.4,0,0,7);c.fill();c.stroke();
+  c.save();c.beginPath();c.ellipse(0,s*0.12,s*0.3,s*0.4,0,0,7);c.clip();c.strokeStyle='#b36b00';c.lineWidth=s*0.025;
+  for(let k=-4;k<=4;k++){c.beginPath();c.moveTo(k*s*0.12-s*0.5,-s*0.4);c.lineTo(k*s*0.12+s*0.5,s*0.7);c.stroke();c.beginPath();c.moveTo(k*s*0.12+s*0.5,-s*0.4);c.lineTo(k*s*0.12-s*0.5,s*0.7);c.stroke();}
+  c.restore();c.restore();}
+function melon(c,cx,cy,s){c.save();c.translate(cx,cy);
+  c.fillStyle='#2f8f3f';c.strokeStyle='#17582a';c.lineWidth=s*0.045;
+  c.beginPath();c.ellipse(0,0,s*0.5,s*0.42,0,0,7);c.fill();c.stroke();
+  c.save();c.beginPath();c.ellipse(0,0,s*0.5,s*0.42,0,0,7);c.clip();c.strokeStyle='#1b6a2c';c.lineWidth=s*0.05;
+  [-0.32,-0.16,0,0.16,0.32].forEach(x=>{c.beginPath();c.moveTo(x*s,-s*0.45);c.quadraticCurveTo((x*1.5)*s,0,x*s,s*0.45);c.stroke();});
+  c.restore();
+  c.fillStyle='rgba(255,255,255,.35)';c.beginPath();c.ellipse(-s*0.2,-s*0.2,s*0.12,s*0.05,-0.5,0,7);c.fill();
+  c.restore();}
+function half(c,cx,cy,s){c.save();c.translate(cx,cy-s*0.12);
+  const R=s*0.5;
+  c.fillStyle='#2f8f3f';c.beginPath();c.arc(0,0,R,0,Math.PI);c.closePath();c.fill();
+  c.fillStyle='#bfe6b0';c.beginPath();c.arc(0,0,R*0.9,0,Math.PI);c.closePath();c.fill();
+  c.fillStyle='#ee4b55';c.beginPath();c.arc(0,0,R*0.8,0,Math.PI);c.closePath();c.fill();
+  c.strokeStyle='#17582a';c.lineWidth=s*0.045;c.beginPath();c.arc(0,0,R,0,Math.PI);c.closePath();c.stroke();
+  c.fillStyle='#1c1c28';[[-0.3,0.2],[-0.12,0.34],[0.12,0.34],[0.3,0.2],[0,0.14],[-0.2,0.08],[0.2,0.08]].forEach(([x,y])=>{c.beginPath();c.ellipse(x*s,y*s,s*0.03,s*0.05,0.3,0,7);c.fill();});
+  c.restore();}
+const FR={L:lemon,P:pine,S:melon,H:half};
+// ---------------- fila con textos y frutas ----------------
+// token: {s:'texto',c} | {f:'L'|'P'|'S'|'H',n:cantidad} | opcional t(seg de voz), box, until
+function widthTok(c,tk,size){if(tk.f)return size*1.12*(tk.n||1);c.font=font(tk.size||size);return c.measureText(tk.s).width;}
+function rowF(page,yc,size,toks,opt={}){
+  const x0=opt.x===undefined?960:opt.x,align=opt.align||'center';
+  toks.forEach((tk,k)=>add(tk.t,(c,pr)=>{
+    const ws=toks.map(q=>widthTok(c,q,size)),tot=ws.reduce((a,b)=>a+b,0);
+    let x=align==='center'?x0-tot/2:x0;for(let j=0;j<k;j++)x+=ws[j];
+    const w=ws[k],yy=page*PG+yc+(1-pr)*14;
+    c.globalAlpha=pr;
+    if(tk.f){const n=tk.n||1,cs=size*1.12;for(let i=0;i<n;i++)FR[tk.f](c,x+cs*(i+0.5),yy+(tk.f==='H'?size*0.1:0),size*(tk.f==='H'?1.12:0.95));}
+    else{c.fillStyle=tk.c||INK;c.font=font(tk.size||size);c.textAlign='left';c.textBaseline='alphabetic';c.fillText(tk.s,x,yy+size*0.34);}
+    if(tk.box){c.strokeStyle=tk.bc||PURP;c.lineWidth=6;rr(c,x-16,yy-size*0.62,w+32,size*1.24,18);c.stroke();}
+    if(tk.strike){const p2=eo(clamp((curT-V(tk.strike))/0.35));c.strokeStyle=RED;c.lineWidth=9;c.lineCap='round';c.beginPath();c.moveTo(x-8,yy+size*0.45);c.lineTo(x-8+(w+16)*p2,yy+size*0.45-(size*0.9)*p2);c.stroke();}
+    c.globalAlpha=1;
+  },{until:tk.until}));
+}
+function note(page,t,y,h,text,bg,fg,size,until,x=160,w=1600){
+  add(t,(c,p)=>{c.globalAlpha=p;c.fillStyle=bg;rr(c,x,page*PG+y+(1-p)*16,w,h,28);c.fill();c.fillStyle=fg;c.font=font(size);c.textAlign='center';c.fillText(text,x+w/2,page*PG+y+h*0.66+(1-p)*16);c.textAlign='left';c.globalAlpha=1;},{until});
+}
+function label(page,t,y,text,col,size,x=160,until){
+  add(t,(c,p)=>{c.globalAlpha=p;c.fillStyle=col;c.font=font(size);c.textAlign='left';c.fillText(text,x,page*PG+y+(1-p)*12);c.globalAlpha=1;},{until});
+}
+// ---------------- chips de alternativas ----------------
+function chip(c,page,x,y,L,val,mode,p,tag,tagCol){c.globalAlpha=p===undefined?1:p;const Y=page*PG+y,w=380,h=104;
+  c.fillStyle=mode==='hit'?YEL:'#fff';c.strokeStyle=mode==='hit'?PURP:(mode==='warn'?RED:(mode==='dim'?'#b9b8c0':INK));c.lineWidth=mode==='dim'?4:(mode==='norm'?5:9);rr(c,x,Y,w,h,22);c.fill();c.stroke();
+  c.fillStyle=mode==='dim'?'#cfc3e0':PURP;c.font=font(64);c.textAlign='left';c.fillText(L,x+30,Y+76);
+  c.fillStyle=mode==='dim'?'#b4b4bc':INK;c.font=font(66);c.textAlign='center';c.fillText(val,x+w*0.62,Y+76);c.textAlign='left';
+  if(tag){c.fillStyle=tagCol;c.font=font(36);c.textAlign='left';c.fillText(tag,x+10,Y+h+44);}
+  c.globalAlpha=1;}
+const CH=[['A','30',130,T('a treinta')],['B','25',560,T('b veinticinco')],['C','40',990,T('c cuarenta')],['D','60',1420,T('d sesenta')]];
+// pagina 0: el acertijo
+rowF(0,290,96,[{f:'L',n:3,t:T('tres limones')},{s:'  =  ',t:T('tres limones',0,1),c:GRAY},{s:'12',t:T('valen doce',0,1),c:GREEN}]);
+rowF(0,440,96,[{f:'L',t:T('un limón más')},{s:'  +  ',t:T('un limón más',0,2),c:GRAY},{f:'P',n:2,t:T('dos piñas')},{s:'  =  ',t:T('dos piñas',0,1),c:GRAY},{s:'14',t:T('valen catorce',0,1),c:GREEN}]);
+rowF(0,590,96,[{f:'S',n:2,t:T('dos sandías')},{s:'  =  ',t:T('dos sandías',0,1),c:GRAY},{s:'20',t:T('valen veinte',0,1),c:GREEN}]);
+rowF(0,760,96,[{f:'H',t:T('media sandía más')},{s:'  +  ',t:T('media sandía más',0,2),c:GRAY},{f:'P',t:T('una piña por')},{s:'  ×  ',t:T('una piña por',0,2),c:GRAY},{f:'L',t:T('por un limón',0,1)},{s:'  =  ?',t:T('por un limón',0,2),c:PURP}]);
+CH.forEach(([L,v,x,t])=>add(t,(c,p)=>chip(c,0,x,870,L,v,'norm',p),{until:null}));
+addRaw(REVEAL,(c,p)=>{CH.forEach(([L,v,x])=>chip(c,0,x,870,L,v,L==='B'?'hit':'dim',1));});
+// pagina 1: dos trampas
+label(1,T('casi siempre por una'),200,'Dos trampas',GRAY,64);
+rowF(1,420,92,[{s:'1 ',t:T('la primera tratar'),c:RED},{f:'H',t:T('la primera tratar')},{s:'  =  ',t:T('la primera tratar',0,3),c:GRAY},{f:'S',t:T('como si fuera'),n:1}],{x:960});
+rowF(1,640,92,[{s:'2 ',t:T('la segunda sumar'),c:RED},{s:'(5 + 5) × 4',t:T('la segunda sumar',0,2),c:INK},{s:'   ¿sumar primero?',t:T('la suma aparece'),c:GRAY,size:56}],{x:960});
+// pagina 2: limon
+label(2,T('empecemos por descubrir'),200,'Valor de cada fruta',GRAY,64);
+rowF(2,380,100,[{f:'L',n:3,t:T('tres limones valen doce',1)},{s:'  =  ',t:T('tres limones valen doce',1,1),c:GRAY},{s:'12',t:T('tres limones valen doce',1,3),c:GREEN}]);
+rowF(2,560,100,[{s:'12 ÷ 3',t:T('si doce se reparte'),c:INK}]);
+rowF(2,760,110,[{f:'L',t:T('cada limón vale cuatro')},{s:'  =  ',t:T('cada limón vale cuatro',0,2),c:GRAY},{s:'4',t:T('cada limón vale cuatro',0,3),c:PURP,box:1}]);
+// pagina 3: pina
+label(3,T('ahora la segunda línea'),180,'Segunda línea',GRAY,56);
+rowF(3,330,100,[{f:'L',t:T('un limón más dos piñas catorce')},{s:'  +  ',t:T('un limón más dos piñas catorce',0,2),c:GRAY},{f:'P',n:2,t:T('un limón más dos piñas catorce',0,3)},{s:'  =  ',t:T('un limón más dos piñas catorce',0,5),c:GRAY},{s:'14',t:T('un limón más dos piñas catorce',0,5),c:GREEN}]);
+rowF(3,500,100,[{s:'4',t:T('ya sabemos que el limón'),c:PURP},{s:'  +  ',t:T('ya sabemos que el limón',0,5),c:GRAY},{f:'P',n:2,t:T('ya sabemos que el limón',0,5)},{s:'  =  ',t:T('ya sabemos que el limón',0,6),c:GRAY},{s:'14',t:T('ya sabemos que el limón',0,6),c:GREEN}]);
+rowF(3,680,100,[{f:'P',n:2,t:T('entonces las dos piñas')},{s:'  =  14 − 4  =  ',t:T('entonces las dos piñas',0,4),c:GRAY},{s:'10',t:T('es decir diez'),c:GREEN}]);
+rowF(3,860,100,[{f:'P',t:T('cada piña vale cinco')},{s:'  =  ',t:T('cada piña vale cinco',0,2),c:GRAY},{s:'5',t:T('cada piña vale cinco',0,3),c:PURP,box:1}]);
+// pagina 4: sandia
+label(4,T('la tercera línea'),180,'Tercera línea',GRAY,56);
+rowF(4,350,100,[{f:'S',n:2,t:T('dos sandías valen veinte',1)},{s:'  =  ',t:T('dos sandías valen veinte',1,2),c:GRAY},{s:'20',t:T('dos sandías valen veinte',1,2),c:GREEN}]);
+rowF(4,600,110,[{f:'S',t:T('una sandía vale diez')},{s:'  =  ',t:T('una sandía vale diez',0,2),c:GRAY},{s:'10',t:T('una sandía vale diez',0,3),c:PURP,box:1}]);
+// pagina 5: primera trampa
+label(5,T('y aquí está la primera'),200,'Primera trampa: ¡la fruta está cortada!',RED,60);
+rowF(5,400,110,[{f:'H',t:T('aparece media sandía')},{s:'  =  ',t:T('aparece media sandía',0,2),c:GRAY},{s:'10',t:T('no vale diez'),c:RED,strike:T('no vale diez',0,2)}]);
+rowF(5,610,110,[{f:'H',t:T('vale la mitad cinco')},{s:'  =  ',t:T('vale la mitad cinco',0,3),c:GRAY},{s:'½ de 10  =  ',t:T('vale la mitad cinco',0,2),c:GRAY,size:80},{s:'5',t:T('vale la mitad cinco',0,3),c:PURP,box:1}]);
+note(5,T('fíjate en la pizarra'),780,110,'Mira siempre el dibujo antes de reemplazar',YEL,INK,50);
+// pagina 6: todos los valores y la cuenta
+label(6,T('ahora tenemos todo'),180,'Ahora tenemos todo',GRAY,56);
+rowF(6,330,96,[{f:'L',t:T('el limón vale cuatro',1)},{s:'  =  ',t:T('el limón vale cuatro',1,2),c:GRAY},{s:'4',t:T('el limón vale cuatro',1,3),c:PURP}]);
+rowF(6,480,96,[{f:'P',t:T('la piña vale cinco',0)},{s:'  =  ',t:T('la piña vale cinco',0,2),c:GRAY},{s:'5',t:T('la piña vale cinco',0,3),c:PURP}]);
+rowF(6,630,96,[{f:'H',t:T('la media sandía vale cinco')},{s:'  =  ',t:T('la media sandía vale cinco',0,3),c:GRAY},{s:'5',t:T('la media sandía vale cinco',0,4),c:PURP}]);
+rowF(6,860,120,[{s:'5',t:T('cinco más cinco por cuatro',0),c:PURP},{s:'  +  ',t:T('cinco más cinco por cuatro',0,1),c:GRAY},{s:'5',t:T('cinco más cinco por cuatro',0,2),c:PURP},{s:'  ×  ',t:T('cinco más cinco por cuatro',0,3),c:GRAY},{s:'4',t:T('cinco más cinco por cuatro',0,4),c:PURP}]);
+// pagina 7: segunda trampa
+label(7,T('y llegamos a la segunda trampa'),200,'Segunda trampa: el orden',RED,60);
+rowF(7,380,100,[{s:'5 + 5',t:T('hace cinco más cinco'),c:INK},{s:'  =  10',t:T('cinco más cinco diez'),c:GRAY},{s:'   ×  4',t:T('diez por cuatro'),c:INK},{s:'  =  40  ✗',t:T('diez por cuatro',0,2),c:RED}]);
+label(7,T('eso es leer'),500,'Leer de izquierda a derecha no vale',RED,50,160);
+note(7,T('primero se hacen las multiplicaciones'),620,120,'Primero:  multiplicar y dividir   ( ×  ÷ )',YEL,INK,56);
+note(7,T('después las sumas'),780,120,'Después:  sumar y restar   ( +  − )','#e9e1f5',PURP,56);
+// pagina 8: el orden correcto
+label(8,T('entonces primero la multiplicación'),180,'Con la regla',GRAY,56);
+rowF(8,320,100,[{s:'5  +  ',t:T('entonces primero la multiplicación'),c:INK},{s:'5 × 4',t:T('entonces primero la multiplicación',0,3),c:INK,box:1,bc:'#e0a800'}]);
+rowF(8,470,100,[{s:'=  5  +  20',t:T('cinco por cuatro veinte'),c:INK}]);
+rowF(8,620,110,[{s:'=  ',t:T('cinco más veinte veinticinco'),c:GRAY},{s:'25',t:T('cinco más veinte veinticinco',0,3),c:PURP,box:1}]);
+rowF(8,790,84,[{s:'(5 + 5) × 4  =  40',t:T('entre paréntesis por cuatro'),c:GRAY}]);
+note(8,T('los paréntesis son'),880,100,'Los paréntesis cambian el orden',YEL,INK,50);
+// pagina 9: caso a fondo
+label(9,T('hagamos un caso a fondo'),180,'Caso a fondo',GRAY,56);
+const CF=T('tres más dos por cuatro menos seis dividido en dos');
+rowF(9,330,92,[{s:'3  +  ',t:CF,c:INK},{s:'2 × 4',t:T('tres más dos por cuatro menos seis dividido en dos',0,2),c:INK,box:1,bc:'#e0a800',until:null},{s:'  −  ',t:T('tres más dos por cuatro menos seis dividido en dos',0,5),c:INK},{s:'6 ÷ 2',t:T('tres más dos por cuatro menos seis dividido en dos',0,6),c:INK,box:1,bc:'#e0a800'}]);
+rowF(9,500,92,[{s:'=  3  +  8  −  3',t:T('la cuenta queda tres más ocho menos tres'),c:INK}]);
+rowF(9,660,92,[{s:'=  11  −  3',t:T('tres más ocho once'),c:INK}]);
+rowF(9,820,100,[{s:'=  ',t:T('once menos tres ocho'),c:GRAY},{s:'8',t:T('el resultado es ocho',0,3),c:PURP,box:1}]);
+// pagina 10: casos rapidos
+label(10,T('miremos cuatro casos rápidos'),190,'Casos rápidos',GRAY,56);
+const RY=[370,540,710,880],G1=130,G2=720,G3=1360,SZ=74;
+const CRs=[
+ ['2 + 3 × 4','= 2 + 12','= 14',T('dos más tres por cuatro'),T('primero tres por cuatro'),T('y después dos más doce',0,4)],
+ ['10 − 2 × 3','= 10 − 6','= 4',T('diez menos dos por tres'),T('primero dos por tres'),T('diez menos seis',0,2)],
+ ['6 + 4 ÷ 2','= 6 + 2','= 8',T('seis más cuatro dividido en dos'),T('primero cuatro dividido en dos'),T('seis más dos',0,2)],
+ ['5 × 2 + 3 × 4','= 10 + 12','= 22',T('cinco por dos más tres por cuatro'),T('las dos multiplicaciones primero'),T('después la suma veintidós',0,3)]];
+CRs.forEach(([a,b,r,ta,tb,tr],i)=>{
+  rowF(10,RY[i],SZ,[{s:a,t:ta,c:INK}],{x:G1,align:'left'});
+  rowF(10,RY[i],SZ,[{s:b,t:tb,c:GREEN}],{x:G2,align:'left'});
+  rowF(10,RY[i],SZ,[{s:r,t:tr,c:PURP,box:1}],{x:G3,align:'left'});});
+// pagina 11: respuesta
+rowF(11,280,100,[{f:'H',t:T('media sandía más una piña por un limón es veinticinco')},{s:' + ',t:T('media sandía más una piña por un limón es veinticinco',0,2),c:GRAY},{f:'P',t:T('media sandía más una piña por un limón es veinticinco',0,3)},{s:' × ',t:T('media sandía más una piña por un limón es veinticinco',0,5),c:GRAY},{f:'L',t:T('media sandía más una piña por un limón es veinticinco',0,7)},{s:'  =  ',t:T('media sandía más una piña por un limón es veinticinco',0,8),c:GRAY},{s:'25',t:T('media sandía más una piña por un limón es veinticinco',0,9),c:PURP,box:1}]);
+add(T('la respuesta es la b'),(c,p)=>{c.globalAlpha=p;c.fillStyle=PURP;rr(c,1200,11*PG+390+(1-p)*16,560,110,28);c.fill();c.fillStyle='#fff';c.font=font(60);c.fillText('Respuesta: B',1240,11*PG+465+(1-p)*16);c.globalAlpha=1;});
+const T2=T('miremos otra vez las cuatro');
+const OP2=[['A','30',130,560,T('la a treinta'),'media sandía entera',RED],['B','25',990,560,T('y la b veinticinco'),'¡la correcta!',PURP],['C','40',130,810,T('la c cuarenta'),'sumó primero',RED],['D','60',990,810,T('la d sesenta'),'los dos errores',RED]];
+OP2.forEach(([L,v,x,y,tt,tag,col])=>{
+  add(T2,(c,p)=>chip(c,11,x,y,L,v,L==='B'?'hit':'dim',p),{until:tt});
+  add(tt,(c,p)=>chip(c,11,x,y,L,v,L==='B'?'hit':'dim',1,tag,col));});
+// pagina 12: resumen
+label(12,T('para no caer'),200,'Para no caer: 3 pasos',GRAY,64);
+rowF(12,400,60,[{s:'1  ',t:T('uno averigua'),c:PURP},{s:'Valor de cada objeto  (¿hay uno cortado?)',t:T('uno averigua'),c:INK}],{x:160,align:'left'});
+rowF(12,580,60,[{s:'2  ',t:T('dos reemplaza'),c:PURP},{s:'Reemplaza cada dibujo por su número',t:T('dos reemplaza'),c:INK}],{x:160,align:'left'});
+rowF(12,760,60,[{s:'3  ',t:T('tres primero multiplicaciones'),c:PURP},{s:'Primero  × ÷   después  + −',t:T('tres primero multiplicaciones'),c:INK}],{x:160,align:'left'});
+rowF(12,860,46,[{s:'(salvo que haya paréntesis)',t:T('salvo que haya'),c:GRAY}],{x:250,align:'left'});
+// camara: solo baja entre bloques
+const PANS=[T('casi siempre por una')-0.7,T('empecemos por descubrir')-0.6,T('ahora la segunda línea')-0.6,T('la tercera línea')-0.6,T('y aquí está la primera')-0.6,T('ahora tenemos todo')-0.6,T('y llegamos a la segunda trampa')-0.6,T('entonces primero la multiplicación')-0.8,T('hagamos un caso a fondo')-0.6,T('miremos cuatro casos rápidos')-0.6,T('volvamos a la pregunta')-0.6,T('para no caer')-0.6];
+let curT=0;
+function camY(tv){let pg=0;PANS.forEach(t=>{const s=V(t);pg+=eio(clamp((tv-s)/1.2));});return pg*PG;}
+window.drawFrame=function(tv){curT=tv;
+  ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle='#fbfaf5';ctx.fillRect(0,0,1920,1080);
+  const cy=camY(tv);
+  ctx.save();ctx.translate(0,-cy);
+  ctx.strokeStyle='#e8e6dc';ctx.lineWidth=1;ctx.beginPath();
+  const g0=Math.floor(cy/60)*60;for(let y=g0;y<=cy+1080;y+=60){ctx.moveTo(0,y+0.5);ctx.lineTo(1920,y+0.5);}for(let x=0;x<=1920;x+=60){ctx.moveTo(x+0.5,cy);ctx.lineTo(x+0.5,cy+1080);}ctx.stroke();
+  for(const it of items){ if(tv<it.t||(it.until!==null&&tv>=it.until))continue; ctx.save();const p=eo(clamp((tv-it.t)/it.dur)); ctx.textAlign='left'; it.fn(ctx,p); ctx.restore();}
+  ctx.restore();
+  const ps=PAUSE_AT+LEAD, pe=ps+PAUSE;
+  if(tv>=ps&&tv<pe+0.4){const a=clamp(Math.min((tv-ps)/0.3,(pe+0.4-tv)/0.4));const rem=Math.max(0,pe-tv);
+    ctx.globalAlpha=a;ctx.fillStyle='#fbfaf5';ctx.fillRect(0,0,1920,150);
+    ctx.fillStyle=INK;ctx.font=font(46);ctx.textAlign='left';ctx.fillText('Piensa unos momentos…',160,66);
+    ctx.textAlign='right';ctx.fillStyle=PURP;ctx.font=font(56);ctx.fillText(String(Math.ceil(rem)),1700,66);ctx.textAlign='left';
+    ctx.fillStyle='#e0ddd0';rr(ctx,160,92,1540,26,13);ctx.fill();ctx.fillStyle=PURP;rr(ctx,160,92,Math.max(26,1540*rem/PAUSE),26,13);ctx.fill();ctx.globalAlpha=1;}
+  if(logo.complete&&logo.naturalWidth)ctx.drawImage(logo,1790,24,100,100);
+};
+window.ready=new Promise(r=>{const chk=()=>{(logo.complete)?r():setTimeout(chk,50)};chk();});
+</script>
