@@ -12,7 +12,7 @@ function WI(p,occ=0){const ps=p.toLowerCase().split(' ');const hits=[];
   const h=occ<0?hits[hits.length+occ]:hits[occ];if(h===undefined)throw new Error('no esta: '+p+' #'+occ);return h;}
 function T(p,occ=0,off=0){return WORDS[WI(p,occ)+off][1];}      // inicio de la palabra
 function TE(p,occ=0,off=0){return WORDS[WI(p,occ)+off][2];}      // fin de la palabra
-const PAUSE_AT=22.8,PAUSE=10,LEAD=0.6;
+const PAUSE_AT=22.8,PAUSE=30,LEAD=0.6;
 const V=t=>t<PAUSE_AT?t+LEAD:t+LEAD+PAUSE;
 const REVEAL=PAUSE_AT+LEAD+PAUSE;
 const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
