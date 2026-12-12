@@ -119,9 +119,9 @@ add(B4.s,(c,p)=>{chip(c,560,P3+900,800,80,GREEN,null,p,0,26);txt(c,'Conviene la 
 
 // =============== PÁGINA 4: regla rápida ===============
 const P4=O(4);
-const C1=seg(72.26,77.89,'Hay una regla rápida. Si el diámetro se multiplica por dos, el área se multiplica por dos por dos');
-const C2=seg(79.36,80.97,'Si el diámetro se multiplica por tres');
-const C3=seg(81.32,82.74,'el área se multiplica por nueve');
+const C1={s:72.26,e:77.68,at:(k)=>({'Si el diámetro':73.68,'se multiplica por dos':74.36,'por dos por dos':76.78})[k]};
+const C2={s:78.86,e:80.52,at:(k)=>({'por tres':80.06})[k]};
+const C3={s:80.76,e:82.62,at:(k)=>({'por nueve':81.64,'nueve':81.82})[k]};
 function grid(cx,n,tStart,step,P){const sp=130,rp=58,x0=cx-(n-1)*sp/2,y0=P+440;for(let i=0;i<n*n;i++){const col=i%n,row=Math.floor(i/n);add(tStart+i*step,(c,p)=>pizza(c,x0+col*sp,y0+row*sp,rp,p),{dur:0.4});}
   add(tStart,(c,p)=>{c.globalAlpha=p;c.strokeStyle=PURP;c.lineWidth=6;c.setLineDash([16,12]);c.strokeRect(cx-n*sp/2,y0-sp/2,n*sp,n*sp);c.setLineDash([]);c.globalAlpha=1;});}
 function resLine(cx,y,L,R,tL,tR,sub){add(tL,(c,p)=>{const tot=wid(c,L+'  '+R,80);txt(c,L,cx-tot/2,y+(1-p)*12,80,INK,'left',p);});
@@ -188,8 +188,8 @@ add(E10.s,(c,p)=>{txt(c,'→ hay que calcular',1780,P6+1010,40,PURP,'right',p);}
 
 // =============== PÁGINA 7: casos rápidos y curiosidad ===============
 const P7=O(7);
-const F0=seg(130.11,131.64,'Miremos tres casos rápidos');
-const F1=seg(132.03,147.26,'De veinte a cuarenta centímetros, el área se multiplica por cuatro. De diez a treinta, el diámetro se triplica y el área se multiplica por nueve. De treinta a cuarenta y cinco, el diámetro crece uno coma cinco veces, y uno coma cinco por uno coma cinco son dos coma veinticinco');
+const F0={s:130.24,e:131.84,at:()=>130.24};
+const F1={s:132.32,e:147.32,at:(k)=>({'De veinte':132.32,'centímetros, el área':133.12,'por cuatro':134.60,'De diez':135.64,'el diámetro se triplica':136.82,'por nueve':139.0,'De treinta a cuarenta':140.24,'el diámetro crece':141.72,'uno coma cinco por uno':144.16,'dos coma veinticinco':145.80})[k]};
 const F2=seg(148.01,151.46,'Y una curiosidad: ¿una pizza de treinta o dos de veinte?');
 const F3=seg(152.03,154.02,'La de treinta tiene doscientos veinticinco pi');
 const F4=seg(154.52,156.23,'Dos de veinte tienen doscientos pi');
@@ -234,8 +234,8 @@ CARDS.forEach(([l,lab,why,tw],i)=>{const x=60+i*465,y=P8+380,w=435,h=470;
 
 // =============== PÁGINA 9: tres pasos ===============
 const P9=O(9);
-const H1=seg(185.61,192.57,'Recuerda los tres pasos. Uno: calcula el área, pi por el radio al cuadrado. Dos: divide el precio por el área');
-const H2=seg(193.09,196.22,'Tres: elige el que cueste menos por centímetro cuadrado');
+const H1={s:185.78,e:195.0,at:(k)=>({'Uno':187.58,'Dos:':191.12})[k]};
+const H2={s:193.66,e:196.2,at:()=>193.66};
 const H3=seg(196.79,198.21,'Nos vemos en el próximo video');
 add(H1.s,(c,p)=>txt(c,'Tres pasos',100,P9+190,50,GRAY,'left',p));
 const STEPS=[['1','Calcula el área','π × r²',H1.at('Uno')],['2','Divide el precio por el área','pesos por cada cm²',H1.at('Dos:')],['3','Elige el que cueste menos','por cada centímetro cuadrado',H2.s]];
