@@ -177,6 +177,8 @@ jobs:
   # ---------------------------------------------------------------- pizarra (estilo 08)
   pizarra:
     if: inputs.motor == 'pizarra' && inputs.modo == 'video'
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -204,3 +206,9 @@ jobs:
           name: video-${{ inputs.codigo }}
           path: L19_que_pizza_conviene.mp4
           retention-days: 1
+      - name: Dejar el video en la rama temporal
+        run: |
+          git config user.name "render"; git config user.email "render@users.noreply.github.com"
+          mkdir -p salida && cp L19_que_pizza_conviene.mp4 salida/
+          git add -f salida/L19_que_pizza_conviene.mp4
+          git commit -m "Video renderizado" && git push origin HEAD:${{ github.ref_name }}
