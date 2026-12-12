@@ -1,0 +1,266 @@
+<!doctype html><meta charset=utf-8><body style="margin:0;background:#fbfaf5"><canvas id=c width=1920 height=1080></canvas>
+<script>
+// L19 ¿Qué pizza conviene más? Pizarra con diseño propio (pizzas a escala, cuadrículas, barras).
+const cv=document.getElementById('c'),ctx=cv.getContext('2d');
+const logo=new Image();logo.src='logo_l19.png';
+const F='DejaVu Sans';
+const GREEN='#0f8b8d',RED='#d62839',PURP='#6a3fa0',INK='#1c1c28',YEL='#ffe066',GRAY='#7a7a86',NEU='#9fb4d6';
+const PAUSE_AT=18.6,PAUSE=12,LEAD=0.6;
+const V=t=>t<PAUSE_AT?t+LEAD:t+LEAD+PAUSE;
+window.V=V;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const PG=1080, O=n=>n*PG;
+const items=[];
+function add(t,fn,o={}){items.push({t:V(t),until:o.until?V(o.until):1e9,dur:o.dur||0.5,fn});}
+function font(sz,bold=true){return (bold?'bold ':'')+sz+'px "'+F+'"';}
+let curT=0;
+// tiempo de una palabra dentro de un tramo de voz: seg(inicio,fin,'texto').at('subcadena')
+function seg(s,e,txt){const L=txt.toLowerCase();return{s,e,at:(sub,off=0)=>{const i=sub?L.indexOf(sub.toLowerCase()):0;if(i<0)throw new Error('no está: '+sub+' en '+txt);return +(s+(i/L.length)*(e-s)+off).toFixed(2);}};}
+function rr(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath();}
+function txt(c,s,x,y,size,col,align='left',a=1){c.globalAlpha=a;c.font=font(size);c.fillStyle=col;c.textAlign=align;c.textBaseline='alphabetic';c.fillText(s,x,y);c.textAlign='left';c.globalAlpha=1;}
+function wid(c,s,size){c.font=font(size);return c.measureText(s).width;}
+function chip(c,x,y,w,h,fill,stroke,a=1,lw=4,r=22){c.globalAlpha=a;c.fillStyle=fill;c.strokeStyle=stroke;c.lineWidth=lw;rr(c,x,y,w,h,r);c.fill();if(stroke)c.stroke();c.globalAlpha=1;}
+function hArrow(c,x1,x2,y,col,p,both=false,lw=8){const xe=x1+(x2-x1)*p;c.strokeStyle=col;c.fillStyle=col;c.lineWidth=lw;c.lineCap='round';c.beginPath();c.moveTo(x1,y);c.lineTo(xe,y);c.stroke();
+  if(p>0.85||both){const d=x2>x1?1:-1;c.beginPath();c.moveTo(xe+16*d,y);c.lineTo(xe-18*d,y-16);c.lineTo(xe-18*d,y+16);c.closePath();c.fill();}
+  if(both){c.beginPath();c.moveTo(x1-16,y);c.lineTo(x1+18,y-16);c.lineTo(x1+18,y+16);c.closePath();c.fill();}}
+function dim(c,x1,x2,y,label,p,col=INK){c.globalAlpha=p;const m=(x1+x2)/2,h=(x2-x1)/2*p;c.strokeStyle=col;c.fillStyle=col;c.lineWidth=7;c.lineCap='round';
+  c.beginPath();c.moveTo(m-h,y);c.lineTo(m+h,y);c.stroke();
+  [[m-h,1],[m+h,-1]].forEach(([x,d])=>{c.beginPath();c.moveTo(x,y);c.lineTo(x+d*20,y-13);c.lineTo(x+d*20,y+13);c.closePath();c.fill();});
+  if(label){c.font=font(50);c.textAlign='center';c.fillText(label,m,y+62);c.textAlign='left';}c.globalAlpha=1;}
+const PEP=[[0,0],[.45,.05],[-.45,-.05],[.2,.42],[-.2,-.42],[.25,-.4],[-.25,.4],[.66,-.25],[-.66,.25],[.05,.7],[-.05,-.7]];
+function pizza(c,cx,cy,r,p=1,o={}){c.save();c.globalAlpha=p;c.translate(cx,cy);const s=0.72+0.28*p;c.scale(s,s);
+  c.fillStyle='#dca04f';c.strokeStyle='#a8661c';c.lineWidth=Math.max(2,r*0.03);c.beginPath();c.arc(0,0,r,0,7);c.fill();c.stroke();
+  c.fillStyle='#d7452b';c.beginPath();c.arc(0,0,r*0.9,0,7);c.fill();
+  c.fillStyle='#f8d56b';c.beginPath();c.arc(0,0,r*0.82,0,7);c.fill();
+  c.fillStyle='#b3262c';c.strokeStyle='#7d1a1f';c.lineWidth=Math.max(1,r*0.012);
+  for(const [x,y] of PEP){c.beginPath();c.arc(x*r,y*r,r*0.11,0,7);c.fill();c.stroke();}
+  if(o.glow){c.globalAlpha=p*o.glow;c.fillStyle=YEL;c.beginPath();c.arc(0,0,r,0,7);c.fill();}
+  c.restore();}
+function wrap(c,s,size,maxW){c.font=font(size);const w=s.split(' ');const L=[];let cur='';for(const x of w){const t=cur?cur+' '+x:x;if(c.measureText(t).width>maxW&&cur){L.push(cur);cur=x;}else cur=t;}if(cur)L.push(cur);return L;}
+
+// =============== PÁGINA 0: gancho ===============
+const S0=seg(0,6.55,'Una pizzería vende una pizza de veinte centímetros a seis mil pesos, y una de cuarenta centímetros a doce mil pesos');
+const X20=520,X40=1250,CY=400;
+add(S0.at('una pizza de veinte'),(c,p)=>pizza(c,X20,CY,115,p));
+add(S0.at('veinte centímetros'),(c,p)=>dim(c,X20-115,X20+115,660,'20 cm',p),{dur:0.7});
+add(S0.at('seis mil'),(c,p)=>{const y=815;chip(c,X20-110,y-45+(1-p)*14,220,90,'#fff',INK,p);txt(c,'$6.000',X20,y+17+(1-p)*14,50,INK,'center',p);});
+add(S0.at('y una de cuarenta'),(c,p)=>pizza(c,X40,CY,230,p),{dur:0.7});
+add(S0.at('cuarenta centímetros'),(c,p)=>dim(c,X40-230,X40+230,660,'40 cm',p),{dur:0.7});
+add(S0.at('doce mil'),(c,p)=>{const y=815;chip(c,X40-130,y-45+(1-p)*14,260,90,'#fff',INK,p);txt(c,'$12.000',X40,y+17+(1-p)*14,50,INK,'center',p);});
+add(7.2,(c,p)=>txt(c,'¿Cuál conviene más?',80,250+(1-p)*14,62,INK,'left',p));
+const OPT=[['A','La de 20 cm',8.9],['B','La de 40 cm',10.7],['C','Da lo mismo',12.6],['D','No se puede saber',14.4]];
+OPT.forEach(([l,tx,t],i)=>{const x=60+i*455,y=880;
+  add(t,(c,p,tv)=>{const hl=(l==='C')&&tv>=V(20.5)&&tv<V(33.4)?eo(clamp((tv-V(20.5))/0.4)):0;
+    chip(c,x,y+(1-p)*16,430,96,hl>0?YEL:'#fff',INK,p);
+    txt(c,l,x+24,y+68+(1-p)*16,52,PURP,'left',p);txt(c,tx,x+88,y+62+(1-p)*16,30,INK,'left',p);});});
+// después de la pausa
+const S1=seg(21.72,24.19,'Razona así: la pizza grande mide el doble');
+add(S1.at('mide el doble'),(c,p)=>{hArrow(c,665,990,655,GREEN,p);txt(c,'×2',827,625,72,GREEN,'center',p);},{dur:0.7});
+add(24.6,(c,p)=>{hArrow(c,665,990,815,GREEN,p);txt(c,'×2',827,785,72,GREEN,'center',p);},{dur:0.7});
+const S2=seg(27.74,30.13,'Pero ese razonamiento compara el ancho de la pizza');
+add(S2.at('compara'),(c,p,tv)=>{const pulse=0.6+0.4*Math.sin((tv-V(S2.at('compara')))*8);c.globalAlpha=p*pulse;c.strokeStyle=RED;c.lineWidth=14;c.lineCap='round';
+  [[X20-115,X20+115],[X40-230,X40+230]].forEach(([a,b])=>{c.beginPath();c.moveTo(a,660);c.lineTo(b,660);c.stroke();});c.globalAlpha=1;},{until:32.2});
+const S3=seg(30.59,33.26,'Y tú no te comes el ancho. Te comes la superficie.');
+add(S3.at('no te comes'),(c,p)=>{c.globalAlpha=p;c.strokeStyle=RED;c.lineWidth=12;c.lineCap='round';
+  [X20,X40].forEach(x=>{c.beginPath();c.moveTo(x-34,660-34);c.lineTo(x+34,660+34);c.moveTo(x+34,660-34);c.lineTo(x-34,660+34);c.stroke();});c.globalAlpha=1;},{until:33.4});
+add(S3.at('Te comes la'),(c,p)=>{pizza(c,X20,CY,115,1,{glow:0.6*p});pizza(c,X40,CY,230,1,{glow:0.6*p});txt(c,'superficie',827,400,46,PURP,'center',p);},{dur:0.8});
+
+// =============== PÁGINA 1: el área ===============
+const P1=O(1);
+add(34.16,(c,p)=>{txt(c,'La superficie se llama ',100,P1+250+(1-p)*14,66,INK,'left',p);const w=wid(c,'La superficie se llama ',66);
+  const hp=eo(clamp((curT-V(35.2))/0.6));c.fillStyle=YEL;c.fillRect(100+w-10,P1+190,(wid(c,'área',66)+20)*hp,92);txt(c,'área',100+w,P1+250+(1-p)*14,66,PURP,'left',p);});
+const CXc=480,CYc=P1+640,Rc=190;
+add(35.6,(c,p)=>{c.globalAlpha=p;c.fillStyle='#fbe8a6';c.strokeStyle=INK;c.lineWidth=6;c.beginPath();c.arc(CXc,CYc,Rc*p,0,7);c.fill();c.stroke();c.globalAlpha=1;},{dur:0.8});
+const A2=seg(36.47,38.76,'Se calcula con pi por el radio al cuadrado');
+const A3=seg(39.5,44.64,'El radio es la mitad del diámetro. Y fíjate en el cuadrado: el radio se multiplica por sí mismo.');
+const FX=900,FY=P1+480,FP=[['Área',INK],[' = ',GRAY],['π',GREEN],[' × r²',PURP]];
+[A2.at('Se calcula'),A2.at('Se calcula',0.4),A2.at('pi por'),A2.at('el radio al cuadrado')].forEach((t,i)=>add(t,(c,p)=>{c.font=font(110);let x=FX;for(let j=0;j<i;j++)x+=wid(c,FP[j][0],110);txt(c,FP[i][0],x,FY+(1-p)*14,110,FP[i][1],'left',p);
+  if(i===2){txt(c,'π ≈ 3,14',x,FY+70,46,GREEN,'left',p);}},{dur:0.5}));
+add(A3.at('El radio'),(c,p)=>{c.strokeStyle=PURP;c.lineWidth=9;c.lineCap='round';c.beginPath();c.moveTo(CXc,CYc);c.lineTo(CXc+Rc*p,CYc);c.stroke();txt(c,'r',CXc+Rc/2,CYc+58,52,PURP,'center',p);c.fillStyle=INK;c.beginPath();c.arc(CXc,CYc,8,0,7);c.fill();},{dur:0.7});
+add(A3.at('mitad del diámetro'),(c,p)=>{c.globalAlpha=p;c.strokeStyle=INK;c.setLineDash([14,12]);c.lineWidth=5;c.beginPath();c.moveTo(CXc-Rc,CYc+Rc+36);c.lineTo(CXc+Rc,CYc+Rc+36);c.stroke();c.setLineDash([]);c.globalAlpha=1;txt(c,'diámetro = 2 × r',CXc,CYc+Rc+96,40,INK,'center',p);
+  txt(c,'r = diámetro ÷ 2',900,P1+690,60,INK,'left',p);},{dur:0.7});
+add(A3.at('fíjate en el cuadrado'),(c,p)=>{c.globalAlpha=p*0.75;c.fillStyle='#cdbbe8';c.strokeStyle=PURP;c.lineWidth=6;c.fillRect(CXc,CYc-Rc*p,Rc,Rc*p);c.strokeRect(CXc,CYc-Rc*p,Rc,Rc*p);c.globalAlpha=1;
+  if(p>0.7)txt(c,'r × r',CXc+Rc/2,CYc-Rc/2+16,48,PURP,'center',(p-0.7)/0.3);},{dur:0.9});
+add(A3.at('se multiplica por sí mismo'),(c,p)=>{txt(c,'r² = r × r',900,P1+800,60,PURP,'left',p);});
+
+// =============== PÁGINA 2: cálculos ===============
+const P2=O(2);
+const A5=seg(46.97,50.98,'La pizza de veinte centímetros tiene radio diez. Diez por diez, cien.');
+const A6=seg(51.6,54.7,'Cien por pi, unos trescientos catorce centímetros cuadrados.');
+const A7=seg(55.54,56.94,'La de cuarenta tiene radio veinte.');
+const A8=seg(57.57,59.29,'Veinte por veinte, cuatrocientos.');
+const A9=seg(59.83,62.57,'Cuatrocientos por pi, unos mil doscientos cincuenta y siete.');
+add(45.7,(c,p)=>txt(c,'Calculemos',100,P2+170,44,GRAY,'left',p));
+const CL=480,CR=1330;
+function calcCol(x,tPizza,r,label,lines){
+  add(tPizza,(c,p)=>{pizza(c,x,P2+360,r,p);txt(c,label,x,P2+600,46,INK,'center',p);},{dur:0.7});
+  lines.forEach(([s,t,col,box],i)=>add(t,(c,p)=>{const y=P2+710+i*95+(1-p)*14;if(box){c.globalAlpha=p;c.strokeStyle=col;c.lineWidth=5;const w=wid(c,s,54);rr(c,x-w/2-18,y-52,w+36,76,16);c.stroke();c.globalAlpha=1;}txt(c,s,x,y,54,col,'center',p);}));
+}
+calcCol(CL,A5.at('La pizza'),80,'Pizza de 20 cm',[['r = 10',A5.at('tiene radio diez'),INK],['10 × 10 = 100',A5.at('Diez por diez'),INK],['100 × π ≈ 314 cm²',A6.at('Cien por pi'),PURP,true]]);
+calcCol(CR,A7.at('La de cuarenta'),160,'Pizza de 40 cm',[['r = 20',A7.at('tiene radio veinte'),INK],['20 × 20 = 400',A8.at('Veinte por veinte'),INK],['400 × π ≈ 1.257 cm²',A9.at('Cuatrocientos por pi'),PURP,true]]);
+
+// =============== PÁGINA 3: cuatro veces ===============
+const P3=O(3);
+const B1=seg(63.54,66.52,'La grande tiene cuatro veces más pizza. No el doble');
+const B2=seg(66.95,67.68,'cuatro veces');
+const B3=seg(68.19,69.22,'Y cuesta solo el doble');
+const B4=seg(69.84,71.18,'Por eso conviene la de cuarenta');
+add(B1.at('La grande'),(c,p)=>{pizza(c,1250,P3+500,160,p);txt(c,'1 pizza de 40 cm',1250,P3+730,44,INK,'center',p);},{dur:0.7});
+[[380,420],[540,420],[380,580],[540,580]].forEach(([x,y],i)=>add(B1.at('cuatro veces')+i*0.3,(c,p)=>pizza(c,x,P3+y,80,p),{dur:0.5}));
+add(B1.at('cuatro veces'),(c,p)=>txt(c,'4 pizzas de 20 cm',460,P3+730,44,INK,'center',p));
+add(B1.at('más pizza'),(c,p)=>txt(c,'=',850,P3+560,150,PURP,'center',p));
+add(B1.at('No el doble'),(c,p,tv)=>{txt(c,'×2',760,P3+320,90,GRAY,'center',p);const sp=eo(clamp((tv-V(B2.s))/0.4));if(sp>0){c.strokeStyle=RED;c.lineWidth=9;c.lineCap='round';c.beginPath();c.moveTo(700,P3+300);c.lineTo(700+120*sp,P3+300-0*sp);c.stroke();}});
+add(B2.s+0.3,(c,p)=>txt(c,'×4',940,P3+320,100,GREEN,'center',p));
+add(B3.at('cuesta'),(c,p)=>{chip(c,170,P3+790,580,90,'#fff',INK,p);txt(c,'4 × $6.000 = $24.000',460,P3+853,42,INK,'center',p);
+  chip(c,1110,P3+790,280,90,'#fff',INK,p);txt(c,'$12.000',1250,P3+853,46,INK,'center',p);});
+add(B3.at('el doble'),(c,p)=>txt(c,'×2 en precio',1650,P3+853,40,GREEN,'center',p));
+add(B4.s,(c,p)=>{chip(c,560,P3+900,800,80,GREEN,null,p,0,26);txt(c,'Conviene la de 40 cm',960,P3+958,50,'#fff','center',p);});
+
+// =============== PÁGINA 4: regla rápida ===============
+const P4=O(4);
+const C1=seg(72.26,77.89,'Hay una regla rápida. Si el diámetro se multiplica por dos, el área se multiplica por dos por dos');
+const C2=seg(79.36,80.97,'Si el diámetro se multiplica por tres');
+const C3=seg(81.32,82.74,'el área se multiplica por nueve');
+function grid(cx,n,tStart,step,P){const sp=130,rp=58,x0=cx-(n-1)*sp/2,y0=P+440;for(let i=0;i<n*n;i++){const col=i%n,row=Math.floor(i/n);add(tStart+i*step,(c,p)=>pizza(c,x0+col*sp,y0+row*sp,rp,p),{dur:0.4});}
+  add(tStart,(c,p)=>{c.globalAlpha=p;c.strokeStyle=PURP;c.lineWidth=6;c.setLineDash([16,12]);c.strokeRect(cx-n*sp/2,y0-sp/2,n*sp,n*sp);c.setLineDash([]);c.globalAlpha=1;});}
+function resLine(cx,y,L,R,tL,tR,sub){add(tL,(c,p)=>{const tot=wid(c,L+'  '+R,80);txt(c,L,cx-tot/2,y+(1-p)*12,80,INK,'left',p);});
+  add(tR,(c,p)=>{const tot=wid(c,L+'  '+R,80);txt(c,R,cx-tot/2+wid(c,L+'  ',80),y+(1-p)*12,80,GREEN,'left',p);txt(c,sub,cx,y+70,44,GRAY,'center',p);});}
+add(C1.at('Si el diámetro'),(c,p)=>txt(c,'Diámetro × 2',480,P4+250,64,INK,'center',p));
+grid(480,2,C1.at('se multiplica por dos')+0.2,0.25,P4);
+resLine(480,P4+850,'2 × 2','= 4',C1.at('por dos por dos'),78.25,'veces más área');
+add(C2.s,(c,p)=>txt(c,'Diámetro × 3',1300,P4+250,64,INK,'center',p));
+grid(1300,3,C2.at('por tres')-0.4,0.14,P4);
+resLine(1300,P4+850,'3 × 3','= 9',C3.at('por nueve')-0.6,C3.at('nueve')+0.1,'veces más área');
+
+// =============== PÁGINA 5: caso a fondo ===============
+const P5=O(5);
+const D0=seg(84.16,85.3,'Hagamos un caso a fondo');
+const D1=seg(85.79,90.8,'Ahora la pizzería vende una de treinta centímetros a nueve mil pesos, y una de cuarenta a catorce mil');
+const D2=seg(91.73,92.46,'Radio quince');
+const D3=seg(92.96,94.75,'quince por quince, doscientos veinticinco');
+const D4=seg(95.29,97.93,'Por pi, unos setecientos siete centímetros cuadrados');
+const D5=seg(98.67,99.26,'Radio veinte');
+const D6=seg(99.64,100.92,'mil doscientos cincuenta y siete');
+add(84.2,(c,p)=>txt(c,'Caso a fondo',100,P5+160,44,GRAY,'left',p),{until:null});
+const XA=480,XB=1340,PY=P5+340;
+add(D1.at('de treinta'),(c,p)=>{pizza(c,XA,PY,105,p);},{dur:0.7});
+add(D1.at('treinta centímetros'),(c,p)=>dim(c,XA-105,XA+105,P5+520,'30 cm',p),{dur:0.7});
+add(D1.at('nueve mil'),(c,p)=>{chip(c,XA-110,P5+605+(1-p)*14,220,80,'#fff',INK,p);txt(c,'$9.000',XA,P5+662+(1-p)*14,44,INK,'center',p);});
+add(D1.at('y una de cuarenta'),(c,p)=>pizza(c,XB,PY,140,p),{dur:0.7});
+add(D1.at('cuarenta a'),(c,p)=>dim(c,XB-140,XB+140,P5+520,'40 cm',p),{dur:0.7});
+add(D1.at('catorce mil'),(c,p)=>{chip(c,XB-130,P5+605+(1-p)*14,260,80,'#fff',INK,p);txt(c,'$14.000',XB,P5+662+(1-p)*14,44,INK,'center',p);});
+function cl(x,t,s,col,i,box){add(t,(c,p)=>{const y=P5+755+i*85+(1-p)*14;if(box){c.globalAlpha=p;c.strokeStyle=col;c.lineWidth=5;const w=wid(c,s,50);rr(c,x-w/2-18,y-48,w+36,70,16);c.stroke();c.globalAlpha=1;}txt(c,s,x,y,50,col,'center',p);});}
+cl(XA,D2.s,'r = 15',INK,0);cl(XA,D3.at('quince por'),'15 × 15 = 225',INK,1);cl(XA,D4.s,'225 × π ≈ 707 cm²',PURP,2,true);
+cl(XB,D5.s,'r = 20',INK,0);cl(XB,D6.s-0.35,'20 × 20 = 400',INK,1);cl(XB,D6.s+0.2,'400 × π ≈ 1.257 cm²',PURP,2,true);
+
+// =============== PÁGINA 6: precio por 100 cm² ===============
+const P6=O(6);
+const E1=seg(102.09,105.88,'Para comparar, calculamos cuánto cuesta cada cien centímetros cuadrados');
+const E2=seg(106.59,107.16,'La de treinta');const E3=seg(107.64,109.64,'unos mil doscientos setenta y tres pesos');
+const E4=seg(110.3,110.93,'La de cuarenta');const E5=seg(111.36,113.0,'unos mil ciento catorce pesos');
+const E6=seg(113.78,115.63,'Conviene la de cuarenta, aunque por poco');
+const E7=seg(116.72,123.49,'¿Y si la de cuarenta costara diecisiete mil pesos? Saldría a mil trescientos cincuenta y tres pesos cada cien centímetros cuadrados');
+const E8=seg(124.14,125.21,'Ahora conviene la de treinta');
+const E9=seg(125.92,127.82,'Lo más grande no siempre es lo más barato');
+const E10=seg(128.34,129.07,'Hay que calcular');
+const SC=0.62,BX=640,BH=90,Y30=P6+470,Y40=P6+620;
+add(E1.s,(c,p)=>{txt(c,'Pesos por cada 100 cm²',100,P6+270+(1-p)*14,66,INK,'left',p);
+  c.globalAlpha=p;c.fillStyle='#fbe8a6';c.fillRect(1560,P6+200,130,130);c.strokeStyle='#c9a64a';c.lineWidth=2;for(let i=1;i<10;i++){c.beginPath();c.moveTo(1560+i*13,P6+200);c.lineTo(1560+i*13,P6+330);c.moveTo(1560,P6+200+i*13);c.lineTo(1690,P6+200+i*13);c.stroke();}
+  c.strokeStyle=INK;c.lineWidth=5;c.strokeRect(1560,P6+200,130,130);c.globalAlpha=1;txt(c,'100 cm²',1625,P6+375,34,GRAY,'center',p);});
+add(E2.s,(c,p)=>{txt(c,'30 cm',100,Y30+48,48,INK,'left',p);txt(c,'$9.000',100,Y30+100,38,GRAY,'left',p);});
+add(E4.s,(c,p,tv)=>{txt(c,'40 cm',100,Y40+48,48,INK,'left',p);
+  const t17=V(E7.at('diecisiete'));
+  if(tv<t17)txt(c,'$14.000',100,Y40+100,38,GRAY,'left',p);else{txt(c,'$14.000',100,Y40+100,38,'#b5b5bd','left',1);c.strokeStyle=RED;c.lineWidth=5;c.beginPath();c.moveTo(96,Y40+88);c.lineTo(96+wid(c,'$14.000',38)+8,Y40+88);c.stroke();
+    const q=eo(clamp((tv-t17)/0.5));txt(c,'$17.000',100+wid(c,'$14.000',38)+28,Y40+100,38,RED,'left',q);}});
+add(E3.at('mil doscientos'),(c,p,tv)=>{const tf=V(E8.at('conviene'));const col=tv>=tf?GREEN:NEU;const len=1273*SC*p;c.fillStyle=col;rr(c,BX,Y30,len,BH,14);c.fill();if(p>0.9)txt(c,'$1.273',BX+len+22,Y30+64,56,col===GREEN?GREEN:INK,'left',(p-0.9)/0.1);},{dur:1.0});
+add(E5.at('mil ciento'),(c,p,tv)=>{
+  const tg=V(E7.at('mil trescientos'));const g2=eo(clamp((tv-tg)/1.2));
+  const win=tv>=V(E6.s)&&tv<tg;const col=tv<V(E6.s)?NEU:(win?GREEN:(tv>=tg?RED:NEU));
+  const base=1114*SC*p, ext=(1353-1114)*SC*g2, len=base+ext;
+  c.fillStyle=col;rr(c,BX,Y40,len,BH,14);c.fill();
+  if(p>0.9){const v=g2>0.5?'$1.353':'$1.114';txt(c,v,BX+len+22,Y40+64,56,col===GREEN?GREEN:(col===RED?RED:INK),'left',(p-0.9)/0.1);}},{dur:1.0});
+add(E6.at('Conviene'),(c,p)=>{chip(c,100,P6+760,1700,100,YEL,null,p,0,26);txt(c,'Conviene la de 40 cm, aunque por poco',950,P6+827,56,INK,'center',p);},{until:E8.s});
+add(E6.at('por poco'),(c,p)=>{txt(c,'solo $159 menos',BX+1114*SC+190,Y40+155,38,GREEN,'left',p);},{until:E7.at('diecisiete')});
+add(E8.at('Ahora conviene'),(c,p)=>{chip(c,100,P6+760,1700,100,YEL,null,p,0,26);txt(c,'Ahora conviene la de 30 cm',950,P6+827,56,INK,'center',p);});
+add(E9.s,(c,p)=>{chip(c,100,P6+880,1700,90,'#fff',PURP,p,5,26);txt(c,'Lo más grande no siempre es lo más barato',950,P6+942,48,INK,'center',p);});
+add(E10.s,(c,p)=>{txt(c,'→ hay que calcular',1780,P6+1010,40,PURP,'right',p);});
+
+// =============== PÁGINA 7: casos rápidos y curiosidad ===============
+const P7=O(7);
+const F0=seg(130.11,131.64,'Miremos tres casos rápidos');
+const F1=seg(132.03,147.26,'De veinte a cuarenta centímetros, el área se multiplica por cuatro. De diez a treinta, el diámetro se triplica y el área se multiplica por nueve. De treinta a cuarenta y cinco, el diámetro crece uno coma cinco veces, y uno coma cinco por uno coma cinco son dos coma veinticinco');
+const F2=seg(148.01,151.46,'Y una curiosidad: ¿una pizza de treinta o dos de veinte?');
+const F3=seg(152.03,154.02,'La de treinta tiene doscientos veinticinco pi');
+const F4=seg(154.52,156.23,'Dos de veinte tienen doscientos pi');
+const F5=seg(156.86,159.86,'Una pizza de treinta tiene más pizza que dos de veinte');
+add(F0.s,(c,p)=>txt(c,'Tres casos rápidos',100,P7+200,50,GRAY,'left',p));
+const ROWS=[['20 → 40 cm','diámetro ×2','área ×4',F1.at('De veinte'),F1.at('centímetros, el área'),F1.at('por cuatro')],
+ ['10 → 30 cm','diámetro ×3','área ×9',F1.at('De diez'),F1.at('el diámetro se triplica'),F1.at('por nueve')],
+ ['30 → 45 cm','diámetro ×1,5','área ×2,25',F1.at('De treinta a cuarenta'),F1.at('el diámetro crece'),F1.at('dos coma veinticinco')]];
+ROWS.forEach(([a,b,d,t1,t2,t3],i)=>{const y=P7+320+i*110;
+  add(t1,(c,p)=>txt(c,a,100,y+(1-p)*14,58,INK,'left',p));
+  add(t2,(c,p)=>{txt(c,b,700,y+(1-p)*14,52,GREEN,'left',p);hArrow(c,1170,1290,y-18,GRAY,p,false,6);});
+  add(t3,(c,p)=>{const w=wid(c,d,58);c.globalAlpha=p;c.strokeStyle=PURP;c.lineWidth=5;rr(c,1330-18,y-52+(1-p)*14,w+36,74,16);c.stroke();c.globalAlpha=1;txt(c,d,1330,y+(1-p)*14,58,PURP,'left',p);});});
+add(F1.at('uno coma cinco por uno'),(c,p)=>txt(c,'1,5 × 1,5 = 2,25',1330,P7+320+2*110+62,40,GRAY,'left',p));
+add(F2.at('¿una pizza'),(c,p)=>txt(c,'¿1 pizza de 30 cm o 2 de 20 cm?',960,P7+670,52,INK,'center',p));
+const QX=620,QY=P7+815;
+add(F2.at('de treinta'),(c,p)=>{pizza(c,QX,QY,95,p);},{dur:0.6});
+add(F2.at('dos de veinte'),(c,p)=>{pizza(c,1170,QY,63,p);pizza(c,1296,QY,63,p);},{dur:0.6});
+add(F2.at('o dos'),(c,p,tv)=>{const win=tv>=V(F5.at('tiene más'));txt(c,win?'>':'vs',900,QY+20,win?110:60,win?GREEN:GRAY,'center',p);});
+add(F3.at('doscientos'),(c,p)=>txt(c,'225π',QX,P7+975,50,PURP,'center',p));
+add(F4.at('doscientos'),(c,p)=>txt(c,'2 × 100π = 200π',1233,P7+975,46,PURP,'center',p));
+add(F5.at('tiene más'),(c,p)=>{c.globalAlpha=p;c.strokeStyle=GREEN;c.lineWidth=10;c.beginPath();c.arc(QX,QY,95*1.12,0,7);c.stroke();c.globalAlpha=1;});
+
+// =============== PÁGINA 8: vuelta a la pregunta ===============
+const P8=O(8);
+const G0=seg(160.59,161.8,'Volvamos a la pregunta');
+const G1=seg(162.21,169.76,'La de veinte cuesta mil novecientos diez pesos cada cien centímetros cuadrados. La de cuarenta, novecientos cincuenta y cinco. La respuesta es la B');
+const G2=seg(170.55,182.24,'Miremos otra vez las cuatro alternativas. La A, la de veinte, es la que da menos pizza por peso. La C es el error de comparar anchos en vez de superficies. La D no es cierta: con el área sí se puede saber');
+const G3=seg(182.86,184.85,'La B, la de cuarenta, es la correcta');
+add(G0.s,(c,p)=>txt(c,'Volvamos a la pregunta',100,P8+190,44,GRAY,'left',p));
+add(G1.at('La de veinte'),(c,p)=>{txt(c,'Por cada 100 cm²:',100,P8+290,44,GRAY,'left',p);txt(c,'20 cm → $1.910',640,P8+290,56,RED,'left',p);});
+add(G1.at('La de cuarenta'),(c,p)=>txt(c,'40 cm → $955',1180,P8+290,56,GREEN,'left',p));
+const TB=G1.at('La respuesta');
+const CARDS=[['A','La de 20 cm','Da menos pizza por peso',G2.at('La A, la de')],['B','La de 40 cm','Correcta: $955 cada 100 cm²',G3.s],['C','Da lo mismo','Error: compara anchos, no superficies',G2.at('La C es')],['D','No se puede saber','Falsa: con el área sí se puede saber',G2.at('La D no')]];
+CARDS.forEach(([l,lab,why,tw],i)=>{const x=60+i*465,y=P8+380,w=435,h=470;
+  add(162.0+i*0.15,(c,p,tv)=>{const win=tv>=V(TB);const hp=win?eo(clamp((tv-V(TB))/0.5)):0;const isB=l==='B';
+    c.globalAlpha=p*(win&&!isB?1-0.55*hp:1);
+    chip(c,x,y+(1-p)*16,w,h,(win&&isB)?PURP:'#fff',(win&&isB)?PURP:INK,1,4,24);
+    const fg=(win&&isB)?'#fff':INK;txt(c,l,x+30,y+110+(1-p)*16,96,(win&&isB)?'#fff':PURP);
+    wrap(c,lab,38,w-60).forEach((s,k)=>txt(c,s,x+30,y+185+k*46+(1-p)*16,38,fg));c.globalAlpha=1;});
+  add(tw,(c,p,tv)=>{const win=tv>=V(TB);const isB=l==='B';const fg=(win&&isB)?'#fff':INK;const a=p*(win&&!isB?0.85:1);
+    wrap(c,why,34,w-60).forEach((s,k)=>txt(c,s,x+30,y+330+k*44+(1-p)*12,34,fg,'left',a));});});
+
+// =============== PÁGINA 9: tres pasos ===============
+const P9=O(9);
+const H1=seg(185.61,192.57,'Recuerda los tres pasos. Uno: calcula el área, pi por el radio al cuadrado. Dos: divide el precio por el área');
+const H2=seg(193.09,196.22,'Tres: elige el que cueste menos por centímetro cuadrado');
+const H3=seg(196.79,198.21,'Nos vemos en el próximo video');
+add(H1.s,(c,p)=>txt(c,'Tres pasos',100,P9+190,50,GRAY,'left',p));
+const STEPS=[['1','Calcula el área','π × r²',H1.at('Uno')],['2','Divide el precio por el área','pesos por cada cm²',H1.at('Dos:')],['3','Elige el que cueste menos','por cada centímetro cuadrado',H2.s]];
+STEPS.forEach(([n,tt,sub,t],i)=>{const y=P9+380+i*200;
+  add(t,(c,p)=>{c.globalAlpha=p;c.fillStyle=PURP;c.beginPath();c.arc(170,y-18+(1-p)*14,52,0,7);c.fill();c.globalAlpha=1;txt(c,n,170,y+2+(1-p)*14,66,'#fff','center',p);
+    txt(c,tt,270,y+(1-p)*14,64,INK,'left',p);txt(c,sub,270,y+62+(1-p)*14,40,i===0?PURP:GRAY,'left',p);});});
+add(H3.s,(c,p)=>pizza(c,1560,P9+760,130,p),{dur:0.8});
+// ---------- cámara y dibujo ----------
+const PANS=[33.4,45.2,62.9,72.0,83.2,101.2,129.5,160.0,184.9];
+function camY(tv){let pg=0;PANS.forEach(t=>{pg+=eio(clamp((tv-V(t))/1.2));});return pg*PG;}
+window.drawFrame=function(tv){curT=tv;
+  ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle='#fbfaf5';ctx.fillRect(0,0,1920,1080);
+  const cy=camY(tv);
+  ctx.save();ctx.translate(0,-cy);
+  ctx.strokeStyle='#e8e6dc';ctx.lineWidth=1;ctx.beginPath();
+  const g0=Math.floor(cy/60)*60;for(let y=g0;y<=cy+1080;y+=60){ctx.moveTo(0,y+0.5);ctx.lineTo(1920,y+0.5);}for(let x=0;x<=1920;x+=60){ctx.moveTo(x+0.5,cy);ctx.lineTo(x+0.5,cy+1080);}ctx.stroke();
+  for(const it of items){ if(tv<it.t||tv>=it.until)continue; ctx.save();const p=eo(clamp((tv-it.t)/it.dur)); it.fn(ctx,p,tv); ctx.restore();}
+  ctx.restore();
+  const ps=PAUSE_AT+LEAD, pe=ps+PAUSE;
+  if(tv>=ps&&tv<pe+0.4){const a=clamp(Math.min((tv-ps)/0.3,(pe+0.4-tv)/0.4));const rem=Math.max(0,pe-tv);
+    ctx.globalAlpha=a;ctx.fillStyle='#fbfaf5';ctx.fillRect(0,0,1920,150);
+    ctx.fillStyle=INK;ctx.font=font(46);ctx.textAlign='left';ctx.fillText('Piensa unos momentos…',160,66);
+    ctx.textAlign='right';ctx.fillStyle=PURP;ctx.font=font(56);ctx.fillText(String(Math.ceil(rem)),1700,66);ctx.textAlign='left';
+    ctx.fillStyle='#e0ddd0';rr(ctx,160,92,1540,26,13);ctx.fill();ctx.fillStyle=PURP;rr(ctx,160,92,Math.max(26,1540*rem/PAUSE),26,13);ctx.fill();ctx.globalAlpha=1;}
+  if(logo.complete&&logo.naturalWidth)ctx.drawImage(logo,1790,24,100,100);
+};
+window.ready=new Promise(r=>{const chk=()=>{(logo.complete)?document.fonts.load('bold 40px "DejaVu Sans"').then(r):setTimeout(chk,50)};chk();});
+</script>
