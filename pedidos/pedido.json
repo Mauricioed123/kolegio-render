@@ -1,0 +1,8 @@
+{
+  "codigo": "prueba",
+  "formato": "h",
+  "material": [
+    {"tema": "mercado de frutas", "busquedas": "fruit market; feria de frutas; watermelon slice", "imagenes": 5, "clips": 3}
+  ],
+  "musica": {"busquedas": "playful ukulele; light marimba; happy acoustic", "cantidad": 4, "min": 90}
+}

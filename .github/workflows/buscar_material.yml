@@ -1,0 +1,59 @@
+name: buscar material
+# Busca imágenes, clips y música libres, sin usar el PC. Deja todo en la rama material-<codigo>,
+# que se borra sola a las 24 horas (limpiar_ramas_video.yml).
+# Se lanza desde la pestaña Actions o subiendo pedidos/pedido.json a una rama pedido-*.
+on:
+  workflow_dispatch:
+    inputs:
+      codigo: { description: 'Código del video (ej. l24)', required: true }
+      tema: { description: 'Tema de las imágenes y clips (vacío = solo música)', required: false }
+      busquedas: { description: 'Búsquedas separadas por ; (también en inglés)', required: false }
+      imagenes: { description: 'Cantidad de imágenes', required: false, default: '6' }
+      clips: { description: 'Cantidad de clips', required: false, default: '3' }
+      formato: { description: 'Orientación', type: choice, options: [todos, h, v], default: todos }
+      musica: { description: 'Música: búsquedas en inglés separadas por ; (vacío = sin música)', required: false }
+  push:
+    branches: ['pedido-**', 'herramientas-video']
+    paths: ['pedidos/pedido.json']
+concurrency:
+  group: material-${{ github.ref_name }}
+permissions:
+  contents: write
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - name: Preparar
+        run: |
+          pip install --quiet pillow
+          sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg > /dev/null
+      - name: Buscar y descargar
+        id: buscar
+        env:
+          EVENTO: ${{ github.event_name }}
+          P_CODIGO: ${{ inputs.codigo }}
+          P_TEMA: ${{ inputs.tema }}
+          P_BUSQUEDAS: ${{ inputs.busquedas }}
+          P_IMAGENES: ${{ inputs.imagenes }}
+          P_CLIPS: ${{ inputs.clips }}
+          P_FORMATO: ${{ inputs.formato }}
+          P_MUSICA: ${{ inputs.musica }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          SMITHSONIAN_API_KEY: ${{ secrets.SMITHSONIAN_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          FREESOUND_API_KEY: ${{ secrets.FREESOUND_API_KEY }}
+          JAMENDO_CLIENT_ID: ${{ secrets.JAMENDO_CLIENT_ID }}
+        run: python herramientas/atender_pedido.py
+      - name: Dejar el resultado en su rama temporal
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CODIGO: ${{ steps.buscar.outputs.codigo }}
+        run: |
+          cd resultado
+          git init -q -b "material-$CODIGO"
+          git config user.name "material"; git config user.email "material@users.noreply.github.com"
+          git add -A && git commit -qm "Material de $CODIGO"
+          git push -q -f "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "material-$CODIGO"
