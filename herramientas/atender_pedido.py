@@ -60,7 +60,7 @@ def main():
     fmt = p.get("formato") if p.get("formato") in ("h", "v") else "todos"
     os.makedirs(SAL, exist_ok=True)
     for m in p.get("material") or []:
-        correr(os.path.join(B, "buscar_material.py"), m["tema"], "--busquedas", m.get("busquedas", ""),
+        correr(os.path.join(B, "buscar_material_nube.py"), m["tema"], "--busquedas", m.get("busquedas", ""),
                "--imagenes", min(int(m.get("imagenes", 3)), 30), "--clips", min(int(m.get("clips", 2)), 15),
                "--formato", fmt, "--salida", os.path.join(SAL, "material"))
     mu = p.get("musica")

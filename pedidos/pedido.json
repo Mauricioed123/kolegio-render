@@ -2,7 +2,7 @@
   "codigo": "prueba",
   "formato": "h",
   "material": [
-    {"tema": "mercado de frutas", "busquedas": "fruit market; feria de frutas; watermelon slice", "imagenes": 5, "clips": 3}
+    {"tema": "volcanes", "busquedas": "volcano eruption; volcán Villarrica; lava flow", "imagenes": 6, "clips": 4}
   ],
-  "musica": {"busquedas": "playful ukulele; light marimba; happy acoustic", "cantidad": 4, "min": 90}
+  "musica": {"busquedas": "ukulele; marimba; piano happy", "cantidad": 4, "min": 90}
 }
