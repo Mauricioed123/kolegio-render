@@ -1,18 +1,1 @@
-{
- "codigo": "mist3",
- "formato": "h",
- "material": [
-  {
-   "tema": "expansion",
-   "busquedas": "cosmic microwave background Planck; Hubble Space Telescope; James Webb Space Telescope; Hubble deep field",
-   "imagenes": 7,
-   "clips": 4
-  },
-  {
-   "tema": "energia",
-   "busquedas": "Mayall telescope Kitt Peak; Dark Energy Spectroscopic Instrument; supernova remnant; observatory night timelapse",
-   "imagenes": 8,
-   "clips": 5
-  }
- ]
-}
+{"codigo": "mist4", "formato": "h", "material": [{"tema": "cotidiano", "busquedas": "shuffling cards; clock gears; billiard balls", "imagenes": 0, "clips": 9}, {"tema": "fuego", "busquedas": "burning book; old library books", "imagenes": 0, "clips": 6}]}
