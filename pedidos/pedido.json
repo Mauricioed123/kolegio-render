@@ -1,24 +1,18 @@
 {
- "codigo": "mist2",
+ "codigo": "mist3",
  "formato": "h",
  "material": [
   {
-   "tema": "galaxias",
-   "busquedas": "Andromeda galaxy; Coma cluster galaxies; Bullet cluster; spiral galaxy",
+   "tema": "expansion",
+   "busquedas": "cosmic microwave background Planck; Hubble Space Telescope; James Webb Space Telescope; Hubble deep field",
    "imagenes": 7,
    "clips": 4
   },
   {
-   "tema": "agujero",
-   "busquedas": "black hole simulation; M87 black hole Event Horizon Telescope; burning book; smoke ashes",
-   "imagenes": 5,
-   "clips": 6
-  },
-  {
-   "tema": "historia",
-   "busquedas": "Ludwig Boltzmann; Arthur Eddington; Erwin Schrodinger; Paul Dirac; Fritz Zwicky; Albert Einstein 1921",
-   "imagenes": 12,
-   "clips": 0
+   "tema": "energia",
+   "busquedas": "Mayall telescope Kitt Peak; Dark Energy Spectroscopic Instrument; supernova remnant; observatory night timelapse",
+   "imagenes": 8,
+   "clips": 5
   }
  ]
 }
