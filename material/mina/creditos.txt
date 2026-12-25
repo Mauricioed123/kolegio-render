@@ -1,0 +1,11 @@
+Créditos del material (mina)
+Para copiar en la descripción del video. Las licencias CC BY y CC BY-SA exigen nombrar al autor.
+
+- imagenes/01_openverse_6159f631-0f1f-4d4c-b46f-f550280b989e.jpg: "LUX-Zeplin -LZ- experiment, an international collaboration, is a WIMP- detector managed by Berkeley Lab and to be located in South Dakota", de The LZ Dark Matter Experiment (vía wikimedia) (Openverse). Licencia: CC BY-SA 3.0. https://commons.wikimedia.org/w/index.php?curid=38415157
+- imagenes/02_openverse_14443986-6cb2-44bf-936e-fe6fb326dbe8.jpg: "Homestake gold mine", de ken ratcliff (vía flickr) (Openverse). Licencia: CC BY 2.0. https://www.flickr.com/photos/95212304@N00/49006588
+- imagenes/03_wikimedia_193823570.jpg: "Mine tunnel wall.jpg", de Strokesfan42 (Wikimedia Commons). Licencia: CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Mine_tunnel_wall.jpg
+- imagenes/04_wikimedia_150633290.jpg: "RMA 1P21 photomultiplier tube.jpg", de Ladd Observatory (Wikimedia Commons). Licencia: CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:RMA_1P21_photomultiplier_tube.jpg
+- imagenes/05_openverse_36ecc2a6-fb9a-4787-8d1b-a18f5e48d436.jpg: "Preparations Underway for LSST Camera and LZ Dark Matter Experiment (slac-16217915507 14bce45094 o)", de SLAC National Accelerator Laboratory (vía wikimedia) (Openverse). Licencia: CC BY 4.0. https://commons.wikimedia.org/w/index.php?curid=131247601
+- imagenes/06_nasa_KSC-08pd2343.jpg: "KSC-08pd2343", de KSC (NASA). Licencia: NASA, dominio público (no usar el logo de NASA ni insinuar respaldo). https://images.nasa.gov/details/KSC-08pd2343
+- clips/01_wikimedia_81895452.webm: "The Velenje Coal Mine, Mine ventilator.webm", de Sounds of Changes (Wikimedia Commons). Licencia: CC BY 3.0. https://commons.wikimedia.org/wiki/File:The_Velenje_Coal_Mine,_Mine_ventilator.webm
+- clips/02_wikimedia_81895513.webm: "The Velenje Coal Mine, Mine chairlift, exit.webm", de Sounds of Changes (Wikimedia Commons). Licencia: CC BY 3.0. https://commons.wikimedia.org/wiki/File:The_Velenje_Coal_Mine,_Mine_chairlift,_exit.webm
