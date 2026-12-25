@@ -1,0 +1,53 @@
+[
+  {
+    "archivo": "clips/01_wikimedia_31372318.webm",
+    "tipo": "clip",
+    "fuente": "Wikimedia Commons",
+    "titulo": "Quick Pool Break.webm",
+    "autor": "MarkBuckawicki",
+    "autor_url": "",
+    "licencia": "CC0",
+    "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Quick_Pool_Break.webm",
+    "url_descarga": "https://upload.wikimedia.org/wikipedia/commons/3/35/Quick_Pool_Break.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "busqueda": "billiard balls",
+    "ancho": 568,
+    "alto": 320,
+    "duracion_seg": 5.9,
+    "fecha_descarga": "2026-12-25"
+  },
+  {
+    "archivo": "clips/02_wikimedia_202197241.webm",
+    "tipo": "clip",
+    "fuente": "Wikimedia Commons",
+    "titulo": "Player breaking pool rack.webm",
+    "autor": "Candeadly",
+    "autor_url": "",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Player_breaking_pool_rack.webm",
+    "url_descarga": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Player_breaking_pool_rack.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "busqueda": "billiard balls",
+    "ancho": 1920,
+    "alto": 1080,
+    "duracion_seg": 10.6,
+    "fecha_descarga": "2026-12-25"
+  },
+  {
+    "archivo": "clips/03_wikimedia_192202987.webm",
+    "tipo": "clip",
+    "fuente": "Wikimedia Commons",
+    "titulo": "Video Aktivitas Bermain Biliar di Bedugul.webm",
+    "autor": "I Gede Krisna Dharmayudha",
+    "autor_url": "",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Video_Aktivitas_Bermain_Biliar_di_Bedugul.webm",
+    "url_descarga": "https://upload.wikimedia.org/wikipedia/commons/2/27/Video_Aktivitas_Bermain_Biliar_di_Bedugul.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "busqueda": "billiard balls",
+    "ancho": 1920,
+    "alto": 1080,
+    "duracion_seg": 11.8,
+    "fecha_descarga": "2026-12-25"
+  }
+]

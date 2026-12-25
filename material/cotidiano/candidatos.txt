@@ -1,0 +1,17 @@
+Todo lo encontrado (cotidiano). [X] = descargado. Título y etiquetas según la fuente.
+
+=== CLIPS (6) ===
+
+-- Búsqueda: billiard balls
+[X] Wikimedia Commons: Quick Pool Break.webm
+     https://commons.wikimedia.org/wiki/File:Quick_Pool_Break.webm
+[X] Wikimedia Commons: Player breaking pool rack.webm
+     https://commons.wikimedia.org/wiki/File:Player_breaking_pool_rack.webm
+[X] Wikimedia Commons: Video Aktivitas Bermain Biliar di Bedugul.webm
+     https://commons.wikimedia.org/wiki/File:Video_Aktivitas_Bermain_Biliar_di_Bedugul.webm
+[ ] Wikimedia Commons: Double Slit Particle Visualization.webm
+     https://commons.wikimedia.org/wiki/File:Double_Slit_Particle_Visualization.webm
+[ ] Wikimedia Commons: Quantum Double Slit Visualization.webm
+     https://commons.wikimedia.org/wiki/File:Quantum_Double_Slit_Visualization.webm
+[ ] Wikimedia Commons: Double Slit Wave Visualization.webm
+     https://commons.wikimedia.org/wiki/File:Double_Slit_Wave_Visualization.webm
