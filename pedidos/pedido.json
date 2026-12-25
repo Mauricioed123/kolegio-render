@@ -1,8 +1,13 @@
-{
-  "codigo": "prueba",
-  "formato": "h",
-  "material": [
-    {"tema": "volcanes", "busquedas": "volcano eruption; volcán Villarrica; lava flow", "imagenes": 6, "clips": 4}
-  ],
-  "musica": {"busquedas": "ukulele; marimba; piano happy", "cantidad": 4, "min": 90}
-}
+{"codigo":"misterios","formato":"h","material":[
+{"tema":"taza","busquedas":"cup breaking slow motion; broken coffee cup floor; broken porcelain mug","imagenes":5,"clips":5},
+{"tema":"tiempo","busquedas":"clock gears macro; atomic clock laboratory; shuffling playing cards; billiard balls break; hourglass sand","imagenes":6,"clips":7},
+{"tema":"cuantica","busquedas":"physics laboratory laser; optical table laser experiment; University of Vienna quantum; vacuum chamber laboratory; cat in box","imagenes":7,"clips":6},
+{"tema":"antimateria","busquedas":"CERN antimatter factory; ALPHA experiment CERN; LHCb detector; cloud chamber tracks; PET scanner hospital; Large Hadron Collider tunnel","imagenes":10,"clips":7},
+{"tema":"agujero","busquedas":"black hole simulation NASA; M87 black hole Event Horizon Telescope; burning book; fire ashes smoke; library old books","imagenes":8,"clips":8},
+{"tema":"galaxias","busquedas":"Andromeda galaxy; Coma cluster galaxies; Bullet cluster; Hubble galaxy cluster; spiral galaxy rotating","imagenes":10,"clips":6},
+{"tema":"mina","busquedas":"LUX-ZEPLIN detector; Sanford Underground Research Facility; Homestake gold mine; underground mine tunnel; photomultiplier tubes","imagenes":8,"clips":5},
+{"tema":"expansion","busquedas":"cosmic microwave background Planck; Hubble Space Telescope orbit; James Webb Space Telescope; Hubble deep field; radio telescope night sky","imagenes":9,"clips":7},
+{"tema":"energia","busquedas":"Kitt Peak Mayall telescope; DESI Dark Energy Spectroscopic Instrument; supernova remnant; observatory dome night; star trails desert","imagenes":10,"clips":7},
+{"tema":"historia","busquedas":"Ludwig Boltzmann portrait; Arthur Eddington portrait; Erwin Schrodinger 1933; Paul Dirac 1933; Vera Rubin astronomer telescope; Fritz Zwicky; Albert Einstein 1921; Carl Anderson positron 1932","imagenes":12,"clips":0},
+{"tema":"tierra","busquedas":"Earth from space ISS night; people looking at night sky; milky way timelapse; city crowd timelapse","imagenes":5,"clips":8}],
+"musica":{"busquedas":"dark ambient space; atmospheric electronic documentary; minimal pulse ambient; cinematic drone suspense; ethereal synth","cantidad":8,"min":150}}
