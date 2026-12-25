@@ -1,0 +1,57 @@
+Todo lo encontrado (gente). [X] = descargado. Título y etiquetas según la fuente.
+
+=== CLIPS (25) ===
+
+-- Búsqueda: milky way timelapse
+[X] Wikimedia Commons: Milky Way Timelapse.webm
+     https://commons.wikimedia.org/wiki/File:Milky_Way_Timelapse.webm
+[X] Wikimedia Commons: Milky Way over a Joshua tree (30865856965).webm
+     https://commons.wikimedia.org/wiki/File:Milky_Way_over_a_Joshua_tree_(30865856965).webm
+[X] Wikimedia Commons: The Milky Way over the Oasis of Mara (29954101654).webm
+     https://commons.wikimedia.org/wiki/File:The_Milky_Way_over_the_Oasis_of_Mara_(29954101654).webm
+[X] NASA: What's Up: July 2021 Skywatching Tips from NASA 
+     https://images.nasa.gov/details/JPL-20210701-WHATSUf-0001-Whats-Up-July-2021
+
+-- Búsqueda: earth from space
+[X] Wikimedia Commons: Earth View from Space.webm
+     https://commons.wikimedia.org/wiki/File:Earth_View_from_Space.webm
+[X] Wikimedia Commons: Roman Space Telescope Launches from Cape Canaveral Space Force Station (1021771).webm
+     https://commons.wikimedia.org/wiki/File:Roman_Space_Telescope_Launches_from_Cape_Canaveral_Space_Force_Station_(1021771).webm
+[X] Wikimedia Commons: Earth rotation during Galileo flyby (PIA00114).webm
+     https://commons.wikimedia.org/wiki/File:Earth_rotation_during_Galileo_flyby_(PIA00114).webm
+[ ] Wikimedia Commons: Earth rotation during Galileo flyby (PIA00114) (color-adjusted).webm
+     https://commons.wikimedia.org/wiki/File:Earth_rotation_during_Galileo_flyby_(PIA00114)_(color-adjusted).webm
+[ ] Wikimedia Commons: DSCOVR EPIC Earth Rotation.webm
+     https://commons.wikimedia.org/wiki/File:DSCOVR_EPIC_Earth_Rotation.webm
+[X] NASA: Earth Views from the International Space Station
+     https://images.nasa.gov/details/Earth%20Views%20from%20the%20International%20Space%20Station
+[ ] NASA: NISAR: Tracking Earth’s Changes From Space (Mission Overview)
+     https://images.nasa.gov/details/JPL-20240109-NISARf-0001-Tracking%20Earth%27s%20Changes%20from%20Space
+[ ] NASA: Safe Return to Earth from the Space Station on This Week @NASA – April 17, 2021
+     https://images.nasa.gov/details/Safe%20Return%20to%20Earth%20from%20the%20Space%20Station%20on%20This%20Week%20%40NASA%20%E2%80%93%20April%2017%2C%202021
+[ ] NASA: NASA Science Live: Landsat - A Legacy of Seeing Earth from Space [Episode 28]
+     https://images.nasa.gov/details/GSFC_20210930_NSL_Ep38_Landsat
+[ ] NASA: Earth Views from the ISS
+     https://images.nasa.gov/details/NHQ_2019_0626_Earth%20Views%20from%20the%20ISS
+[ ] NASA: Earth from Space in 4K – Expedition 65 Edition
+     https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition
+[ ] NASA: U.S. Astronaut, Crewmates Return to Earth from the International Space Station
+     https://images.nasa.gov/details/jsc2024m000163_Soyuz_MS-25_Landing_Highlights
+[ ] NASA: NASA Set To Launch Shoebox-sized Satellite Studying Earth's Upper Atmosphere: B-Roll 1
+     https://images.nasa.gov/details/GSFC_20170802_m12602_Dellingr_deploymentphotoseq
+[ ] NASA: NASA Set To Launch Shoebox-sized Satellite Studying Earth's Upper Atmosphere: B-Roll 2
+     https://images.nasa.gov/details/GSFC_20170802_m12602_Dellingr_deployment
+[ ] NASA: EPIC Observations of Ice in Earth's Atmosphere, from a Million Miles Away
+     https://images.nasa.gov/details/GSFC_20170515_Sunglints_m12600
+[ ] NASA: Video File Russian Trio Returns To Earth From The International Space Station
+     https://images.nasa.gov/details/jsc2021m000225-VF_Russian_Trio_Returns_To_Earth_From_The_International_Space_Station
+[ ] NASA: NISAR Mission Video
+     https://images.nasa.gov/details/JPL-20201217-NISARs-0001-NISAR%20Mission%20Video
+[ ] NASA: EPIC New Science from 1 Million Miles Away
+     https://images.nasa.gov/details/GSFC_20180927_EPIC_m13056_Products
+[ ] NASA: Space Geodesy Profiles: Chopo Ma
+     https://images.nasa.gov/details/GSFC_20120705_Space_Geodesy_m11031_Chopo_Ma
+[ ] NASA: U.S. ASTRONAUT, CREWMATES LAUNCHED FROM EARTH TO THE INTERNATIONAL SPACE STATION
+     https://images.nasa.gov/details/iss071m262551514-Expedition71_NASA_Astronaut_Don_Petit_Soyuz_MS-26_Launch_240911_2055834
+[ ] NASA: NASA ScienceCasts: Station Science 101 - Earth Observation from the Space Station
+     https://images.nasa.gov/details/322_SS101-CEO

@@ -1,0 +1,9 @@
+Créditos del material (ciencia)
+Para copiar en la descripción del video. Las licencias CC BY y CC BY-SA exigen nombrar al autor.
+
+- clips/01_wikimedia_124973452.webm: "Electra Laser Generates 90K Shots.webm", de Stephen Obenschain (Wikimedia Commons). Licencia: CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Electra_Laser_Generates_90K_Shots.webm
+- clips/02_nasa_GSFC_20121017_LynnCarter_m11113_Profile.mp4: "Planetary Scientist Profile: Lynn Carter", de Robert Andreoli (NASA). Licencia: NASA, dominio público (no usar el logo de NASA ni insinuar respaldo). https://images.nasa.gov/details/GSFC_20121017_LynnCarter_m11113_Profile
+- clips/03_wikimedia_196669648.webm: "Timelapse of JPL’s Table Mountain Facility Beaming Laser Beacon to Psyche (PIA26663).webm", de NASA/JPL-Caltech (Wikimedia Commons). Licencia: Public domain. https://commons.wikimedia.org/wiki/File:Timelapse_of_JPL%E2%80%99s_Table_Mountain_Facility_Beaming_Laser_Beacon_to_Psyche_(PIA26663).webm
+- clips/04_wikimedia_94647156.webm: "Tweezers diamond video AngeloFrangeskou.webm", de Gavin Morley (Wikimedia Commons). Licencia: CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Tweezers_diamond_video_AngeloFrangeskou.webm
+- clips/05_nasa_JPL-20211018-M2020f-0001-1080.mp4: "Open Mic on Mars", de JPL (NASA). Licencia: NASA, dominio público (no usar el logo de NASA ni insinuar respaldo). https://images.nasa.gov/details/JPL-20211018-M2020f-0001-1080
+- clips/06_nasa_JPL-20230929-PSYCHEf-0001-DSOC.mp4: "Testing Space Lasers for Deep Space Optical Communications (Mission Overview)", de JPL (NASA). Licencia: NASA, dominio público (no usar el logo de NASA ni insinuar respaldo). https://images.nasa.gov/details/JPL-20230929-PSYCHEf-0001-DSOC
